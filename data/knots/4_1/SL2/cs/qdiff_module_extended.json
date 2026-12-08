@@ -1,0 +1,96 @@
+{
+ "schema": "qdiff_module/1",
+ "knot": "4_1",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "ours",
+ "label": "[exact] from the pantry recurrence and the reduced N; x-direction checked on the colored Jones tables; m-direction: see status_m",
+ "kind": "qdiff_module_extended",
+ "source": "recurrence.json, colored_jones.json",
+ "ring": "rational functions of q , x",
+ "shape": "N_ext = [[1, 0], [eps, rho N]], block lower triangular: 1 + r, first row and column the trivial object, lower-right block the reduced matrix times the scalar rho",
+ "reduced_frame": "R_0 at m = 0",
+ "order_r": 2,
+ "recurrence": {
+  "convention": "B + sum_j A_j J(q^j x) = 0 (recurrence.json, SnapPy chirality)",
+  "block_form": "mirror = 1: B(1/q,1/x) + sum A_j(1/q,1/x) J(q^j x) = 0 in the block variables, J = Masbaum J_N(q); mirror = 0: as stored",
+  "mirror": 0
+ },
+ "hit": "A-hat acts on the m = 0 row: A-hat (g f_0) = 0 for all columns f_0 of the reduced system, g(qx)/g(x) = rho [scan over the rows of the basis and descendants within q^-8 .. q^8: only the rows equal to m = 0 hit]",
+ "comparison": null,
+ "rho": "(x - 1)/((q*x - 1))",
+ "generators": {
+  "frame": "V_ext = (1, Y), (J(x), ..., J(q^(r-1) x))^T = Gamma(x) Y(x), Gamma row j = prod_{i<j} rho(q^i x) * e_0 N(q^(j-1) x)...N(x)"
+ },
+ "eps": {
+  "text": [
+   "0",
+   "-(q*x + 1)/((q*x - 1))"
+  ],
+  "formula": "Y(qx) = rho N Y + eps, eps = Gamma(qx)^-1 (0,...,0,-B/A_r)^T",
+  "text_check_failures": 0,
+  "degrees": {
+   "num_q": [
+    0,
+    1
+   ],
+   "num_x": [
+    0,
+    1
+   ],
+   "den_q": [
+    0,
+    1
+   ],
+   "den_x": [
+    0,
+    1
+   ]
+  }
+ },
+ "validation": {
+  "all_j_failures": 0,
+  "colored_jones_table": {
+   "tested": 81,
+   "failures": 0,
+   "prime": "2305843009213693907",
+   "table_N_max": 30
+  }
+ },
+ "status_m": {
+  "status": "known",
+  "M_ext": "[[1,0,0],[0,0,1],[1,-1,x+1/x-q M]] on (1, C_m, C_{m+1})",
+  "x_shift_with_source": "C_m(qx) = rho [N row] + (q x^2 - 1)/(M (q x - 1))",
+  "tests": {
+   "4_1_L_C_eq_1": {
+    "order": 70,
+    "zero": true
+   },
+   "4_1_x_shift_with_source": {
+    "order": 70,
+    "zero": true
+   },
+   "4_1_recurrence_on_kappa_C_m": {
+    "kappa=1,m=0": "zero",
+    "kappa=1,m=-1": "nonzero at 1",
+    "kappa=1,m=1": "nonzero at 2",
+    "kappa=-1,m=0": "nonzero at 1",
+    "kappa=-1,m=-1": "nonzero at 1",
+    "kappa=-1,m=1": "nonzero at 1",
+    "kappa=(1-x)(1-1/x),m=0": "nonzero at 0",
+    "kappa=(1-x)(1-1/x),m=-1": "nonzero at 0",
+    "kappa=(1-x)(1-1/x),m=1": "nonzero at 0",
+    "kappa=-(1-x)(1-1/x),m=0": "nonzero at 0",
+    "kappa=-(1-x)(1-1/x),m=-1": "nonzero at 0",
+    "kappa=-(1-x)(1-1/x),m=1": "nonzero at 0"
+   },
+   "5_2_recurrence_on_DS_0": "zero",
+   "5_2_L3_on_f_m_is_rational_at_generic_M": false
+  }
+ },
+ "note": "C_0 satisfies the inhomogeneous recurrence exactly (series test): the extension class is that of the GGMW source object"
+}

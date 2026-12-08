@@ -1,0 +1,34 @@
+{
+ "schema": "inverted_habiro_x1/1",
+ "knot": "10_1",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "ours",
+ "label": "[exact]",
+ "identification": "inverted_habiro",
+ "verification": "A4.1: H satisfies the inhomogeneous colored-Jones recurrence with c(q) = 1 (dual/fk.json check_recurrence: pass)",
+ "x": "1",
+ "variable": "Q = 1/q",
+ "complete_through": 30,
+ "convention": "H(x,q) = sum_{n>=1} a_{-n}(q) prod_{j=0}^{n-1} 1/(x + 1/x - q^j - q^-j), F_K = -(x^1/2 - x^-1/2) H (fk.json frame). H has a pole of order 2 in U = log x at x = 1 (j = 0 factor (x^1/2 - x^-1/2)^2 = U^2 + O(U^4)); stored: Hhat(q) = coefficient of U^-2 = sum_n a_{-n}(q) prod_{j=1}^{n-1} 1/(2 - q^j - q^-j) (F_K itself: simple pole, residue -Hhat).",
+ "Hhat_x1": {
+  "0": 1,
+  "1": -1,
+  "8": -2,
+  "9": -2,
+  "10": -2,
+  "24": 1,
+  "25": 5,
+  "26": 7,
+  "27": 11,
+  "28": 13,
+  "29": 16,
+  "30": 14
+ },
+ "source": "kdb.series.phi0.inverted_habiro_coeff (Marino (ap-n)/(iap-n), corrected exponent; = fk.json H)",
+ "x_version": "cs/inverted_habiro.json, dual/fk.json"
+}

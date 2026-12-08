@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use these data, please cite them as below."
+title: "Resurgence data for complex Chern–Simons theory on hyperbolic knots"
+type: dataset
+version: "1.0.0"
+license: CC-BY-4.0
+repository-code: "https://github.com/zE-witX/Twist-knots"
+authors:
+  - family-names: "Zhang"
+    given-names: "Pengxu"
+references:
+  - type: article
+    title: "Peacock patterns and resurgence in complex Chern-Simons theory"
+    authors:
+      - family-names: Garoufalidis
+        given-names: Stavros
+      - family-names: Gu
+        given-names: Jie
+      - family-names: "Mariño"
+        given-names: Marcos
+  - type: article
+    title: "Resurgence of Chern-Simons theory at the trivial flat connection"
+    authors:
+      - family-names: Garoufalidis
+        given-names: Stavros
+      - family-names: Gu
+        given-names: Jie
+      - family-names: "Mariño"
+        given-names: Marcos
+      - family-names: Wheeler
+        given-names: Campbell

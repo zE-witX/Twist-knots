@@ -1,0 +1,148 @@
+{
+ "schema": "classical/1",
+ "knot": "7_4",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "partial",
+ "label": "[exact] polynomials; [num] decimal values (digits as given)",
+ "a1": {
+  "chirality": {
+   "convention": "Lovejoy-Osburn K^I_(2,2)",
+   "snappy_reference_manifold": "7_4",
+   "diagram": "spherogram Link('7_4')",
+   "jones_diagram_t": {
+    "1": 1,
+    "2": -2,
+    "3": 3,
+    "4": -2,
+    "5": 3,
+    "6": -2,
+    "7": 1,
+    "8": -1
+   },
+   "J2_ours_q": {
+    "1": 1,
+    "2": -2,
+    "3": 3,
+    "4": -2,
+    "5": 3,
+    "6": -2,
+    "7": 1,
+    "8": -1
+   },
+   "amphichiral": false,
+   "ours_equals_diagram": true,
+   "diagram_equals_reference": true,
+   "cs_reference": 0.021726693919452318,
+   "cs_pantry_triangulation": 0.021726693919452318,
+   "ours_equals_snappy_reference": true,
+   "pantry_triangulation_equals_snappy_reference": true,
+   "pantry_triangulation_equals_ours": true,
+   "rule": "same knot <=> J_2(q) = V(t = q), V from the Kauffman bracket with A = t^(-1/4)"
+  },
+  "nz_reduced_dimension": {
+   "tetrahedra": 6,
+   "min_rank_B": 3,
+   "quad": [
+    0,
+    1,
+    1,
+    0,
+    2,
+    0
+   ]
+  },
+  "n_galois_sectors_snappy": 3,
+  "a_polynomial_classical_limit": {
+   "chirality": "SnapPy 7_4",
+   "content": "1",
+   "factors": [
+    {
+     "factor": "2*x^4 - 5*x^3 + 8*x^2 - 5*x + 2",
+     "mult": 1,
+     "L_degree": 0,
+     "x_degree": 4
+    },
+    {
+     "factor": "L^2 - L*x^4 + L*x^3 + 2*L*x^2 + L*x - L + x^4",
+     "mult": 1,
+     "L_degree": 2,
+     "x_degree": 4
+    },
+    {
+     "factor": "L^3 + L^2*x^7 - 2*L^2*x^6 + 3*L^2*x^5 + 2*L^2*x^4 - 7*L^2*x^3 + 2*L^2*x^2 + 6*L^2*x - 2*L^2 - 2*L*x^7 + 6*L*x^6 + 2*L*x^5 - 7*L*x^4 + 2*L*x^3 + 3*L*x^2 - 2*L*x + L + x^7",
+     "mult": 1,
+     "L_degree": 3,
+     "x_degree": 7
+    },
+    {
+     "factor": "x + 1",
+     "mult": 4,
+     "L_degree": 0,
+     "x_degree": 1
+    },
+    {
+     "factor": "x - 1",
+     "mult": 5,
+     "L_degree": 0,
+     "x_degree": 1
+    }
+   ],
+   "L_degree_total": 5,
+   "convention": "A_cl(x, L) = sum_j A_j(x, q = 1) L^j of the pantry recurrence (SnapPy chirality); x = q^n"
+  },
+  "sectors_x1": [
+   {
+    "label": "s1",
+    "kind": "non-abelian",
+    "V_1": "(9.4407366532322626270123990779710741222940848166833034985276318761 + 5.1379412018734177698413483394748450356496750927357123685977480607j)",
+    "map_vs_neumann": "conjN + (11) pi^2/6",
+    "multiplicity": 1,
+    "status": "done",
+    "digits": 60
+   },
+   {
+    "label": "s2",
+    "kind": "doubled component (one A-polynomial factor of L-degree 2 carrying two Riley characters per point; not a separate sector)",
+    "V_1": "(3.2898681336964528729448303332920503784378998024135968754711164587 + 2.0298832128193072500424051085490405718833786150605995840349782136j)",
+    "map_vs_neumann": "not in the SnapPy Galois orbit (nz.json)",
+    "multiplicity": 2,
+    "status": "done",
+    "digits": 60
+   },
+   {
+    "label": "s3",
+    "kind": "non-abelian",
+    "V_1": "(-0.78719857113403445282823132283587116317972072009182418196412322907 - 4.21687917729220928973942962050800760308398455294740302003110521e-81j)",
+    "map_vs_neumann": "N + (-7) pi^2/6",
+    "multiplicity": 1,
+    "status": "done",
+    "digits": 60
+   },
+   {
+    "label": "s4",
+    "kind": "doubled component (one A-polynomial factor of L-degree 2 carrying two Riley characters per point; not a separate sector)",
+    "V_1": "(3.2898681336964528729448303332920503784378998024135968754711164587 - 2.0298832128193072500424051085490405718833786150605995840349782136j)",
+    "map_vs_neumann": "not in the SnapPy Galois orbit (nz.json)",
+    "multiplicity": 2,
+    "status": "done",
+    "digits": 60
+   },
+   {
+    "label": "s5",
+    "kind": "non-abelian",
+    "V_1": "(9.4407366532322626270123990779710741222940848166833034985276318761 - 5.1379412018734177698413483394748450356496750927357123685977480607j)",
+    "map_vs_neumann": "N + (11) pi^2/6",
+    "multiplicity": 1,
+    "status": "done",
+    "digits": 60
+   }
+  ],
+  "branch_rule": "critical value of the cyclotomic potential of the Lovejoy-Osburn I (1.1)/(1.2) sum (each q-Pochhammer / q-binomial replaced by its dilogarithm asymptotics), integer-lifted, V_{sigma_0} = 0",
+  "status": "done"
+ }
+}

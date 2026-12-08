@@ -1,0 +1,67 @@
+{
+ "schema": "knot/1",
+ "knot": "6_2",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "ours",
+ "label": "[exact] names, triangulation and polynomials; [num] volume and Chern-Simons invariant (digits as given)",
+ "source": "SnapPy 3.3.2 identify(), ManifoldHP; spherogram tangles",
+ "names": {
+  "identify": [
+   "m289(0,0)",
+   "6_2(0,0)",
+   "K5_19(0,0)",
+   "K6a2(0,0)"
+  ],
+  "family": "rolfsen_le8",
+  "twist_p": null,
+  "two_bridge": null,
+  "continued_fraction": null,
+  "pretzel_n": null
+ },
+ "triangulation": {
+  "isosig": "fLLQcbcdeeemgopdp_BbfG",
+  "N": 5,
+  "solution_type": "all tetrahedra positively oriented",
+  "search": {
+   "attempts": 60,
+   "tetrahedra_seen": [
+    5,
+    6
+   ],
+   "distinct_isosigs": 6,
+   "positively_oriented": 6
+  }
+ },
+ "triangulation_2": {
+  "isosig": "fLLQcbcdeeemgopdp_bBFg",
+  "N": 5,
+  "solution_type": "all tetrahedra positively oriented"
+ },
+ "cusps": 1,
+ "volume": {
+  "value": "4.400832516123046101441203865640928033983485418516465458521752513",
+  "label": "[num] ManifoldHP"
+ },
+ "chern_simons": {
+  "value": "-0.20249249843378389123239000722921933790963610535064478954",
+  "label": "[num] ManifoldHP (SnapPy normalisation)"
+ },
+ "complex_volume_snappy": "4.400832516123046101441203865640928033983485418516465458522 - 3.997041707459307099948979979229083936500310857198783612347*I",
+ "riley_polynomial": null,
+ "level": {
+  "N": 1,
+  "classes": {
+   "y**5 - 5*y**4 + 8*y**3 - 3*y**2 - y - 1": 1
+  },
+  "status": "conjecture C8",
+  "method": "longitude eigenvalue on the Riley factors [exact]; SnapPy Ptolemy variety, N = 2, Sage engine [exact]; A(x = 1, L) of the recurrence classical limit [exact count]",
+  "orbit_labels": "Riley factors in y (rho(a) = [[1,1],[0,1]], rho(b) = [[1,0],[-y,1]], W_11)",
+  "label": "classes [exact]; N is the prediction of conjecture C8, observed independently only where check C15 says so",
+  "source": "computed"
+ }
+}

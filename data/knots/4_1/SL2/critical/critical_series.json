@@ -1,0 +1,170 @@
+{
+ "schema": "critical_series/1",
+ "knot": "4_1",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "computed",
+ "label": "[exact]",
+ "conventions": {
+  "variable": "h = 2 pi i tau; the critical series is a series in h^{2/3}",
+  "class_constants": "c_A = Gamma(1/3) 3^{-2/3}, c_B = Gamma(2/3) 3^{-1/3}"
+ },
+ "points": [
+  {
+   "id": "x_plus",
+   "kind": "fold+node",
+   "x": "2.61803398874989484820458683437",
+   "u": "0.962423650119206894995517826849",
+   "algebraic": "x = (3 + sqrt 5)/2, root of x^2 - 3x + 1",
+   "merging_sectors": [
+    "g",
+    "c",
+    "0"
+   ],
+   "vanishing_charge": "B3: S_g - S_c ~ (u - u_+)^{3/2} with the trivial sheet at the same point",
+   "classes": {
+    "A": [
+     "1",
+     "0",
+     "-23/5400",
+     "0",
+     "26406389/31434480000"
+    ],
+    "B": [
+     "1/35",
+     "0",
+     "-21599/12285000"
+    ],
+    "Q": [
+     "-7/20",
+     "0",
+     "93703/8624000"
+    ]
+   },
+   "class_prefactors": {
+    "A": "c_A h^{-2/3}",
+    "B": "c_B h^{2/3}",
+    "Q": "1"
+   },
+   "variable": "h (each class is its prefactor times a power series in h; only even powers occur)",
+   "normalisation": "trivial series Phi_0 at x_+ in the Habiro normalisation (Phi_0(1; h) = 1 + O(h^2)): Phi0_hat = Phi_A + Phi_Q + Phi_B. Phi0^(j)(h) = Phi0(e^{i pi j} h) = zeta^{-j} Phi_A + Phi_Q + zeta^j Phi_B, j in Z/3, zeta = e^{2 pi i/3}; Phi1^(j) = Phi0^(j) - Phi0^(j-1)",
+   "digits": "exact rationals",
+   "label": "[exact]"
+  },
+  {
+   "id": "x_minus",
+   "kind": "fold+node",
+   "x": "0.381966011250105151795413165634",
+   "u": "-0.962423650119206894995517826849",
+   "algebraic": "x = (3 - sqrt 5)/2, root of x^2 - 3x + 1",
+   "merging_sectors": [
+    "g",
+    "c",
+    "0"
+   ],
+   "same_as": "x_plus",
+   "relation": "same data as x_plus by the Weyl symmetry x -> 1/x",
+   "label": "[exact]"
+  },
+  {
+   "id": "zeta_plus",
+   "kind": "fold",
+   "x": "-0.5 + 0.866025403784438646763723170753*I",
+   "u": "2.09439510239319549230842892219*I",
+   "algebraic": "x = e^{+2 pi i/3}",
+   "merging_sectors": [
+    "g",
+    "c"
+   ],
+   "vanishing_charge": "S_g - S_c ~ const (u - u_*)^{3/2}",
+   "classes": {
+    "A": [
+     "1",
+     "0",
+     "1/216",
+     "0",
+     "59/466560",
+     "0",
+     "811/60466176",
+     "0",
+     "28925599/9142485811200",
+     "0",
+     "5653538501/4344509257482240"
+    ],
+    "B": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   "class_prefactors": {
+    "A": "c_A h^{-2/3}",
+    "B": "c_B h^{-1/3}"
+   },
+   "variable": "h (F_A is even in h; F_B vanishes through the stated order)",
+   "normalisation": "fold series F_A, F_B of the uniform (Chester-Friedman-Ursell) expansion at the fold, F_A[0] = 1",
+   "digits": "exact rationals",
+   "label": "[exact]"
+  },
+  {
+   "id": "zeta_minus",
+   "kind": "fold",
+   "x": "-0.5 - 0.866025403784438646763723170753*I",
+   "u": "-2.09439510239319549230842892219*I",
+   "algebraic": "x = e^{-2 pi i/3}",
+   "merging_sectors": [
+    "g",
+    "c"
+   ],
+   "vanishing_charge": "S_g - S_c ~ const (u - u_*)^{3/2}",
+   "classes": {
+    "A": [
+     "1",
+     "0",
+     "1/216",
+     "0",
+     "59/466560",
+     "0",
+     "811/60466176",
+     "0",
+     "28925599/9142485811200",
+     "0",
+     "5653538501/4344509257482240"
+    ],
+    "B": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   },
+   "class_prefactors": {
+    "A": "c_A h^{-2/3}",
+    "B": "c_B h^{-1/3}"
+   },
+   "variable": "h (F_A is even in h; F_B vanishes through the stated order)",
+   "normalisation": "fold series F_A, F_B of the uniform (Chester-Friedman-Ursell) expansion at the fold, F_A[0] = 1",
+   "digits": "exact rationals",
+   "label": "[exact]"
+  }
+ ]
+}

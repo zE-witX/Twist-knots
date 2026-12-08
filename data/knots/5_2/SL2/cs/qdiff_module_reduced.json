@@ -1,0 +1,108 @@
+{
+ "schema": "qdiff_module/1",
+ "knot": "5_2",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "ours",
+ "label": "[exact] guessed by exact linear algebra on block series; validated on held-out series",
+ "kind": "qdiff_module_reduced",
+ "source": "computed",
+ "ring": "Q(q,x)[M,M^-1], M = q^m; generators R_m = (f_m, f_{m+1}, f_{m+2}), f = A, B, C",
+ "generators": {
+  "rows": [
+   "f_m",
+   "f_{m+1}",
+   "f_{m+2}"
+  ],
+  "columns": [
+   "A_m = H(x,1/x,q^m)",
+   "B_m = theta(-q^(1/2) x)^-2 x^m H(x,x^2,q^m x^2)",
+   "C_m = theta(-q^(-1/2) x)^-2 x^-m H(1/x,x^-2,q^m x^-2)"
+  ]
+ },
+ "multipliers": {
+  "A": "(1 - 1/x)/(1 - q*x)",
+  "B": "q^2*x^2/((1 - q*x)*(1 - q*x^2)*(1 - q^2*x^2))",
+  "C": "x^2*(1 - 1/x)*(1 - 1/(q*x^2))*(1 - 1/x^2)"
+ },
+ "M": {
+  "direction": "R_{m+1} = M R_m",
+  "text": [
+   [
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "1"
+   ],
+   [
+    "1",
+    "-(x^2 + x + 1)/(x)",
+    "-(q^2*x*M - x^2 - x - 1)/(x)"
+   ]
+  ]
+ },
+ "N": {
+  "direction": "R_m(q x) = N R_m(x)",
+  "text": [
+   [
+    "(q*x^2 + q*M - 1)/(M*q)",
+    "(q*M - x - 1)*(q*x^2 - 1)/(M*x*q)",
+    "(q*x^2 - 1)/(M*x*q)"
+   ],
+   [
+    "(q*x^2 - 1)/(M*x*q^2)",
+    "(q^2*x^2*M - q*x^3 - q*x^2 + x + 1)/(M*x^2*q^2)",
+    "(q*x^2 - 1)/(M*x^2*q^2)"
+   ],
+   [
+    "(q*x^2 - 1)/(M*x^2*q^3)",
+    "-(x + 1)*(q*x^2 - 1)/(M*x^3*q^3)",
+    "(q^2*x*M + q*x^2 - 1)/(M*x^3*q^3)"
+   ]
+  ]
+ },
+ "det_M": "1",
+ "det_N": "1/(x^2*q)",
+ "flatness": "Mat_m(qx,M) N(x,M) = N(x,qM) Mat_m(x,M): 0 failures at 16 random points in two primes",
+ "classical": {
+  "apoly": "L^3 + L^2*x^5 - L^2*x^4 + 2*L^2*x^2 + 2*L^2*x - L^2 - L*x^7 + 2*L*x^6 + 2*L*x^5 - L*x^3 + L*x^2 + x^7",
+  "result": "char poly of N(q=1,M=1) = A(x, c lambda) with c = -x^3 (same chirality as the SnapPy recurrence); the mirror form needs L -> 1/L",
+  "scale": "L = -x^3 lambda"
+ },
+ "chirality": "q of the GGM blocks = q of the pantry recurrence (SnapPy 5_2): same_L passes, mirror_L fails",
+ "validation": {
+  "primes": [
+   "2305843009213693951",
+   "2305843009213693921"
+  ],
+  "series_order_q": 72,
+  "mismatches": 0
+ },
+ "comparison": {
+  "GGM_Thm24": {
+   "eq276": "M = [[0,1,0],[0,0,1],[1,-s,s-q^(2+m)]], s = x+1/x+1",
+   "eq258_259": "A-hat_52 with C_0..C_3 annihilates e_0 N(q^(j-1) x)...N(x) (ordered product, largest shift on the left)",
+   "failures": {
+    "eq276": 0,
+    "eq258": 0,
+    "eq280": 0
+   }
+  }
+ },
+ "checks": {
+  "flatness_fails": 0,
+  "series_validation": {
+   "prime": "2^61-1 fit; 2305843009213693921 validation",
+   "order_q": 72,
+   "mismatches": 0
+  }
+ }
+}

@@ -1,0 +1,91 @@
+{
+ "schema": "qdiff_module/1",
+ "knot": "6_2",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "ours",
+ "label": "[exact] x direction from the pantry recurrence and the reduced N, checked on colored Jones values; m direction open",
+ "kind": "qdiff_module_extended",
+ "source": "recurrence.json, colored_jones.json",
+ "ring": "rational functions of t = q^{1/2}, x",
+ "shape": "N_ext = [[1, 0], [eps, rho N]], block lower triangular: 1 + r",
+ "order_r": 5,
+ "reduced_frame": "rows of qdiff_module_reduced at the line point K = 1 (M = 1, R = 1 for 6_2)",
+ "recurrence": {
+  "convention": "B + sum_j A_j J(q^j x) = 0 (recurrence.json, SnapPy chirality)",
+  "mirror": 1,
+  "block_form": "mirror = 1: arguments (1/q, 1/x); mirror = 0: as stored"
+ },
+ "hit": {
+  "row": 0,
+  "statement": "A-hat (g f) = 0 for all columns f of that row of the reduced system, g(qx)/g(x) = rho",
+  "scan": [
+   {
+    "mirror": 1,
+    "c": -2,
+    "row": 4
+   },
+   {
+    "mirror": 1,
+    "c": 0,
+    "row": 0
+   },
+   {
+    "mirror": 1,
+    "c": 2,
+    "row": 3
+   }
+  ]
+ },
+ "rho": "(x - 1)/(x^4*t^2*(t^2*x - 1))",
+ "generators": {
+  "frame": "V_ext = (1, Y), (J(x), ..., J(q^(r-1) x))^T = Gamma(x) Y(x), Gamma row j = prod_{i<j} rho(q^i x) * e_row N(q^(j-1) x)...N(x)"
+ },
+ "eps": {
+  "text": [
+   "0",
+   "-x^4*t^12*(t^5*x - 1)*(t^5*x + 1)*(t^30*x^6 - t^28*x^5 - t^26*x^5 + t^24*x^4 - t^22*x^5 + 2*t^20*x^4 + t^18*x^4 - t^18*x^3 - 2*t^16*x^3 + t^14*x^4 + t^14*x^2 - 2*t^12*x^3 + 2*t^10*x^2 + t^8*x^2 - t^8*x - t^6*x + t^4*x^2 - t^2*x + 1)/((t^4*x - 1)*(t^6*x - 1)*(t^8*x - 1)*(t^2*x - 1)^2)",
+   "x*t^4*(t^5*x - 1)*(t^5*x + 1)*(t^8*x^2 - t^2*x - 1)*(t^30*x^6 - t^28*x^5 - t^26*x^5 + t^24*x^4 - t^22*x^5 + 2*t^20*x^4 + t^18*x^4 - t^18*x^3 - 2*t^16*x^3 + t^14*x^4 + t^14*x^2 - 2*t^12*x^3 + 2*t^10*x^2 + t^8*x^2 - t^8*x - t^6*x + t^4*x^2 - t^2*x + 1)/((t^4*x - 1)*(t^6*x - 1)*(t^8*x - 1)*(t^2*x - 1)^2)",
+   "-x^3*t^8*(t^5*x - 1)*(t^5*x + 1)*(t^8*x^2 + t^6*x^2 - t^4*x - t^2*x - 1)*(t^30*x^6 - t^28*x^5 - t^26*x^5 + t^24*x^4 - t^22*x^5 + 2*t^20*x^4 + t^18*x^4 - t^18*x^3 - 2*t^16*x^3 + t^14*x^4 + t^14*x^2 - 2*t^12*x^3 + 2*t^10*x^2 + t^8*x^2 - t^8*x - t^6*x + t^4*x^2 - t^2*x + 1)/((t^4*x - 1)*(t^6*x - 1)*(t^8*x - 1)*(t^2*x - 1)^2)",
+   "-t^2*(t^5*x - 1)*(t^5*x + 1)*(t^10*x^3 - t^4*x^2 - t^4*x - t^2*x - 1)*(t^30*x^6 - t^28*x^5 - t^26*x^5 + t^24*x^4 - t^22*x^5 + 2*t^20*x^4 + t^18*x^4 - t^18*x^3 - 2*t^16*x^3 + t^14*x^4 + t^14*x^2 - 2*t^12*x^3 + 2*t^10*x^2 + t^8*x^2 - t^8*x - t^6*x + t^4*x^2 - t^2*x + 1)/((t^6*x - 1)*(t^8*x - 1)*(t^2*x - 1)^2)"
+  ],
+  "formula": "Y(qx) = rho N Y + eps",
+  "text_check_failures": 0,
+  "degrees": {
+   "num_t": [
+    2,
+    56
+   ],
+   "num_x": [
+    0,
+    13
+   ],
+   "den_t": [
+    0,
+    22
+   ],
+   "den_x": [
+    0,
+    5
+   ]
+  }
+ },
+ "validation": {
+  "all_j_failures": 0,
+  "colored_jones": {
+   "tested": 60,
+   "failures": 0,
+   "prime": "2305843009213693907",
+   "N_max": 26,
+   "source": "J_values (Lovejoy-Osburn)"
+  }
+ },
+ "status_m": {
+  "status": "open",
+  "reason": "no trivial-sector family with the NZ/residue descendant index is known"
+ }
+}

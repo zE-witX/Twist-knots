@@ -1,0 +1,134 @@
+{
+ "schema": "qdiff_module/1",
+ "knot": "6_1",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "ours",
+ "label": "[exact] from the pantry recurrence and the reduced N; x-direction checked on the colored Jones tables; m-direction: see status_m",
+ "kind": "qdiff_module_extended",
+ "source": "recurrence.json, colored_jones.json",
+ "ring": "rational functions of q , x",
+ "shape": "N_ext = [[1, 0], [eps, rho N]], block lower triangular: 1 + r, first row and column the trivial object, lower-right block the reduced matrix times the scalar rho",
+ "reduced_frame": "rows (0,0), (-1,0), (-2,0), (1,-1) at m = (0,0), M2 = 1 (cones_reduced B4)",
+ "order_r": 4,
+ "recurrence": {
+  "convention": "B + sum_j A_j J(q^j x) = 0 (recurrence.json, SnapPy chirality)",
+  "block_form": "mirror = 1: B(1/q,1/x) + sum A_j(1/q,1/x) J(q^j x) = 0 in the block variables, J = Masbaum J_N(q); mirror = 0: as stored",
+  "mirror": 1
+ },
+ "hit": "A-hat acts on the m = 0 row: A-hat (g f_0) = 0 for all columns f_0 of the reduced system, g(qx)/g(x) = rho [scan over the rows of the basis and descendants within q^-8 .. q^8: only the rows equal to m = 0 hit]",
+ "comparison": {},
+ "rho": "-x^5*q^3*(x - 1)/((q*x - 1))",
+ "generators": {
+  "frame": "V_ext = (1, Y), (J(x), ..., J(q^(r-1) x))^T = Gamma(x) Y(x), Gamma row j = prod_{i<j} rho(q^i x) * e_0 N(q^(j-1) x)...N(x)"
+ },
+ "eps": {
+  "text": [
+   "0",
+   "-(q^2*x + 1)*(q^3*x^2 + q^2*x - 1)/(x^2*q^2*(q^3*x - 1)*(q*x - 1)^2)",
+   "-(q^2*x + 1)*(q^4*x^3 + q^3*x^2 + q^2*x - q*x - 1)/(x^3*q^3*(q^3*x - 1)*(q*x - 1)^2)",
+   "x^2*q^3*(q^2*x + 1)/((q^3*x - 1)*(q*x - 1)^2)"
+  ],
+  "formula": "Y(qx) = rho N Y + eps, eps = Gamma(qx)^-1 (0,...,0,-B/A_r)^T",
+  "text_check_failures": 0,
+  "degrees": {
+   "num_q": [
+    0,
+    6
+   ],
+   "num_x": [
+    0,
+    4
+   ],
+   "den_q": [
+    0,
+    8
+   ],
+   "den_x": [
+    0,
+    6
+   ]
+  }
+ },
+ "validation": {
+  "all_j_failures": 0,
+  "colored_jones_table": {
+   "tested": 75,
+   "failures": 0,
+   "prime": "2305843009213693907",
+   "table_N_max": 30
+  }
+ },
+ "status_m": {
+  "status": "open",
+  "reason": "no trivial-sector family with the NZ descendant index is known"
+ },
+ "note": "extension class in x exact; the Habiro descendant operator of order 5 lives on another index",
+ "module_relations": {
+  "intertwiner_4_3": {
+   "B_polynomial_in_z_deg_le_3": true,
+   "B_equals_stored_moment_connection61": true,
+   "b_equals_stored": true,
+   "det_C": "1/y",
+   "u_equals_text_30_10": true,
+   "det_G": "y**2*(X - 1)**4/(X*y - 1)**4",
+   "det_G_equals_text": true,
+   "NZ_shift_certificates_verified_from_text": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "det_K": "1/(X**20*y**11)",
+   "rho_exponent_shift": "5*(U + I*pi)/tau",
+   "rho_exponent_equals_5logX_plus_5/2_logy": true,
+   "root_shift_X^1/2_to_(Xy)^1/2": true,
+   "rho_from_D": "-X**5*y**2*(X*y - 1)/(X - 1)",
+   "rho_equals_text_30_16": true,
+   "adjoint_intertwiner_30_17": true,
+   "moment_system_30_7_lower": {
+    "passed": true,
+    "side": "lower",
+    "X": "5/3",
+    "window": "v^-4 .. v^8",
+    "first_mismatch": null
+   },
+   "moment_system_30_7_upper": {
+    "passed": true,
+    "side": "upper",
+    "X": "5/3",
+    "window": "v^0 .. v^8",
+    "first_mismatch": null
+   },
+   "moment_system_30_7_upper_gamma0=2/5": {
+    "passed": true,
+    "side": "upper",
+    "X": "5/3",
+    "window": "v^0 .. v^8",
+    "first_mismatch": null
+   },
+   "moment_system_30_7_lower_g0=theta+2/5": {
+    "passed": false,
+    "side": "lower",
+    "X": "5/3",
+    "window": "v^-1 .. v^8",
+    "first_mismatch": [
+     0,
+     0,
+     "-5/3",
+     "0"
+    ]
+   }
+  },
+  "statement": "rho G^T N_IV(yX) K = N_IV(X) holds identically; G = C(yX) B_src C(X)^-1, rho = -X^5 y^2 (Xy-1)/(X-1)"
+ },
+ "trivial_row_shift": {
+  "statement": "m(yX)^T = G m(X)^T + u (U -> U + 2 pi i at fixed x), lower half-plane, cone IV",
+  "label": "[exact] through the stated order",
+  "source": "trivial rows record"
+ }
+}

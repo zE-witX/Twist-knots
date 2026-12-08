@@ -1,0 +1,35 @@
+{
+ "schema": "inverted_habiro_x1/1",
+ "knot": "6_2",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "ours",
+ "label": "[exact]",
+ "identification": "inverted_habiro",
+ "verification": "H (Park extension of a guessed quantum C-polynomial) = -G (abelian branch) exactly on x^1..x^14 (dual/fk.json A4.3)",
+ "x": "1",
+ "variable": "q",
+ "complete_through": 12,
+ "convention": "H(x,q) = sum_{n>=1} a_{-n}(q) prod_{j=0}^{n-1} 1/(x + 1/x - q^j - q^-j), F_K = -(x^1/2 - x^-1/2) H (fk.json frame). H has a pole of order 2 in U = log x at x = 1 (j = 0 factor (x^1/2 - x^-1/2)^2 = U^2 + O(U^4)); stored: Hhat(q) = coefficient of U^-2 = sum_n a_{-n}(q) prod_{j=1}^{n-1} 1/(2 - q^j - q^-j) (F_K itself: simple pole, residue -Hhat).",
+ "Hhat_x1": {
+  "0": -1,
+  "1": -3,
+  "2": -5,
+  "3": -10,
+  "4": -14,
+  "5": -26,
+  "6": -36,
+  "7": -59,
+  "8": -86,
+  "9": -132,
+  "10": -186,
+  "11": -283,
+  "12": -396
+ },
+ "source": "pantry 6_2/SL2/dual/fk.json A4.3_inverted_habiro",
+ "x_version": "dual/fk.json"
+}

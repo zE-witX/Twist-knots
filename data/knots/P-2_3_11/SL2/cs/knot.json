@@ -1,0 +1,65 @@
+{
+ "schema": "knot/1",
+ "knot": "P-2_3_11",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "ours",
+ "label": "[exact] names, triangulation and polynomials; [num] volume and Chern-Simons invariant (digits as given)",
+ "source": "SnapPy 3.3.2 identify(), ManifoldHP; spherogram tangles",
+ "names": {
+  "identify": [
+   "s384(0,0)",
+   "K6_19(0,0)"
+  ],
+  "family": "pretzel",
+  "twist_p": null,
+  "two_bridge": null,
+  "continued_fraction": null,
+  "pretzel_n": 11
+ },
+ "triangulation": {
+  "isosig": "gLLAQacdefefnbaqqww_BbRArB",
+  "N": 6,
+  "solution_type": "all tetrahedra positively oriented",
+  "search": {
+   "attempts": 60,
+   "tetrahedra_seen": [
+    6
+   ],
+   "distinct_isosigs": 5,
+   "positively_oriented": 5
+  }
+ },
+ "triangulation_2": {
+  "isosig": "gLLAQbcedfffdgqjhck_BbRBrA",
+  "N": 6,
+  "solution_type": "all tetrahedra positively oriented"
+ },
+ "cusps": 1,
+ "volume": {
+  "value": "4.611961374497318894786808121309016075928663352688345621776343429",
+  "label": "[num] ManifoldHP"
+ },
+ "chern_simons": {
+  "value": "-0.156147588635545922879456401172198708003080478630295915017",
+  "label": "[num] ManifoldHP (SnapPy normalisation)"
+ },
+ "complex_volume_snappy": "4.6119613744973188947868081213090160759286633526883456217763 - 3.0822298560337495166869962724190467662146057329578729236862*I",
+ "riley_polynomial": null,
+ "level": {
+  "N": 2,
+  "classes": {
+   "x^5 + x^4 - 4*x^3 - 3*x^2 + 3*x + 1": 0,
+   "x^7 - 3*x^6 + 5*x^5 - 2*x^4 - x^3 + 4*x^2 - x + 1": 1
+  },
+  "status": "conjecture C8",
+  "method": "SnapPy Ptolemy variety, N = 2, Sage engine [exact]; A(x = 1, L) of the recurrence classical limit [exact count]",
+  "orbit_labels": "minimal polynomial of the Ptolemy number field (SnapPy, pantry triangulation)",
+  "label": "classes [exact]; N is the prediction of conjecture C8, observed independently only where check C15 says so",
+  "source": "computed"
+ }
+}

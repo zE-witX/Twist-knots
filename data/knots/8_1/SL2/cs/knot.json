@@ -1,0 +1,72 @@
+{
+ "schema": "knot/1",
+ "knot": "8_1",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "ours",
+ "label": "[exact] names, triangulation and polynomials; [num] volume and Chern-Simons invariant (digits as given)",
+ "source": "SnapPy 3.3.2 identify(), ManifoldHP; spherogram tangles",
+ "names": {
+  "identify": [
+   "m074(0,0)",
+   "8_1(0,0)",
+   "K5_2(0,0)",
+   "K8a11(0,0)"
+  ],
+  "family": "twist",
+  "twist_p": -3,
+  "two_bridge": [
+   13,
+   2
+  ],
+  "continued_fraction": [
+   6,
+   2
+  ],
+  "pretzel_n": null
+ },
+ "triangulation": {
+  "isosig": "fLAMcbccdeemejdhn_aBbb",
+  "N": 5,
+  "solution_type": "all tetrahedra positively oriented",
+  "search": {
+   "attempts": 60,
+   "tetrahedra_seen": [
+    5
+   ],
+   "distinct_isosigs": 1,
+   "positively_oriented": 1
+  }
+ },
+ "triangulation_2": null,
+ "cusps": 1,
+ "volume": {
+  "value": "3.427205246274016219863539590053306030705839370723805347262267027",
+  "label": "[num] ManifoldHP"
+ },
+ "chern_simons": {
+  "value": "-0.222133120842043014146718651809174556981953405491559612209",
+  "label": "[num] ManifoldHP (SnapPy normalisation)"
+ },
+ "complex_volume_snappy": "3.4272052462740162198635395900533060307058393707238053472623 - 4.3847320541806841342591994315248148596392023955388791370247*I",
+ "riley_polynomial": {
+  "value": "u**6 - 9*u**5 + 29*u**4 - 40*u**3 + 22*u**2 - 3*u + 1",
+  "convention": "W_11 for rho(x)=[[1,1],[0,1]], rho(y)=[[1,0],[-u,1]], b(alpha,beta)",
+  "label": "[exact]"
+ },
+ "level": {
+  "N": 1,
+  "classes": {
+   "y**6 + 9*y**5 + 29*y**4 + 40*y**3 + 22*y**2 + 3*y + 1": 1
+  },
+  "status": "conjecture C8",
+  "method": "longitude eigenvalue on the Riley factors [exact]; SnapPy Ptolemy variety, N = 2, Sage engine [exact]; A(x = 1, L) of the recurrence classical limit [exact count]",
+  "orbit_labels": "Riley factors in y (rho(a) = [[1,1],[0,1]], rho(b) = [[1,0],[-y,1]], W_11)",
+  "label": "classes [exact]; N is the prediction of conjecture C8, observed independently only where check C15 says so",
+  "source": "computed"
+ }
+}

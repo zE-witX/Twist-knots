@@ -1,0 +1,171 @@
+{
+ "schema": "classical/1",
+ "knot": "9_2",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "known",
+ "label": "known",
+ "source": "knot definition file (see per-item sources)",
+ "items": {
+  "alexander_z": {
+   "value": "1 + (4)*z^2",
+   "source": "computed",
+   "status": "known"
+  },
+  "alexander_t": {
+   "value": "(4)*t + (-7) + (4)*t^-1",
+   "source": "twistcheck with n = -p (symmetric normalisation)",
+   "status": "known"
+  }
+ },
+ "riley_from_formula": "u**7 - u**6 + 6*u**5 - 5*u**4 + 10*u**3 - 6*u**2 + 4*u - 1",
+ "a1": {
+  "chirality": {
+   "convention": "Masbaum K_4",
+   "snappy_reference_manifold": "9_2",
+   "diagram": "spherogram Link('9_2')",
+   "jones_diagram_t": {
+    "-10": -1.0,
+    "-9": 1.0,
+    "-8": -1.0,
+    "-7": 2.0,
+    "-6": -2.0,
+    "-5": 2.0,
+    "-4": -2.0,
+    "-3": 2.0,
+    "-2": -1.0,
+    "-1": 1.0
+   },
+   "J2_ours_q": {
+    "1": 1,
+    "2": -1,
+    "3": 2,
+    "4": -2,
+    "5": 2,
+    "6": -2,
+    "7": 2,
+    "8": -1,
+    "9": 1,
+    "10": -1
+   },
+   "amphichiral": false,
+   "ours_equals_diagram": false,
+   "diagram_equals_reference": true,
+   "cs_reference": 0.007707447703672846,
+   "cs_pantry_triangulation": 0.007707447703672846,
+   "ours_equals_snappy_reference": false,
+   "pantry_triangulation_equals_snappy_reference": true,
+   "pantry_triangulation_equals_ours": false,
+   "rule": "same knot <=> J_2(q) = V(t = q), V from the Kauffman bracket with A = t^(-1/4)"
+  },
+  "nz_reduced_dimension": {
+   "tetrahedra": 5,
+   "min_rank_B": 2,
+   "quad": [
+    2,
+    0,
+    2,
+    2,
+    1
+   ]
+  },
+  "n_galois_sectors_snappy": 7,
+  "a_polynomial_classical_limit": {
+   "chirality": "SnapPy 9_2",
+   "content": "-1",
+   "factors": [
+    {
+     "factor": "L^7*x^15 - 3*L^6*x^15 + 6*L^6*x^14 + 4*L^6*x^13 - L^6*x^7 + L^6*x^6 + 3*L^5*x^15 - 12*L^5*x^14 + 5*L^5*x^13 + 15*L^5*x^12 + 10*L^5*x^11 - 5*L^5*x^7 + 8*L^5*x^5 - 3*L^5*x^4 - L^4*x^15 + 6*L^4*x^14 - 12*L^4*x^13 + 2*L^4*x^12 + 5*L^4*x^11 + 15*L^4*x^10 + 20*L^4*x^9 - 15*L^4*x^7 + 16*L^4*x^5 + 9*L^4*x^4 - 13*L^4*x^3 + 3*L^4*x^2 + 3*L^3*x^13 - 13*L^3*x^12 + 9*L^3*x^11 + 16*L^3*x^10 - 15*L^3*x^8 + 20*L^3*x^6 + 15*L^3*x^5 + 5*L^3*x^4 + 2*L^3*x^3 - 12*L^3*x^2 + 6*L^3*x - L^3 - 3*L^2*x^11 + 8*L^2*x^10 - 5*L^2*x^8 + 10*L^2*x^4 + 15*L^2*x^3 + 5*L^2*x^2 - 12*L^2*x + 3*L^2 + L*x^9 - L*x^8 + 4*L*x^2 + 6*L*x - 3*L + 1",
+     "mult": 1,
+     "L_degree": 7,
+     "x_degree": 15
+    },
+    {
+     "factor": "x + 1",
+     "mult": 6,
+     "L_degree": 0,
+     "x_degree": 1
+    },
+    {
+     "factor": "x - 1",
+     "mult": 7,
+     "L_degree": 0,
+     "x_degree": 1
+    }
+   ],
+   "L_degree_total": 7,
+   "convention": "A_cl(x, L) = sum_j A_j(x, q = 1) L^j of the pantry recurrence (SnapPy chirality); x = q^n"
+  },
+  "sectors_x1": [
+   {
+    "label": "s1",
+    "kind": "non-abelian",
+    "V_1": "(19.891347721733388420928871807157284376066451424240492022616461555 + 3.4866601462950435898006128915367003198421186664239660615017870182j)",
+    "map_vs_neumann": "-N + (-9) pi^2/6",
+    "multiplicity": 1,
+    "status": "done",
+    "digits": 60
+   },
+   {
+    "label": "s2",
+    "kind": "non-abelian",
+    "V_1": "(7.9997933685016938646188992763372610042545189118394869490265848427 + 2.9212599842290674229510202636734893845617069590005628581610303955j)",
+    "map_vs_neumann": "-N + (3) pi^2/6",
+    "multiplicity": 1,
+    "status": "done",
+    "digits": 60
+   },
+   {
+    "label": "s3",
+    "kind": "non-abelian",
+    "V_1": "(1.2678218911370169307158014185022146895968246523938802676445491509 + 1.832611138840416421980478944795742044114121220292594194879808327j)",
+    "map_vs_neumann": "-N + (15) pi^2/6",
+    "multiplicity": 1,
+    "status": "done",
+    "digits": 60
+   },
+   {
+    "label": "s4",
+    "kind": "non-abelian",
+    "V_1": "(-0.74523362305627315599261417138263851717234343470977315783065306835 - 4.21687917729220928973942962050800760308398455294740302003110521e-81j)",
+    "map_vs_neumann": "-N + (-39) pi^2/6",
+    "multiplicity": 1,
+    "status": "done",
+    "digits": 60
+   },
+   {
+    "label": "s5",
+    "kind": "non-abelian",
+    "V_1": "(1.2678218911370169307158014185022146895968246523938802676445491509 - 1.832611138840416421980478944795742044114121220292594194879808327j)",
+    "map_vs_neumann": "-conjN + (15) pi^2/6",
+    "multiplicity": 1,
+    "status": "done",
+    "digits": 60
+   },
+   {
+    "label": "s6",
+    "kind": "non-abelian",
+    "V_1": "(7.9997933685016938646188992763372610042545189118394869490265848427 - 2.9212599842290674229510202636734893845617069590005628581610303955j)",
+    "map_vs_neumann": "-conjN + (3) pi^2/6",
+    "multiplicity": 1,
+    "status": "done",
+    "digits": 60
+   },
+   {
+    "label": "s7",
+    "kind": "non-abelian",
+    "V_1": "(19.891347721733388420928871807157284376066451424240492022616461555 - 3.4866601462950435898006128915367003198421186664239660615017870182j)",
+    "map_vs_neumann": "-conjN + (-9) pi^2/6",
+    "multiplicity": 1,
+    "status": "done",
+    "digits": 60
+   }
+  ],
+  "branch_rule": "V_sigma = critical value of the cyclotomic potential of the Habiro sum (computed in the equivalent Lovejoy-Osburn I form K^I_(1,p)), integer-lifted (V = W - 2 pi i n.t), V_{sigma_0} = 0",
+  "status": "done"
+ }
+}

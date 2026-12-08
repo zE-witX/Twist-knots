@@ -1,0 +1,108 @@
+{
+ "schema": "critical_stokes_public/1",
+ "knot": "4_1",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "conjectural",
+ "label": "conjectural (radial formula)",
+ "conventions": {
+  "theta3": "theta3(t) = sum_{n in Z} t^{n^2}",
+  "qt": "q~ = e^{-2 pi i/tau}",
+  "completeness": "x_+-: positive-real-axis automorphism and imaginary-axis factor only; the half-plane automorphisms and S_minus are not in this release"
+ },
+ "points": [
+  {
+   "id": "x_plus",
+   "basis": "(Phi0^(-1), Phi1^(0), Phi1^(-1)): determinations of the critical series, Phi0^(j)(h) = Phi0(e^{i pi j} h) = zeta^{-j} Phi_A + Phi_Q + zeta^j Phi_B, j in Z/3, zeta = e^{2 pi i/3}; Phi1^(j) = Phi0^(j) - Phi0^(j-1)",
+   "normalisation": "critical series of critical_series.json (Habiro normalisation); entries: dict \"k,n\" -> integer coefficient of q~^k x~^n, x~ = e^{u_*/tau} = 1/a",
+   "S_plus": [
+    [
+     {
+      "0,0": 1
+     },
+     {
+      "0,-1": 1
+     },
+     {}
+    ],
+    [
+     {},
+     {
+      "0,0": 1
+     },
+     {}
+    ],
+    [
+     {},
+     {
+      "0,-1": -1,
+      "0,-2": -1
+     },
+     {
+      "0,0": 1
+     }
+    ]
+   ],
+   "S_plus_definition": "Stokes automorphism across the positive real tau-axis (s_I = S_plus s_IV): S_plus = 1 + a E01 - (a + a^2) E21, a = 1/x~",
+   "S_minus": null,
+   "S_minus_status": "not recorded in this release",
+   "axis_factor": {
+    "matrix": "[[1, -e, -e], [0, 1 + c, c], [0, -c, 1 - c]]",
+    "ray": "imaginary tau-axis, upper half-plane (arg tau = pi/2); S_iR does not depend on a"
+   },
+   "axis_series": [
+    {
+     "name": "1 + c",
+     "coefficients": [
+      "1",
+      "2",
+      "7",
+      "14",
+      "30",
+      "56",
+      "105",
+      "182",
+      "317",
+      "524",
+      "861",
+      "1372",
+      "2167"
+     ],
+     "closed_form": "theta3(qt^2)/(qt;qt)_inf^2",
+     "checked_to": 12
+    },
+    {
+     "name": "-e",
+     "coefficients": [
+      "0",
+      "1",
+      "-3",
+      "-7",
+      "-17",
+      "-37",
+      "-76",
+      "-139",
+      "-255",
+      "-434",
+      "-735",
+      "-1198",
+      "-1928"
+     ],
+     "closed_form": "-(theta3(qt^2)/(qt;qt)_inf^2 - theta3(qt)/(qt;qt)_inf)",
+     "checked_to": 12
+    }
+   ],
+   "label": "[exact] through q~^12, given the exact resurgent (radial) identity at x_+; conjectural (radial formula)"
+  },
+  {
+   "id": "x_minus",
+   "same_as": "x_plus",
+   "relation": "same data as x_plus by the Weyl symmetry x -> 1/x",
+   "label": "[exact] through q~^12; conjectural (radial formula)"
+  }
+ ]
+}

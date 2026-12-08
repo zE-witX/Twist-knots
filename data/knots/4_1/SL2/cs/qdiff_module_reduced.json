@@ -1,0 +1,91 @@
+{
+ "schema": "qdiff_module/1",
+ "knot": "4_1",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "known",
+ "label": "[exact] guessed by exact linear algebra on block series; validated on held-out series",
+ "kind": "qdiff_module_reduced",
+ "source": "computed",
+ "ring": "Q(q,x)[M,M^-1], M = q^m; generators R_m = (f_m, f_{m+1}) with f = calA, calB",
+ "generators": {
+  "rows": [
+   "f_m",
+   "f_{m+1}"
+  ],
+  "columns": [
+   "calA_m = alpha A_m",
+   "calB_m = beta B_m"
+  ],
+  "J_relation": "J_m = transpose of R_m; J_{m+1} = J_m M^T"
+ },
+ "multipliers": {
+  "note": "calA(qx) = D_A * [plain summand at qx with x^{m} -> M x^{m}]",
+  "calA": "q^2*x^2/((1 - q*x^2)*(1 - q^2*x^2))",
+  "calB": "(1 - q*x^2)*(1 - x^2)/x^2"
+ },
+ "M": {
+  "direction": "R_{m+1} = M R_m",
+  "text": [
+   [
+    "0",
+    "1"
+   ],
+   [
+    "-1",
+    "-(q*x*M - x^2 - 1)/(x)"
+   ]
+  ]
+ },
+ "N": {
+  "direction": "R_m(q x) = N R_m(x)",
+  "text": [
+   [
+    "(q*x^2 - q*x*M - 1)/(M)",
+    "-(q*x^2 - 1)/(M*x)"
+   ],
+   [
+    "(q*x^2 - 1)/(M*x*q)",
+    "-(q*x^2 + q*x*M - 1)/(M*x^2*q)"
+   ]
+  ]
+ },
+ "det_M": "1",
+ "det_N": "q",
+ "flatness": "Mat_m(qx,M) N(x,M) = N(x,qM) Mat_m(x,M): 0 failures at 16 random points in two primes",
+ "classical": {
+  "apoly": "L^2*x^2 - L*x^4 + L*x^3 + 2*L*x^2 + L*x - L + x^2",
+  "result": "char poly of N(q=1,M=1) = A(x, lambda) up to the monomial; amphichiral: all four forms pass",
+  "scale": "L = lambda"
+ },
+ "chirality": "amphichiral",
+ "validation": {
+  "primes": [
+   "2305843009213693951",
+   "2305843009213693921"
+  ],
+  "series_order_q": 74,
+  "mismatches": 0
+ },
+ "comparison": {
+  "CLAUDE_3_3_M": "exact: M^T = lower-right block of [[1,0,1],[0,0,-1],[0,1,x+1/x-q^{m+1}]]",
+  "failures": {
+   "M": 0,
+   "N_row0": 0,
+   "N_row1": 0,
+   "wronskian": 0
+  }
+ },
+ "checks": {
+  "flatness_fails": 0,
+  "series_validation": {
+   "prime": "2^61-1 fit; 2305843009213693921 validation",
+   "order_q": 74,
+   "mismatches": 0
+  }
+ }
+}

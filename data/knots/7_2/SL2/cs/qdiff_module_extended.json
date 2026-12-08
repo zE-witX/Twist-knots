@@ -1,0 +1,447 @@
+{
+ "schema": "qdiff_module/1",
+ "knot": "7_2",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "ours",
+ "label": "[exact] from the pantry recurrence and the reduced N; x-direction checked on the colored Jones tables; m-direction: see status_m",
+ "kind": "qdiff_module_extended",
+ "source": "recurrence.json, colored_jones.json",
+ "ring": "rational functions of q , x",
+ "shape": "N_ext = [[1, 0], [eps, rho N]], block lower triangular: 1 + r, first row and column the trivial object, lower-right block the reduced matrix times the scalar rho",
+ "reduced_frame": "BAS rows (0,0), (0,-1), (-1,0), (-1,-1), (-2,-1) at m = 0 (cones_reduced, relation a_0 eliminated)",
+ "order_r": 5,
+ "recurrence": {
+  "convention": "B + sum_j A_j J(q^j x) = 0 (recurrence.json, SnapPy chirality)",
+  "block_form": "mirror = 1: B(1/q,1/x) + sum A_j(1/q,1/x) J(q^j x) = 0 in the block variables, J = Masbaum J_N(q); mirror = 0: as stored",
+  "mirror": 1
+ },
+ "hit": "A-hat acts on the m = 0 row: A-hat (g f_0) = 0 for all columns f_0 of the reduced system, g(qx)/g(x) = rho [scan over the rows of the basis and descendants within q^-8 .. q^8: only the rows equal to m = 0 hit]",
+ "comparison": {},
+ "rho": "-x^5*q^4*(x - 1)/((q*x - 1))",
+ "generators": {
+  "frame": "V_ext = (1, Y), (J(x), ..., J(q^(r-1) x))^T = Gamma(x) Y(x), Gamma row j = prod_{i<j} rho(q^i x) * e_0 N(q^(j-1) x)...N(x)"
+ },
+ "eps": {
+  "text": [
+   "0",
+   "-(q^4*x^2 + q^2*x + 1)*(q^5*x^2 - 1)/(x^3*q^4*(q^3*x - 1)*(q^4*x - 1)*(q*x - 1)^2)",
+   "-(q^5*x^2 - 1)/(x*(q^2*x - 1)*(q^3*x - 1)*(q^4*x - 1)*(q*x - 1)^2)",
+   "-(q^2*x + q + 1)*(q^5*x^2 - 1)/(x^2*q^2*(q^3*x - 1)*(q^4*x - 1)*(q*x - 1)^2)",
+   "-(q^5*x^2 - 1)*(q^7*x^4 + q^6*x^3 - q^4*x^2 - q^3*x^2 - q^3*x - q^2*x + 1)/(x^4*q^5*(q^2*x - 1)*(q^3*x - 1)*(q^4*x - 1)*(q*x - 1)^2)"
+  ],
+  "formula": "Y(qx) = rho N Y + eps, eps = Gamma(qx)^-1 (0,...,0,-B/A_r)^T",
+  "text_check_failures": 0,
+  "degrees": {
+   "num_q": [
+    0,
+    12
+   ],
+   "num_x": [
+    0,
+    6
+   ],
+   "den_q": [
+    0,
+    16
+   ],
+   "den_x": [
+    1,
+    9
+   ]
+  }
+ },
+ "validation": {
+  "all_j_failures": 0,
+  "colored_jones_table": {
+   "tested": 42,
+   "failures": 0,
+   "prime": "2305843009213693907",
+   "table_N_max": 20
+  }
+ },
+ "status_m": {
+  "status": "open",
+  "reason": "as for 6_1"
+ },
+ "note": "extension class in x exact; the Habiro descendant operator of order 8 lives on another index",
+ "module_relations": {
+  "source_moment_module_4_1": {
+   "statement": "E(yX) = B_src(X,y) E(X) + b_src(X,y)",
+   "derivation": [
+    "rows 2..5: FULL_RADIAL (11) at (z, Q) = (X, y): (1-yX)(F_m(yX) - X F_{m-1}(yX)) = (1-X)(F_{m-1}(X) - yX F_m(X)); (11) is Weyl self-dual (the relation for F_m(1/z) at z = 1/(Qw) is the relation for F_m at w; ratio -1), so it holds for F^sym",
+    "row 1 and b_src: homogeneous exact linear solve D E_0(yX) = sum_k P_k E_k(X) + P_5 on the series, unknown Laurent polynomials D, P_k, P_5 (X^-1..X^9, y^0..y^7), no input from the block side; all null vectors give the same rational row (unique relation): True"
+   ],
+   "fit": {
+    "equations": 817,
+    "unknowns": 616,
+    "nullity": 6,
+    "box": [
+     26,
+     22
+    ],
+    "monomials_X": [
+     -1,
+     9
+    ],
+    "monomials_y": [
+     0,
+     7
+    ]
+   },
+   "unique_relation": true,
+   "B_src": [
+    [
+     "(X - 1)*(X**7*y**4 + X**7*y**3 - X**6*y**4 + X**6*y**3 + X**6*y**2 - X**5*y**3 + X**5*y**2 + X**5*y + X**3*y**2 - X**3*y - X**3 + X**2*y**2 - X**2*y - X**2 - X*y - X - y)/(X**7*y**4*(X*y - 1))",
+     "-(X - 1)*(X**2*y - 1)*(X**5*y**3 + X**4*y**3 + 2*X**4*y**2 + X**4*y + 2*X**3*y**2 + 2*X**3*y - X**2*y**3 + 2*X**2*y**2 + 3*X**2*y + X**2 - X*y**3 + X*y**2 + 2*X*y + y**2 + y)/(X**7*y**5*(X*y - 1))",
+     "-(X - 1)*(X**2*y - 1)*(-X**4*y**3 - X**4*y**2 - X**4*y + X**3*y**4 + X**3*y**3 - X**3*y**2 - 2*X**3*y - X**3 - X**2*y**4 + X**2*y**3 - X**2*y**2 - 3*X**2*y - X**2 + X*y**3 - 2*X*y - X - y)/(X**7*y**5*(X*y - 1))",
+     "(X - 1)*(X**2*y - 1)*(-X**2*y**2 - X**2*y - X**2 + X*y**3 + X*y**2 - X*y - X - y - 1)/(X**6*y**5*(X*y - 1))",
+     "(X - 1)*(X**2*y - 1)/(X**5*y**5*(X*y - 1))"
+    ],
+    [
+     "(X - 1)*(X**2*y - 1)*(X**6*y**4 + X**5*y**3 + X**5*y**2 + X**4*y**2 + X**4*y + 2*X**3*y + X**3 + X**2*y + X**2 + X*y + X + y)/(X**8*y**5*(X*y - 1))",
+     "-(X - 1)*(X**7*y**6 + X**7*y**4 + X**6*y**4 + 2*X**6*y**3 + X**6*y**2 + X**5*y**3 + 2*X**5*y**2 - X**4*y**4 + X**4*y**3 + X**4*y**2 - X**3*y**4 + X**3*y**3 - 2*X**3*y + 2*X**2*y**3 - X**2*y**2 - 3*X**2*y - X**2 + X*y**3 - X*y**2 - 2*X*y - y**2 - y)/(X**8*y**6*(X*y - 1))",
+     "-(X - 1)*(X**2*y - 1)*(-X**4*y**3 - X**4*y**2 - X**4*y + X**3*y**4 + X**3*y**3 - X**3*y**2 - 2*X**3*y - X**3 - X**2*y**4 + X**2*y**3 - X**2*y**2 - 3*X**2*y - X**2 + X*y**3 - 2*X*y - X - y)/(X**8*y**6*(X*y - 1))",
+     "(X - 1)*(X**2*y - 1)*(-X**2*y**2 - X**2*y - X**2 + X*y**3 + X*y**2 - X*y - X - y - 1)/(X**7*y**6*(X*y - 1))",
+     "(X - 1)*(X**2*y - 1)/(X**6*y**6*(X*y - 1))"
+    ],
+    [
+     "(X - 1)*(X**2*y - 1)*(X**6*y**4 + X**5*y**3 + X**5*y**2 + X**4*y**2 + X**4*y + 2*X**3*y + X**3 + X**2*y + X**2 + X*y + X + y)/(X**9*y**6*(X*y - 1))",
+     "(X - 1)*(X**2*y - 1)*(X**7*y**6 - X**5*y**3 - X**4*y**3 - 2*X**4*y**2 - X**4*y - 2*X**3*y**2 - 2*X**3*y + X**2*y**3 - 2*X**2*y**2 - 3*X**2*y - X**2 + X*y**3 - X*y**2 - 2*X*y - y**2 - y)/(X**9*y**7*(X*y - 1))",
+     "-(X - 1)*(X**8*y**7 - X**6*y**4 - X**6*y**3 - X**6*y**2 + X**5*y**5 + X**5*y**4 - X**5*y**3 - 2*X**5*y**2 - X**5*y - X**4*y**5 + X**4*y**4 - 2*X**4*y**2 - X**3*y**3 - X**3*y**2 + X**3*y + X**3 + X**2*y**4 - X**2*y**3 + 3*X**2*y + X**2 - X*y**3 + 2*X*y + X + y)/(X**9*y**7*(X*y - 1))",
+     "(X - 1)*(X**2*y - 1)*(-X**2*y**2 - X**2*y - X**2 + X*y**3 + X*y**2 - X*y - X - y - 1)/(X**8*y**7*(X*y - 1))",
+     "(X - 1)*(X**2*y - 1)/(X**7*y**7*(X*y - 1))"
+    ],
+    [
+     "(X - 1)*(X**2*y - 1)*(X**6*y**4 + X**5*y**3 + X**5*y**2 + X**4*y**2 + X**4*y + 2*X**3*y + X**3 + X**2*y + X**2 + X*y + X + y)/(X**10*y**7*(X*y - 1))",
+     "(X - 1)*(X**2*y - 1)*(X**7*y**6 - X**5*y**3 - X**4*y**3 - 2*X**4*y**2 - X**4*y - 2*X**3*y**2 - 2*X**3*y + X**2*y**3 - 2*X**2*y**2 - 3*X**2*y - X**2 + X*y**3 - X*y**2 - 2*X*y - y**2 - y)/(X**10*y**8*(X*y - 1))",
+     "(X - 1)*(X**2*y - 1)*(X**8*y**7 + X**4*y**3 + X**4*y**2 + X**4*y - X**3*y**4 - X**3*y**3 + X**3*y**2 + 2*X**3*y + X**3 + X**2*y**4 - X**2*y**3 + X**2*y**2 + 3*X**2*y + X**2 - X*y**3 + 2*X*y + X + y)/(X**10*y**8*(X*y - 1))",
+     "-(X - 1)*(X**8*y**8 + X**4*y**3 + X**4*y**2 + X**4*y - X**3*y**4 - X**3*y**3 + X**3*y**2 + X**3*y - X**2 + X*y**3 + X*y**2 - X*y - X - y - 1)/(X**9*y**8*(X*y - 1))",
+     "(X - 1)*(X**2*y - 1)/(X**8*y**8*(X*y - 1))"
+    ],
+    [
+     "(X - 1)*(X**2*y - 1)*(X**6*y**4 + X**5*y**3 + X**5*y**2 + X**4*y**2 + X**4*y + 2*X**3*y + X**3 + X**2*y + X**2 + X*y + X + y)/(X**11*y**8*(X*y - 1))",
+     "(X - 1)*(X**2*y - 1)*(X**7*y**6 - X**5*y**3 - X**4*y**3 - 2*X**4*y**2 - X**4*y - 2*X**3*y**2 - 2*X**3*y + X**2*y**3 - 2*X**2*y**2 - 3*X**2*y - X**2 + X*y**3 - X*y**2 - 2*X*y - y**2 - y)/(X**11*y**9*(X*y - 1))",
+     "(X - 1)*(X**2*y - 1)*(X**8*y**7 + X**4*y**3 + X**4*y**2 + X**4*y - X**3*y**4 - X**3*y**3 + X**3*y**2 + 2*X**3*y + X**3 + X**2*y**4 - X**2*y**3 + X**2*y**2 + 3*X**2*y + X**2 - X*y**3 + 2*X*y + X + y)/(X**11*y**9*(X*y - 1))",
+     "(X - 1)*(X**2*y - 1)*(X**8*y**8 - X**2*y**2 - X**2*y - X**2 + X*y**3 + X*y**2 - X*y - X - y - 1)/(X**10*y**9*(X*y - 1))",
+     "-(X - 1)*(X**8*y**9 - X**2*y + 1)/(X**9*y**9*(X*y - 1))"
+    ]
+   ],
+   "b_src": [
+    "(X**2*y - 1)/(X**4*y*(X*y - 1))",
+    "(X**2*y - 1)/(X**5*y**2*(X*y - 1))",
+    "(X**2*y - 1)/(X**6*y**3*(X*y - 1))",
+    "(X**2*y - 1)/(X**7*y**4*(X*y - 1))",
+    "(X**2*y - 1)/(X**8*y**5*(X*y - 1))"
+   ],
+   "verification": {
+    "box_a_b": [
+     34,
+     30
+    ],
+    "nonzero_residual_coefficients_per_row": [
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    "fit_box": [
+     26,
+     22
+    ],
+    "held_out": "coefficients with deg_a in (26, 34] or deg_b in (22, 30] were not used by the fit",
+    "pass_": true
+   },
+   "det_B_src": "-(X - 1)**5/(X**11*y**3*(X*y - 1)**5)"
+  },
+  "block_shift_4_2": {
+   "statement": "Z_B(yX) = K(X,y) Z_B(X), Z_B = (Z_00, Z_01, Z_10, Z_11, Z_21)",
+   "variant": "K = N_BAS(x -> X, q -> y): BAS_frame N of qdiff_module_reduced.json (rows (0,0),(0,-1),(-1,0),(-1,-1),(-2,-1) = Z_B order), the x-module of the blocks read at the dual variables with nome y = 1/q~; this is the Nt = N_BAS(q = 1/qt) of conjugation_law (test A there: Y(T xt) D(xt) = Nt(xt) Y(xt), T: xt -> xt/qt = yX). The per-family multipliers D_j of that test are not part of K (they are absorbed by the block prefactors); the scalar normalisation of K is therefore fixed here by 4.3 together with rho.",
+   "K": [
+    [
+     "1/(X**2*y**2)",
+     "(X**2*y - 1)/(X**2*y**3)",
+     "(X**2*y - 1)/(X**2*y**2)",
+     "-(X + 1)*(X**2*y - 1)/(X**2*y**3)",
+     "(X**2*y - 1)/(X*y**3)"
+    ],
+    [
+     "(X**2*y - 1)*(X**2*y + X + 1)/(X**4*y**2)",
+     "(X**4*y**3 + X**2*y - 1)/(X**2*y**3)",
+     "(X**2*y - 1)*(X**3*y**2 + X*y + X - 1)/(X**3*y**2)",
+     "-(X + 1)*(X**2*y - 1)*(X**2*y**2 + y + 1)/(X**2*y**3)",
+     "(X**2*y - 1)*(X**2*y**2 + y + 1)/(X*y**3)"
+    ],
+    [
+     "0",
+     "(X**2*y - 1)/(X**4*y**5)",
+     "1/(X**2*y**3)",
+     "-(X + 1)*(X**2*y - 1)/(X**4*y**5)",
+     "(X**2*y - 1)/(X**3*y**5)"
+    ],
+    [
+     "(X**2*y - 1)*(X**2*y + X + 1)/(X**6*y**4)",
+     "(X**2*y - 1)*(X**2*y**2 + y + 1)/(X**4*y**5)",
+     "(X**2*y - 1)*(X**3*y**2 + X*y + X - 1)/(X**5*y**4)",
+     "-(X**5*y**3 + X**4*y**3 + X**3*y + X**2*y - X*y - X - 2*y - 1)/(X**4*y**5)",
+     "(X**2*y - 1)*(X**2*y**2 + y + 1)/(X**3*y**5)"
+    ],
+    [
+     "(X**2*y - 1)*(X**2*y + X + 1)/(X**8*y**6)",
+     "(X**2*y - 1)*(X**2*y**2 + y + 1)/(X**6*y**7)",
+     "(X**2*y - 1)*(X**3*y**2 + X*y + X - 1)/(X**7*y**6)",
+     "-(X**2*y - 1)*(X**3*y**2 + X**2*y**2 + X*y + X + 2*y + 1)/(X**6*y**7)",
+     "(X**4*y**3 + X**2*y + X*y**2 - y - 1)/(X**5*y**7)"
+    ]
+   ],
+   "det_K": "1/(X**14*y**16)",
+   "det_N_BAS_stored": "1/(x^14*q^16)",
+   "det_check": true
+  },
+  "intertwiner_4_3": {
+   "identity": "rho [C(yX) B_src C(X)^-1]^T N_IV(yX) K(X,y) = N_IV(X), C = B^T (pattern of FULL_RADIAL (1); m_IV^T = B^T E), N_IV = S90^-1 N_I",
+   "rho": "-X**5*y**2*(X*y - 1)/(X - 1)",
+   "rho_derivation": "delta = kappa (X^{1/2} - X^{-1/2}), kappa = i sqrt(pi) x h^{-1/2} e^{-alpha_0(U)/h} q^{-13/12} / (x^{1/2} - x^{-1/2}),     alpha_0 = -pi^2/3 - 5U^2/2.  U -> U + 2 pi i at fixed x:  X^{1/2} -> y^{1/2} X^{1/2} (y^{1/2} = e^{pi i/tau});     e^{(5/2)U^2/h} -> X^5 y^{5/2} e^{(5/2)U^2/h};  x^{1/2} = e^{U/2} -> -x^{1/2} (sign of 1/(x^{1/2}-x^{-1/2}));     x, h, q unchanged.  rho = -X^5 y^{5/2} * y^{-1/2} (yX - 1)/(X - 1).",
+   "G": [
+    [
+     "-(X - 1)*(2*X**3*y + X**2*y - X - 1)/(X**4*y**2*(X*y - 1))",
+     "(X - 1)*(X**2*y - 1)/(X**5*y**2*(X*y - 1))",
+     "(X - 1)*(X + 1)*(X**2*y - 1)/(X**6*y**2*(X*y - 1))",
+     "-(X - 1)*(X**2*y - 1)/(X**5*y**2*(X*y - 1))",
+     "-(X - 1)*(X**2*y - 1)/(X**5*y**2*(X*y - 1))"
+    ],
+    [
+     "-(X - 1)*(X**2*y - 1)*(2*X**2*y + X*y + X + 1)/(X**2*(X*y - 1))",
+     "(X - 1)*(X**3*y**2 - X*y - 1)/(X**3*(X*y - 1))",
+     "(X - 1)*(X + 1)*(X*y + 1)*(X**2*y - 1)/(X**4*(X*y - 1))",
+     "-(X - 1)*(X*y + 1)*(X**2*y - 1)/(X**3*(X*y - 1))",
+     "-(X - 1)*(X*y + 1)*(X**2*y - 1)/(X**3*(X*y - 1))"
+    ],
+    [
+     "(X - 1)*(X + 1)*(X**2*y - 1)/(X**4*y**2*(X*y - 1))",
+     "-(X - 1)*(X**2*y - 1)/(X**5*y**2*(X*y - 1))",
+     "-(X - 1)*(2*X**5*y**2 + X**4*y**2 - X - 1)/(X**6*y**2*(X*y - 1))",
+     "(X - 1)*(X**2*y - 1)*(X**2*y + 1)/(X**5*y**2*(X*y - 1))",
+     "(X - 1)*(X**2*y - 1)*(X**2*y + 1)/(X**5*y**2*(X*y - 1))"
+    ],
+    [
+     "(X - 1)*(X + 1)*(X*y + 1)*(X**2*y - 1)/(X**4*y**2*(X*y - 1))",
+     "-(X - 1)*(X*y + 1)*(X**2*y - 1)/(X**5*y**2*(X*y - 1))",
+     "-(X - 1)*(X**2*y - 1)*(2*X**4*y**2 + X**3*y**2 + X**3*y + 2*X**2*y + X*y + X + 1)/(X**6*y**2*(X*y - 1))",
+     "(X - 1)*(X**5*y**3 - X*y - 1)/(X**5*y**2*(X*y - 1))",
+     "(X - 1)*(X*y + 1)*(X**2*y - 1)*(X**2*y + 1)/(X**5*y**2*(X*y - 1))"
+    ],
+    [
+     "(X - 1)*(X + 1)*(X**2*y - 1)/(X**6*y**4*(X*y - 1))",
+     "-(X - 1)*(X**2*y - 1)/(X**7*y**4*(X*y - 1))",
+     "-(X - 1)*(X + 1)*(X**2*y - 1)*(X**2*y + 1)/(X**8*y**4*(X*y - 1))",
+     "(X - 1)*(X**2*y - 1)*(X**2*y + 1)/(X**7*y**4*(X*y - 1))",
+     "-(X - 1)/(X**7*y**4*(X*y - 1))"
+    ]
+   ],
+   "residual_nonzero_entries": 0,
+   "pass_": true,
+   "variants": {
+    "rho with + sign (x^{1/2} sign dropped)": {
+     "nonzero_entries": 11,
+     "scalar_multiple_of_identity": "-1"
+    },
+    "pattern P = B instead of B^T": {
+     "nonzero_entries": 25,
+     "scalar_multiple_of_identity": null
+    },
+    "K^-1 instead of K": {
+     "nonzero_entries": 25,
+     "scalar_multiple_of_identity": null
+    }
+   },
+   "from_scratch": {
+    "method": "C unknown, entries Laurent polynomials in X (exponents shown) with constant coefficients at fixed rational y = y0 (so uniqueness is over Q(y)); equations at random rational X; exact integer nullspace",
+    "runs": [
+     {
+      "y0": "2/7",
+      "unknowns": 165,
+      "equations": 1000,
+      "nullity": 1,
+      "X_exponents": [
+       -4,
+       6
+      ],
+      "shape": "lower",
+      "all_solutions_proportional_to_B^T": [
+       true
+      ]
+     },
+     {
+      "y0": "2/7",
+      "unknowns": 275,
+      "equations": 1000,
+      "nullity": 1,
+      "X_exponents": [
+       -4,
+       6
+      ],
+      "shape": "full",
+      "all_solutions_proportional_to_B^T": [
+       true
+      ]
+     },
+     {
+      "y0": "-3/5",
+      "unknowns": 165,
+      "equations": 1000,
+      "nullity": 1,
+      "X_exponents": [
+       -4,
+       6
+      ],
+      "shape": "lower",
+      "all_solutions_proportional_to_B^T": [
+       true
+      ]
+     },
+     {
+      "y0": "-3/5",
+      "unknowns": 275,
+      "equations": 1000,
+      "nullity": 1,
+      "X_exponents": [
+       -4,
+       6
+      ],
+      "shape": "full",
+      "all_solutions_proportional_to_B^T": [
+       true
+      ]
+     }
+    ],
+    "verdict": "unique: the solution space is one-dimensional and equal to B^T (pattern up to a scalar in Q(y)), both for lower-triangular and for full 5x5 ansatz"
+   }
+  },
+  "trivial_row_shift_4_4": {
+   "statement": "m_IV(yX)^T = G m_IV(X)^T + u, G = B(yX)^T B_src B(X)^-T, u = B(yX)^T b_src; with 4.3: rho m_IV(yX) L_IV = m_IV(X) + rho u^T L_IV, L_IV = N_IV(yX) K N_IV(X)^-1",
+   "G": "= 4.3 G",
+   "u": [
+    "-(X**2*y - 1)/(X**5*y**2*(X*y - 1))",
+    "-(X*y + 1)*(X**2*y - 1)/(X**3*(X*y - 1))",
+    "(X**2*y - 1)*(X**2*y + 1)/(X**5*y**2*(X*y - 1))",
+    "(X*y + 1)*(X**2*y - 1)*(X**2*y + 1)/(X**5*y**2*(X*y - 1))",
+    "(X**2*y - 1)*(X**4*y**2 + X**2*y + 1)/(X**7*y**4*(X*y - 1))"
+   ],
+   "L_IV": [
+    [
+     "-(X**3*y**2 + X**2*y - X*y - 2)/(X**4*y)",
+     "-(X**2*y - 1)*(X**2*y + X*y + X + 2)/(X**3*y)",
+     "(X*y + 1)*(X**2*y - 1)/(X**2*y)",
+     "(X + 1)*(X*y + 1)*(X**2*y - 1)/(X**3*y)",
+     "(X*y + 1)*(X**2*y - 1)/(X**2*y)"
+    ],
+    [
+     "(X**2*y - 1)/(X**6*y**3)",
+     "(X**3*y + X**2*y - 1)/(X**5*y**3)",
+     "-(X**2*y - 1)/(X**4*y**3)",
+     "-(X + 1)*(X**2*y - 1)/(X**5*y**3)",
+     "-(X**2*y - 1)/(X**4*y**3)"
+    ],
+    [
+     "(X*y + 1)*(X**2*y - 1)/(X**4*y)",
+     "(X + 1)*(X*y + 1)*(X**2*y - 1)/(X**3*y)",
+     "-(X**5*y**3 + X**4*y**2 - X*y - 2)/(X**4*y**2)",
+     "-(X**2*y - 1)*(X**4*y**2 + X**3*y**2 + X**3*y + 2*X**2*y + X*y + X + 2)/(X**5*y**2)",
+     "-(X*y + 1)*(X**2*y - 1)*(X**2*y + 1)/(X**4*y**2)"
+    ],
+    [
+     "-(X**2*y - 1)/(X**4*y)",
+     "-(X + 1)*(X**2*y - 1)/(X**3*y)",
+     "(X**2*y - 1)*(X**2*y + 1)/(X**4*y**2)",
+     "(X**5*y**2 + X**4*y**2 - 1)/(X**5*y**2)",
+     "(X**2*y - 1)*(X**2*y + 1)/(X**4*y**2)"
+    ],
+    [
+     "-y*(X**2*y - 1)/X**2",
+     "-y*(X + 1)*(X**2*y - 1)/X",
+     "(X**2*y - 1)*(X**2*y + 1)/X**2",
+     "(X + 1)*(X**2*y - 1)*(X**2*y + 1)/X**3",
+     "X**2*y**2"
+    ]
+   ],
+   "mirror": "Phi_hat_III(X) = Kd Pi Phi_hat_IV(1/X) (N_III = Kd Pi N_IV(1/X) T^-, T^- Z_B(X) = Z_B(1/X)), Kd = -Lambda = diag(-1,-1,-1,-1,-X^2); m_III = m_IV(1/X) Kd^-1 Pi; hence L_III = Kd(yX) Pi L_IV(1/(yX))^-1 Pi Kd(X)^-1 and u_III^T = -rho^-1 u_IV(1/(yX))^T L_IV(1/(yX)) Kd(yX)^-1 Pi (rho(1/(yX)) = 1/rho(X))",
+   "L_III": [
+    [
+     "(X**3*y + X**2*y - 1)/(X**5*y)",
+     "(X**2*y - 1)/(X**2*y)",
+     "-(X + 1)*(X**2*y - 1)/(X**3*y)",
+     "-(X**2*y - 1)/(X**2*y)",
+     "-(X**2*y - 1)/(X**2*y)"
+    ],
+    [
+     "-(X**2*y - 1)*(X**2*y + X*y + X + 2)/(X**7*y**3)",
+     "-(X**3*y**2 + X**2*y - X*y - 2)/(X**4*y**3)",
+     "(X + 1)*(X*y + 1)*(X**2*y - 1)/(X**5*y**3)",
+     "(X*y + 1)*(X**2*y - 1)/(X**4*y**3)",
+     "(X*y + 1)*(X**2*y - 1)/(X**4*y**3)"
+    ],
+    [
+     "-(X + 1)*(X**2*y - 1)/(X**5*y)",
+     "-(X**2*y - 1)/(X**2*y)",
+     "(X**5*y**2 + X**4*y**2 - 1)/(X**5*y**2)",
+     "(X**2*y - 1)*(X**2*y + 1)/(X**4*y**2)",
+     "(X**2*y - 1)*(X**2*y + 1)/(X**4*y**2)"
+    ],
+    [
+     "(X + 1)*(X*y + 1)*(X**2*y - 1)/(X**5*y)",
+     "(X*y + 1)*(X**2*y - 1)/(X**2*y)",
+     "-(X**2*y - 1)*(X**4*y**2 + X**3*y**2 + X**3*y + 2*X**2*y + X*y + X + 2)/(X**5*y**2)",
+     "-(X**5*y**3 + X**4*y**2 - X*y - 2)/(X**4*y**2)",
+     "-(X*y + 1)*(X**2*y - 1)*(X**2*y + 1)/(X**4*y**2)"
+    ],
+    [
+     "-y*(X + 1)*(X**2*y - 1)/X**3",
+     "-y*(X**2*y - 1)",
+     "(X + 1)*(X**2*y - 1)*(X**2*y + 1)/X**3",
+     "(X**2*y - 1)*(X**2*y + 1)/X**2",
+     "X**2*y**2"
+    ]
+   ],
+   "u_III": [
+    "(X*y + 1)*(X**2*y - 1)/(X**5*y**2*(X*y - 1))",
+    "(X**2*y - 1)/(X**3*(X*y - 1))",
+    "-(X*y + 1)*(X**2*y - 1)*(X**2*y + 1)/(X**5*y**2*(X*y - 1))",
+    "-(X**2*y - 1)*(X**2*y + 1)/(X**5*y**2*(X*y - 1))",
+    "-(X**2*y - 1)*(X**4*y**2 + X**2*y + 1)/(X**7*y**4*(X*y - 1))"
+   ],
+   "extended_law": "S^-(yX) LL_III = LL_IV S^-(X), LL_R = [[rho^-1, u_R^T L_R], [0, L_R]] (from U_R(yX) = diag(rho^-1, K) U_R(X), U_R = M_R Psi_R); top-right block: rho Gamma^-(yX) L_III - Gamma^-(X) = rho (u^T L_IV A^-(X) - u_III^T L_III)",
+   "checks": {
+    "box_8x8": {
+     "m_IV_law_nonzero": 0,
+     "reduced_law_nonzero": 0,
+     "extended_law_nonzero": 0,
+     "extended_law_without_u_nonzero": 302
+    },
+    "box_16x16": {
+     "m_IV_law_nonzero": 0,
+     "reduced_law_nonzero": 0,
+     "extended_law_nonzero": 0,
+     "extended_law_without_u_nonzero": 1140
+    }
+   },
+   "pass_": true
+  },
+  "verdicts": {
+   "4.1": true,
+   "4.3_intertwiner": true,
+   "4.3_from_scratch_unique": true,
+   "4.4": true
+  }
+ },
+ "trivial_row_shift": {
+  "statement": "m(yX)^T = G m(X)^T + u (U -> U + 2 pi i at fixed x), lower half-plane, cone IV",
+  "label": "[exact] through the stated order",
+  "source": "computed"
+ }
+}

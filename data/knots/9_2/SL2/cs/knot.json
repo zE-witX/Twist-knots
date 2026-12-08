@@ -1,0 +1,72 @@
+{
+ "schema": "knot/1",
+ "knot": "9_2",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "ours",
+ "label": "[exact] names, triangulation and polynomials; [num] volume and Chern-Simons invariant (digits as given)",
+ "source": "SnapPy 3.3.2 identify(), ManifoldHP; spherogram tangles",
+ "names": {
+  "identify": [
+   "m094(0,0)",
+   "9_2(0,0)",
+   "K5_3(0,0)",
+   "K9a27(0,0)"
+  ],
+  "family": "twist",
+  "twist_p": 4,
+  "two_bridge": [
+   15,
+   2
+  ],
+  "continued_fraction": [
+   7,
+   2
+  ],
+  "pretzel_n": null
+ },
+ "triangulation": {
+  "isosig": "fLAMcbccdeemejlhj_aBBB",
+  "N": 5,
+  "solution_type": "all tetrahedra positively oriented",
+  "search": {
+   "attempts": 60,
+   "tetrahedra_seen": [
+    5
+   ],
+   "distinct_isosigs": 1,
+   "positively_oriented": 1
+  }
+ },
+ "triangulation_2": null,
+ "cusps": 1,
+ "volume": {
+  "value": "3.486660146295043589800612891536700319842118666423966061501787018",
+  "label": "[num] ManifoldHP"
+ },
+ "chern_simons": {
+  "value": "0.007707447703672846000264487087120229980843443936449422253",
+  "label": "[num] ManifoldHP (SnapPy normalisation)"
+ },
+ "complex_volume_snappy": "3.4866601462950435898006128915367003198421186664239660615018 + 0.1521389195546711832598898074049821054390526097589107697898*I",
+ "riley_polynomial": {
+  "value": "u**7 - 11*u**6 + 46*u**5 - 91*u**4 + 86*u**3 - 34*u**2 + 4*u + 1",
+  "convention": "W_11 for rho(x)=[[1,1],[0,1]], rho(y)=[[1,0],[-u,1]], b(alpha,beta)",
+  "label": "[exact]"
+ },
+ "level": {
+  "N": 1,
+  "classes": {
+   "y**7 + 11*y**6 + 46*y**5 + 91*y**4 + 86*y**3 + 34*y**2 + 4*y - 1": 1
+  },
+  "status": "conjecture C8",
+  "method": "longitude eigenvalue on the Riley factors [exact]; SnapPy Ptolemy variety, N = 2, Sage engine [exact]; A(x = 1, L) of the recurrence classical limit [exact count]",
+  "orbit_labels": "Riley factors in y (rho(a) = [[1,1],[0,1]], rho(b) = [[1,0],[-y,1]], W_11)",
+  "label": "classes [exact]; N is the prediction of conjecture C8, observed independently only where check C15 says so",
+  "source": "computed"
+ }
+}

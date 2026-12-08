@@ -1,0 +1,72 @@
+{
+ "schema": "knot/1",
+ "knot": "7_2",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "ours",
+ "label": "[exact] names, triangulation and polynomials; [num] volume and Chern-Simons invariant (digits as given)",
+ "source": "SnapPy 3.3.2 identify(), ManifoldHP; spherogram tangles",
+ "names": {
+  "identify": [
+   "m053(0,0)",
+   "7_2(0,0)",
+   "K4_2(0,0)",
+   "K7a4(0,0)"
+  ],
+  "family": "twist",
+  "twist_p": 3,
+  "two_bridge": [
+   11,
+   2
+  ],
+  "continued_fraction": [
+   5,
+   2
+  ],
+  "pretzel_n": null
+ },
+ "triangulation": {
+  "isosig": "eLAkbccddmejln_aBBB",
+  "N": 4,
+  "solution_type": "all tetrahedra positively oriented",
+  "search": {
+   "attempts": 60,
+   "tetrahedra_seen": [
+    4
+   ],
+   "distinct_isosigs": 1,
+   "positively_oriented": 1
+  }
+ },
+ "triangulation_2": null,
+ "cusps": 1,
+ "volume": {
+  "value": "3.331744231641114823914569108029712795546957909186004921221604456",
+  "label": "[num] ManifoldHP"
+ },
+ "chern_simons": {
+  "value": "0.055153534878553446449857589635016318243681718101812526349",
+  "label": "[num] ManifoldHP (SnapPy normalisation)"
+ },
+ "complex_volume_snappy": "3.3317442316411148239145691080297127955469579091860049212216 + 1.0886871411460130785916395095328271203089936837453832192341*I",
+ "riley_polynomial": {
+  "value": "u**5 - 7*u**4 + 16*u**3 - 13*u**2 + 3*u + 1",
+  "convention": "W_11 for rho(x)=[[1,1],[0,1]], rho(y)=[[1,0],[-u,1]], b(alpha,beta)",
+  "label": "[exact]"
+ },
+ "level": {
+  "N": 1,
+  "classes": {
+   "y**5 + 7*y**4 + 16*y**3 + 13*y**2 + 3*y - 1": 1
+  },
+  "status": "conjecture C8",
+  "method": "longitude eigenvalue on the Riley factors [exact]; SnapPy Ptolemy variety, N = 2, Sage engine [exact]; A(x = 1, L) of the recurrence classical limit [exact count]",
+  "orbit_labels": "Riley factors in y (rho(a) = [[1,1],[0,1]], rho(b) = [[1,0],[-y,1]], W_11)",
+  "label": "classes [exact]; N is the prediction of conjecture C8, observed independently only where check C15 says so",
+  "source": "computed"
+ }
+}

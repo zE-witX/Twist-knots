@@ -1,0 +1,83 @@
+{
+ "schema": "qdiff_module/1",
+ "knot": "9_2",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "ours",
+ "label": "[exact] x direction from the pantry recurrence and the reduced N, checked on colored Jones values; m direction open",
+ "kind": "qdiff_module_extended",
+ "source": "recurrence.json, colored_jones.json",
+ "ring": "rational functions of t = q^{1/2}, x",
+ "shape": "N_ext = [[1, 0], [eps, rho N]], block lower triangular: 1 + r",
+ "order_r": 7,
+ "reduced_frame": "rows of qdiff_module_reduced at the line point K = 1 (M = 1, R = 1 for 6_2)",
+ "recurrence": {
+  "convention": "B + sum_j A_j J(q^j x) = 0 (recurrence.json, SnapPy chirality)",
+  "mirror": 1,
+  "block_form": "mirror = 1: arguments (1/q, 1/x); mirror = 0: as stored"
+ },
+ "hit": {
+  "row": 0,
+  "statement": "A-hat (g f) = 0 for all columns f of that row of the reduced system, g(qx)/g(x) = rho",
+  "scan": [
+   {
+    "mirror": 1,
+    "c": 0,
+    "row": 0
+   }
+  ]
+ },
+ "rho": "-x*t^2*(x - 1)/((t^2*x - 1))",
+ "generators": {
+  "frame": "V_ext = (1, Y), (J(x), ..., J(q^(r-1) x))^T = Gamma(x) Y(x), Gamma row j = prod_{i<j} rho(q^i x) * e_row N(q^(j-1) x)...N(x)"
+ },
+ "eps": {
+  "text": [
+   "0",
+   "-t^10*(t^7*x - 1)*(t^7*x + 1)/((t^4*x - 1)*(t^6*x - 1)*(t^8*x - 1)*(t^10*x - 1)*(t^12*x - 1)*(t^2*x - 1)^2)",
+   "(t^7*x - 1)*(t^7*x + 1)*(t^30*x^6 + t^28*x^5 - t^26*x^5 + t^26*x^4 - t^24*x^5 - 2*t^24*x^4 + t^24*x^3 - t^22*x^5 - 3*t^22*x^4 - 2*t^22*x^3 - t^20*x^4 - 2*t^20*x^3 - t^20*x^2 - t^18*x^2 + t^16*x^4 + 2*t^16*x^3 + t^16*x^2 + 3*t^14*x^3 + 2*t^14*x^2 + t^14*x + 4*t^12*x^2 + t^12*x + t^10*x^2 + 2*t^10*x - t^6 - t^4*x - t^4 - t^2 - 1)/(x^3*t^6*(t^4*x - 1)*(t^6*x - 1)*(t^8*x - 1)*(t^10*x - 1)*(t^12*x - 1)*(t^2*x - 1)^2)",
+   "(t^7*x - 1)*(t^7*x + 1)*(t^36*x^8 - t^32*x^7 - t^30*x^7 - 2*t^30*x^6 - t^28*x^7 - 2*t^28*x^6 - 2*t^28*x^5 - t^26*x^4 + 2*t^24*x^5 - t^24*x^3 + t^22*x^6 + 3*t^22*x^5 + 4*t^22*x^4 + 2*t^20*x^5 + 3*t^20*x^4 + 2*t^20*x^3 + 3*t^18*x^4 + 2*t^18*x^3 + t^18*x^2 + t^16*x^3 + t^16*x^2 - 2*t^14*x^3 + t^14*x^2 - t^12*x^3 - 2*t^12*x^2 - t^10*x^3 - 2*t^10*x^2 - t^10*x - t^8*x^2 - t^8*x - t^6*x^2 - t^6*x + 1)/(x^4*t^10*(t^4*x - 1)*(t^6*x - 1)*(t^8*x - 1)*(t^10*x - 1)*(t^12*x - 1)*(t^2*x - 1)^2)",
+   "-t^4*(t^7*x - 1)*(t^7*x + 1)*(t^12*x^2 + t^10*x^2 + t^10*x + t^8*x^2 - t^4*x - t^2 - 1)/(x*(t^4*x - 1)*(t^6*x - 1)*(t^8*x - 1)*(t^10*x - 1)*(t^12*x - 1)*(t^2*x - 1)^2)",
+   "(t^7*x - 1)*(t^7*x + 1)*(t^38*x^9 - t^38*x^8 - t^34*x^8 - t^32*x^8 - t^32*x^7 - t^30*x^8 - t^30*x^7 + t^28*x^6 + t^28*x^5 + 3*t^26*x^6 + 2*t^26*x^5 + t^26*x^4 + t^24*x^7 + 2*t^24*x^6 + 4*t^24*x^5 + t^24*x^4 + 2*t^22*x^6 + 2*t^22*x^5 + 2*t^22*x^4 + 2*t^20*x^5 - t^20*x^4 + t^20*x^3 - t^18*x^4 - t^18*x^3 + t^18*x^2 - 3*t^16*x^4 - 2*t^16*x^3 - t^14*x^4 - 3*t^14*x^3 - t^12*x^4 - 2*t^12*x^3 - 2*t^12*x^2 - t^10*x^3 - t^10*x^2 - t^10*x - t^8*x^3 - t^8*x + t^2*x + 1)/(x^4*t^10*(t^4*x - 1)*(t^6*x - 1)*(t^8*x - 1)*(t^10*x - 1)*(t^12*x - 1)*(t^2*x - 1)^2)",
+   "-(t^7*x - 1)*(t^7*x + 1)*(t^30*x^6 + t^28*x^5 + t^26*x^4 - t^24*x^4 + t^24*x^3 - t^22*x^4 - t^22*x^3 - t^20*x^4 - t^20*x^3 - t^20*x^2 - t^18*x^4 - 2*t^18*x^3 - t^18*x^2 - t^16*x^3 + t^14*x + 2*t^12*x^2 + t^12*x + t^10*x^2 + 2*t^10*x + t^8*x^2 + t^8*x + t^6*x - t^6 - t^4 - t^2 - 1)/(x^3*t^4*(t^4*x - 1)*(t^6*x - 1)*(t^8*x - 1)*(t^10*x - 1)*(t^12*x - 1)*(t^2*x - 1)^2)"
+  ],
+  "formula": "Y(qx) = rho N Y + eps",
+  "text_check_failures": 0,
+  "degrees": {
+   "num_t": [
+    0,
+    52
+   ],
+   "num_x": [
+    0,
+    11
+   ],
+   "den_t": [
+    0,
+    54
+   ],
+   "den_x": [
+    0,
+    11
+   ]
+  }
+ },
+ "validation": {
+  "all_j_failures": 0,
+  "colored_jones": {
+   "tested": 36,
+   "failures": 0,
+   "prime": "2305843009213693907",
+   "N_max": 20,
+   "source": "table"
+  }
+ },
+ "status_m": {
+  "status": "open",
+  "reason": "no trivial-sector family with the NZ/residue descendant index is known"
+ }
+}

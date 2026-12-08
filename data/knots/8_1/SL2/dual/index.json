@@ -1,0 +1,320 @@
+{
+ "schema": "index/1",
+ "knot": "8_1",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "dual",
+ "refs": [],
+ "status": "ours",
+ "label": "[exact] to the stated order",
+ "source": "SnapPy NZ data + DGG state sum",
+ "notes": "supersedes the previous file where they differ: the previous summation region could be incomplete (see check)",
+ "triangulations": [
+  {
+   "census": "m074",
+   "role": "pantry series"
+  },
+  {
+   "isosig": "fLAMcbccdeemejdhn_aBbb",
+   "undecorated": "fLAMcbccdeemejdhn",
+   "N": 5,
+   "angle_margin": 0.10526315789473684,
+   "order": 10
+  },
+  {
+   "isosig": "fLLQcacdeeenkmxsn_baab",
+   "undecorated": "fLLQcacdeeenkmxsn",
+   "N": 5,
+   "angle_margin": 0.1,
+   "order": 10
+  },
+  {
+   "isosig": "hLALPkbcbefgfghxjgqqww_aBBd",
+   "undecorated": "hLALPkbcbefgfghxjgqqww",
+   "N": 7,
+   "angle_margin": 0.06666666666666667,
+   "order": 8
+  }
+ ],
+ "order": 10,
+ "check": {
+  "C13_triangulation_independence": {
+   "triangulations": 3,
+   "agree": true,
+   "detail": {
+    "t1_t2_m0": {
+     "agree": true,
+     "first_diff_half_exponent": null,
+     "through_q": 10
+    },
+    "t1_t2_m2": {
+     "agree": true,
+     "first_diff_half_exponent": null,
+     "through_q": 10
+    },
+    "t1_t2_m-2": {
+     "agree": true,
+     "first_diff_half_exponent": null,
+     "through_q": 10
+    },
+    "t1_t2_m1": {
+     "agree": true,
+     "first_diff_half_exponent": null,
+     "through_q": 10
+    },
+    "t1_t2_m-1": {
+     "agree": true,
+     "first_diff_half_exponent": null,
+     "through_q": 10
+    },
+    "t1_t3_m0": {
+     "agree": true,
+     "first_diff_half_exponent": null,
+     "through_q": 8
+    },
+    "t1_t3_m2": {
+     "agree": true,
+     "first_diff_half_exponent": null,
+     "through_q": 8
+    },
+    "t1_t3_m-2": {
+     "agree": true,
+     "first_diff_half_exponent": null,
+     "through_q": 8
+    },
+    "t1_t3_m1": {
+     "agree": true,
+     "first_diff_half_exponent": null,
+     "through_q": 8
+    },
+    "t1_t3_m-1": {
+     "agree": true,
+     "first_diff_half_exponent": null,
+     "through_q": 8
+    }
+   }
+  },
+  "stable_under_truncation_order+2": true,
+  "symmetry_I(m,e)=I(-m,-e)": true,
+  "census_triangulation": {
+   "name": "m074",
+   "relation_to_survey_triangulation": "mirror (m -> -m)",
+   "stable": true,
+   "symmetry": true
+  },
+  "mirror_test": null,
+  "region": "complete enumeration by strict angle structure; engine = patched kdb.index3d on census 4_1, 5_2, 6_1, 7_2, 8_1 at m = 0, +-2",
+  "first_q_order_changed_vs_previous_pantry": {
+   "0": null,
+   "2": null,
+   "-2": null
+  }
+ },
+ "result": {
+  "recipe": "index3d",
+  "knot": "8_1",
+  "group": {
+   "family": "SL",
+   "N": 2
+  },
+  "side": "dual",
+  "params": {
+   "order": 10,
+   "flux": [
+    0,
+    2,
+    -2,
+    1,
+    -1
+   ]
+  },
+  "conventions": {
+   "definition": "I(m,e)(q) = sum_k (-q^{1/2})^{nu.k + e nu_mu + m nu_lam/2} prod_j I_Delta(-B_j.k - e B_mu,j - m B_lam,j/2, A_j.k + e A_mu,j + m A_lam,j/2);  Ind^rot(m, x; q) = sum_e I(m,e) x^e",
+   "odd_flux": "odd m: lambda/2 has half-integral charges; the sum runs over the coset k in Z^(N-1) + k0 of a half-integral edge shift k0 that makes all charges integral (exists on every triangulation here; kept in `edge_shift`). This convention is ours (open question of the previous round); evidence: triangulation independence and I(m,e) = I(-m,-e), see check.",
+   "nz_data": "SnapPy gluing_equations of the first entry of triangulations (census manifold or isosig); rows: edges, meridian, longitude; columns (z, 1/(1-z), 1-1/z) per tetrahedron"
+  },
+  "fluxes": {
+   "0": {
+    "Ind_rot": [
+     "1",
+     "-x^(-2) - 3*x^(-1) - 4 - 3*x - x^2",
+     "x^(-3) + 2*x^(-2) + 2*x^(-1) + 1 + 2*x + 2*x^2 + x^3",
+     "x^(-3) + 7*x^(-2) + 13*x^(-1) + 16 + 13*x + 7*x^2 + x^3",
+     "-x^(-4) - x^(-3) + 4*x^(-2) + 16*x^(-1) + 22 + 16*x + 4*x^2 - x^3 - x^4",
+     "x^(-5) - 6*x^(-3) - 9*x^(-2) - 3*x^(-1) + 3 - 3*x - 9*x^2 - 6*x^3 + x^5",
+     "-x^(-7) - 3*x^(-6) - 3*x^(-5) - 5*x^(-4) - 22*x^(-3) - 48*x^(-2) - 66*x^(-1) - 72 - 66*x - 48*x^2 - 22*x^3 - 5*x^4 - 3*x^5 - 3*x^6 - x^7",
+     "x^(-8) + x^(-7) - 3*x^(-6) - 4*x^(-5) - 3*x^(-4) - 23*x^(-3) - 77*x^(-2) - 135*x^(-1) - 158 - 135*x - 77*x^2 - 23*x^3 - 3*x^4 - 4*x^5 - 3*x^6 + x^7 + x^8",
+     "2*x^(-8) + 4*x^(-7) - x^(-6) - 5*x^(-5) + 3*x^(-4) - 7*x^(-3) - 74*x^(-2) - 168*x^(-1) - 212 - 168*x - 74*x^2 - 7*x^3 + 3*x^4 - 5*x^5 - x^6 + 4*x^7 + 2*x^8",
+     "4*x^(-8) + 11*x^(-7) + 8*x^(-6) + 3*x^(-5) + 26*x^(-4) + 56*x^(-3) + 24*x^(-2) - 66*x^(-1) - 118 - 66*x + 24*x^2 + 56*x^3 + 26*x^4 + 3*x^5 + 8*x^6 + 11*x^7 + 4*x^8",
+     "-x^(-10) - 3*x^(-9) + 2*x^(-8) + 17*x^(-7) + 20*x^(-6) + 13*x^(-5) + 60*x^(-4) + 171*x^(-3) + 254*x^(-2) + 248*x^(-1) + 227 + 248*x + 254*x^2 + 171*x^3 + 60*x^4 + 13*x^5 + 20*x^6 + 17*x^7 + 2*x^8 - 3*x^9 - x^10"
+    ],
+    "at_x_1": [
+     "1",
+     "-12",
+     "11",
+     "58",
+     "58",
+     "-31",
+     "-368",
+     "-644",
+     "-704",
+     "14",
+     "1789"
+    ],
+    "status": "computed; even flux convention as in the first release (5_2 block formula)"
+   },
+   "2": {
+    "Ind_rot": [
+     "0",
+     "x^(-4) + 1",
+     "2*x^(-3) + x^(-2) + 2*x^(-1)",
+     "-2*x^(-5) + 2*x^(-3) + 5*x^(-2) + 2*x^(-1) - 2*x",
+     "-x^(-6) - 2*x^(-5) - 5*x^(-4) - x^(-3) - x^(-1) - 5 - 2*x - x^2",
+     "-4*x^(-5) - 11*x^(-4) - 16*x^(-3) - 14*x^(-2) - 16*x^(-1) - 11 - 4*x - x^4 + x^12",
+     "x^(-7) + 3*x^(-6) - 3*x^(-5) - 19*x^(-4) - 35*x^(-3) - 43*x^(-2) - 35*x^(-1) - 19 - 3*x + 3*x^2 - x^3 - x^4 + x^6 - x^10 + x^11",
+     "2*x^(-7) + 8*x^(-6) + 8*x^(-5) - 14*x^(-4) - 46*x^(-3) - 60*x^(-2) - 46*x^(-1) - 14 + 8*x + 6*x^2 - x^3 - x^4 + 3*x^5 + x^6 - x^9 + x^10 + x^11 - x^13",
+     "3*x^(-7) + 16*x^(-6) + 32*x^(-5) + 21*x^(-4) - 17*x^(-3) - 37*x^(-2) - 17*x^(-1) + 21 + 30*x + 12*x^2 - x^3 + 3*x^4 + 5*x^5 + 2*x^6 - x^7 - x^8 + x^10 + 2*x^11 - x^12 - x^13 - x^14",
+     "-x^(-8) + x^(-7) + 23*x^(-6) + 70*x^(-5) + 98*x^(-4) + 86*x^(-3) + 67*x^(-2) + 86*x^(-1) + 96 + 66*x + 16*x^2 + 7*x^4 + 9*x^5 - 3*x^7 - x^8 + 3*x^10 + x^11 - x^12 - 2*x^13",
+     "-3*x^(-8) - 9*x^(-7) + 22*x^(-6) + 110*x^(-5) + 219*x^(-4) + 273*x^(-3) + 288*x^(-2) + 271*x^(-1) + 215 + 102*x + 16*x^2 - 4*x^3 + 15*x^4 + 10*x^5 - 5*x^6 - 6*x^7 - 2*x^8 + 2*x^9 + 3*x^10 + x^11 - 4*x^12 - 2*x^13 + x^14 + x^15"
+    ],
+    "at_x_1": [
+     "0",
+     "2",
+     "5",
+     "5",
+     "-18",
+     "-76",
+     "-151",
+     "-146",
+     "71",
+     "621",
+     "1514"
+    ],
+    "status": "computed; even flux convention as in the first release (5_2 block formula)"
+   },
+   "-2": {
+    "Ind_rot": [
+     "0",
+     "1 + x^4",
+     "2*x + x^2 + 2*x^3",
+     "-2*x^(-1) + 2*x + 5*x^2 + 2*x^3 - 2*x^5",
+     "-x^(-2) - 2*x^(-1) - 5 - x - x^3 - 5*x^4 - 2*x^5 - x^6",
+     "x^(-12) - x^(-4) - 4*x^(-1) - 11 - 16*x - 14*x^2 - 16*x^3 - 11*x^4 - 4*x^5",
+     "x^(-11) - x^(-10) + x^(-6) - x^(-4) - x^(-3) + 3*x^(-2) - 3*x^(-1) - 19 - 35*x - 43*x^2 - 35*x^3 - 19*x^4 - 3*x^5 + 3*x^6 + x^7",
+     "-x^(-13) + x^(-11) + x^(-10) - x^(-9) + x^(-6) + 3*x^(-5) - x^(-4) - x^(-3) + 6*x^(-2) + 8*x^(-1) - 14 - 46*x - 60*x^2 - 46*x^3 - 14*x^4 + 8*x^5 + 8*x^6 + 2*x^7",
+     "-x^(-14) - x^(-13) - x^(-12) + 2*x^(-11) + x^(-10) - x^(-8) - x^(-7) + 2*x^(-6) + 5*x^(-5) + 3*x^(-4) - x^(-3) + 12*x^(-2) + 30*x^(-1) + 21 - 17*x - 37*x^2 - 17*x^3 + 21*x^4 + 32*x^5 + 16*x^6 + 3*x^7",
+     "-2*x^(-13) - x^(-12) + x^(-11) + 3*x^(-10) - x^(-8) - 3*x^(-7) + 9*x^(-5) + 7*x^(-4) + 16*x^(-2) + 66*x^(-1) + 96 + 86*x + 67*x^2 + 86*x^3 + 98*x^4 + 70*x^5 + 23*x^6 + x^7 - x^8",
+     "x^(-15) + x^(-14) - 2*x^(-13) - 4*x^(-12) + x^(-11) + 3*x^(-10) + 2*x^(-9) - 2*x^(-8) - 6*x^(-7) - 5*x^(-6) + 10*x^(-5) + 15*x^(-4) - 4*x^(-3) + 16*x^(-2) + 102*x^(-1) + 215 + 271*x + 288*x^2 + 273*x^3 + 219*x^4 + 110*x^5 + 22*x^6 - 9*x^7 - 3*x^8"
+    ],
+    "at_x_1": [
+     "0",
+     "2",
+     "5",
+     "5",
+     "-18",
+     "-76",
+     "-151",
+     "-146",
+     "71",
+     "621",
+     "1514"
+    ],
+    "status": "computed; even flux convention as in the first release (5_2 block formula)"
+   },
+   "1": {
+    "Ind_rot": [
+     "0",
+     "-2*x^(-1)",
+     "2*x^(-3) + 2*x^(-1) + 2*x",
+     "4*x^(-3) + 12*x^(-1) + 4*x + x^3 - x^5",
+     "-x^(-5) + x^(-3) + 14*x^(-1) + 2*x - x^3 - 2*x^5 + x^7",
+     "-2*x^(-5) - 15*x^(-3) - 7*x^(-1) - 15*x - 3*x^3 - 2*x^5 + 2*x^7",
+     "-2*x^(-5) - 38*x^(-3) - 66*x^(-1) - 39*x - 5*x^3 + 3*x^7 - x^9",
+     "4*x^(-5) - 59*x^(-3) - 130*x^(-1) - 60*x - x^3 + 4*x^5 + x^7 - x^9",
+     "-x^(-7) + 16*x^(-5) - 38*x^(-3) - 153*x^(-1) - 39*x + 11*x^3 + 6*x^5 - x^7 - x^9",
+     "-2*x^(-7) + 32*x^(-5) + 61*x^(-3) - 46*x^(-1) + 59*x + 26*x^3 + 12*x^5 - 6*x^7",
+     "x^(-9) - 2*x^(-7) + 48*x^(-5) + 259*x^(-3) + 269*x^(-1) + 253*x + 45*x^3 + 17*x^5 - 10*x^7 + 2*x^9"
+    ],
+    "at_x_1": [
+     "0",
+     "-2",
+     "6",
+     "20",
+     "14",
+     "-42",
+     "-148",
+     "-242",
+     "-200",
+     "136",
+     "882"
+    ],
+    "Ind_rot_half_integer_powers": {
+     "q^(1/2)": "-x^(-2) - 1",
+     "q^(5/2)": "x^(-4) + 6*x^(-2) + 6 + x^2 + x^4 - x^6",
+     "q^(7/2)": "11*x^(-2) + 11 + x^2 - x^4",
+     "q^(9/2)": "-6*x^(-4) + 2*x^(-2) + 3 - 6*x^2 - 2*x^4 + x^8",
+     "q^(11/2)": "-12*x^(-4) - 32*x^(-2) - 33 - 12*x^2 - 4*x^4 + 3*x^6",
+     "q^(13/2)": "x^(-6) - 15*x^(-4) - 86*x^(-2) - 86 - 18*x^2 - 2*x^4 + 6*x^6 - 2*x^8",
+     "q^(15/2)": "3*x^(-6) - 5*x^(-4) - 122*x^(-2) - 123 - 7*x^2 + 7*x^6 - 3*x^8",
+     "q^(17/2)": "2*x^(-6) + 39*x^(-4) - 80*x^(-2) - 79 + 34*x^2 + 3*x^4 + 8*x^6 - 6*x^8 + x^10",
+     "q^(19/2)": "x^(-8) + 114*x^(-4) + 114*x^(-2) + 112 + 108*x^2 + 7*x^4 + 7*x^6 - 6*x^8 + x^10"
+    },
+    "status": "computed; odd flux by edge half-shift (our convention, see conventions.odd_flux)",
+    "edge_shift": [
+     0,
+     0,
+     1,
+     0
+    ]
+   },
+   "-1": {
+    "Ind_rot": [
+     "0",
+     "-2*x",
+     "2*x^(-1) + 2*x + 2*x^3",
+     "-x^(-5) + x^(-3) + 4*x^(-1) + 12*x + 4*x^3",
+     "x^(-7) - 2*x^(-5) - x^(-3) + 2*x^(-1) + 14*x + x^3 - x^5",
+     "2*x^(-7) - 2*x^(-5) - 3*x^(-3) - 15*x^(-1) - 7*x - 15*x^3 - 2*x^5",
+     "-x^(-9) + 3*x^(-7) - 5*x^(-3) - 39*x^(-1) - 66*x - 38*x^3 - 2*x^5",
+     "-x^(-9) + x^(-7) + 4*x^(-5) - x^(-3) - 60*x^(-1) - 130*x - 59*x^3 + 4*x^5",
+     "-x^(-9) - x^(-7) + 6*x^(-5) + 11*x^(-3) - 39*x^(-1) - 153*x - 38*x^3 + 16*x^5 - x^7",
+     "-6*x^(-7) + 12*x^(-5) + 26*x^(-3) + 59*x^(-1) - 46*x + 61*x^3 + 32*x^5 - 2*x^7",
+     "2*x^(-9) - 10*x^(-7) + 17*x^(-5) + 45*x^(-3) + 253*x^(-1) + 269*x + 259*x^3 + 48*x^5 - 2*x^7 + x^9"
+    ],
+    "at_x_1": [
+     "0",
+     "-2",
+     "6",
+     "20",
+     "14",
+     "-42",
+     "-148",
+     "-242",
+     "-200",
+     "136",
+     "882"
+    ],
+    "Ind_rot_half_integer_powers": {
+     "q^(1/2)": "-1 - x^2",
+     "q^(5/2)": "-x^(-6) + x^(-4) + x^(-2) + 6 + 6*x^2 + x^4",
+     "q^(7/2)": "-x^(-4) + x^(-2) + 11 + 11*x^2",
+     "q^(9/2)": "x^(-8) - 2*x^(-4) - 6*x^(-2) + 3 + 2*x^2 - 6*x^4",
+     "q^(11/2)": "3*x^(-6) - 4*x^(-4) - 12*x^(-2) - 33 - 32*x^2 - 12*x^4",
+     "q^(13/2)": "-2*x^(-8) + 6*x^(-6) - 2*x^(-4) - 18*x^(-2) - 86 - 86*x^2 - 15*x^4 + x^6",
+     "q^(15/2)": "-3*x^(-8) + 7*x^(-6) - 7*x^(-2) - 123 - 122*x^2 - 5*x^4 + 3*x^6",
+     "q^(17/2)": "x^(-10) - 6*x^(-8) + 8*x^(-6) + 3*x^(-4) + 34*x^(-2) - 79 - 80*x^2 + 39*x^4 + 2*x^6",
+     "q^(19/2)": "x^(-10) - 6*x^(-8) + 7*x^(-6) + 7*x^(-4) + 108*x^(-2) + 112 + 114*x^2 + 114*x^4 + x^8"
+    },
+    "status": "computed; odd flux by edge half-shift (our convention, see conventions.odd_flux)",
+    "edge_shift": [
+     0,
+     0,
+     1,
+     0
+    ]
+   }
+  }
+ }
+}

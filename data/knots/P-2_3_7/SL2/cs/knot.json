@@ -1,0 +1,98 @@
+{
+ "schema": "knot/1",
+ "knot": "P-2_3_7",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "ours",
+ "label": "[exact] names, triangulation and polynomials; [num] volume and Chern-Simons invariant (digits as given)",
+ "source": "SnapPy 3.3.2 identify(), ManifoldHP; spherogram tangles",
+ "names": {
+  "identify": [
+   "m016(0,0)",
+   "K3_1(0,0)",
+   "K12n242(0,0)"
+  ],
+  "family": "pretzel",
+  "twist_p": null,
+  "two_bridge": null,
+  "continued_fraction": null,
+  "pretzel_n": 7
+ },
+ "triangulation": {
+  "isosig": "dLQacccjnbs_BaRtb",
+  "N": 3,
+  "solution_type": "all tetrahedra positively oriented",
+  "search": {
+   "attempts": 60,
+   "tetrahedra_seen": [
+    3
+   ],
+   "distinct_isosigs": 2,
+   "positively_oriented": 2
+  }
+ },
+ "triangulation_2": {
+  "isosig": "dLQacccjsnk_BaRsB",
+  "N": 3,
+  "solution_type": "all tetrahedra positively oriented"
+ },
+ "cusps": 1,
+ "volume": {
+  "value": "2.828122088330783162763898809276634942770981317300649477043520327",
+  "label": "[num] ManifoldHP"
+ },
+ "chern_simons": {
+  "value": "-0.23653746663048520163026882123221339771632606392729560773",
+  "label": "[num] ManifoldHP (SnapPy normalisation)"
+ },
+ "complex_volume_snappy": "2.828122088330783162763898809276634942770981317300649477044 - 4.669062443357528096192366388340626183203400143477533750239*I",
+ "riley_polynomial": null,
+ "level": {
+  "N": 2,
+  "classes": {
+   "x^3 + 2*x^2 - x - 1": 0,
+   "x^3 + 2*x^2 + x + 1": 1
+  },
+  "status": "conjecture C8",
+  "method": "SnapPy Ptolemy variety, N = 2, Sage engine [exact]; A(x = 1, L) of the recurrence classical limit [exact count]",
+  "orbit_labels": "minimal polynomial of the Ptolemy number field (SnapPy, pantry triangulation)",
+  "label": "classes [exact]; N is the prediction of conjecture C8, observed independently only where check C15 says so",
+  "source": "computed",
+  "sectors": {
+   "sigma_1": {
+    "class": 1,
+    "orbit": "x^3 + 2*x^2 + x + 1",
+    "V_minus_iCV_over_pi2_6": 0
+   },
+   "sigma_2": {
+    "class": 1,
+    "orbit": "x^3 + 2*x^2 + x + 1",
+    "V_minus_iCV_over_pi2_6": 0
+   },
+   "sigma_3": {
+    "class": 1,
+    "orbit": "x^3 + 2*x^2 + x + 1",
+    "V_minus_iCV_over_pi2_6": -3
+   },
+   "sigma_4": {
+    "class": 0,
+    "orbit": "x^3 + 2*x^2 - x - 1",
+    "V_minus_iCV_over_pi2_6": 38
+   },
+   "sigma_5": {
+    "class": 0,
+    "orbit": "x^3 + 2*x^2 - x - 1",
+    "V_minus_iCV_over_pi2_6": 10
+   },
+   "sigma_6": {
+    "class": 0,
+    "orbit": "x^3 + 2*x^2 - x - 1",
+    "V_minus_iCV_over_pi2_6": -3
+   }
+  }
+ }
+}

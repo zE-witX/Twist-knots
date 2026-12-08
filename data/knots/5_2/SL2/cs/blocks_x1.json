@@ -1,0 +1,528 @@
+{
+ "schema": "blocks_x1/1",
+ "knot": "5_2",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "ours",
+ "label": "[exact] series; [num] validation",
+ "formula": "GGM Thm 22 (Peacock patterns (241)-(243)): Z_{5_2,m,mu}(u_b;tau) = (-1)^{m+mu} q^{m/2} qt^{mu/2} [e^{3 pi i/4 + 5 pi i (tau+1/tau)/12} A_m(x;q) A_{-mu}(xt;qt^-1) + e^{-pi i/4 + pi i (tau+1/tau)/12} (B_m B_{-mu} + C_m C_{-mu})], A_m = H(x, 1/x, q^m), B_m = theta(-q^1/2 x)^-2 x^m H(x, x^2, q^m x^2), C_m = theta(-q^-1/2 x)^-2 x^-m H(1/x, x^-2, q^m x^-2), H^+(X,Y,Z;q) = (qX)_inf (qY)_inf sum q^{n(n+1)} Z^n/((q)_n (qX)_n (qY)_n), H^-(X,Y,Z;q) = 1/((X)_inf (Y)_inf) sum (-1)^n q^{n(n+1)/2} X^-n Y^-n Z^n/((q)_n (q/X)_n (q/Y)_n). Trivial-sector block: Campbell DS_m(x,q) = - sum_{n,k} (-1)^k q^{n(n+1)+k(k+1)/2-nk-(m+1)(n+1)} (q)_{n+k}/((q)_k (q)_n (q/x)_n (qx)_n), f_m = DS_m/((1-x)(1-1/x)) (f_0 = F_K); check: DS_0(1;q) = Hhat(1;q) of inverted_habiro_x1.json exactly through q^10.",
+ "parameters": {
+  "m, mu": [
+   -1,
+   0,
+   1
+  ],
+  "Q": 12
+ },
+ "conventions": "q = e^{2 pi i tau}, qt = e^{-2 pi i/tau}, x = e^U, xt = e^{U/tau}; series stored as {q-exponent: {x-exponent: integer}}; fractional exponents as fractions; prefactors are formulas (theta functions, Pochhammer ratios, Phi_b values, Gaussians), not expanded",
+ "validation": {
+  "min_digits": 22.5,
+  "points": [
+   {
+    "arg_tau_deg": 15,
+    "|tau|": 0.3,
+    "x": "11/10",
+    "Z_quadrature": "-0.16167639863443303117297339732608 + 0.12121921425061022781179943066812j",
+    "Z_blocks": "-0.16167639863443303117297334104301 + 0.12121921425061022781179926713751j",
+    "quadrature_self_consistency": "1.85e-19",
+    "blocks_vs_quadrature": "8.56e-25",
+    "digits": 24.1,
+    "time_s": 7.8
+   },
+   {
+    "arg_tau_deg": 30,
+    "|tau|": 0.3,
+    "x": "11/10",
+    "Z_quadrature": "-0.31104309324886334358478546824456 + 0.17995697475937577428954670646369j",
+    "Z_blocks": "-0.31104309324886334358478536969339 + 0.17995697475937577428954549883177j",
+    "quadrature_self_consistency": "5.36e-19",
+    "blocks_vs_quadrature": "3.37e-24",
+    "digits": 23.5,
+    "time_s": 3.7
+   },
+   {
+    "arg_tau_deg": 45,
+    "|tau|": 0.3,
+    "x": "11/10",
+    "Z_quadrature": "-0.55702629075685099043734748870091 + 0.36068518618997694753275376835842j",
+    "Z_blocks": "-0.55702629075685099043735340459003 + 0.36068518618997694753273569506070j",
+    "quadrature_self_consistency": "2.76e-18",
+    "blocks_vs_quadrature": "2.87e-23",
+    "digits": 22.5,
+    "time_s": 2.2
+   }
+  ]
+ },
+ "source": "computed",
+ "terms": {
+  "A_-1(x;q)": {
+   "side": "q",
+   "variable": "x",
+   "Q": 12,
+   "prefactor": "1",
+   "series_part": "J^+/H^+ including its (q..;q)_inf factors",
+   "series_at_x1": {
+    "0": 1,
+    "1": -1,
+    "3": 1,
+    "4": -1,
+    "5": -1,
+    "6": -2,
+    "7": 1,
+    "8": 2,
+    "9": 2,
+    "10": 3,
+    "11": -1,
+    "12": -3
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  },
+  "B_-1(x;q)": {
+   "side": "q",
+   "variable": "x",
+   "Q": 12,
+   "prefactor": "theta(-q^(1/2) x; q)^(-2) x^m",
+   "series_part": "J^+/H^+ including its (q..;q)_inf factors",
+   "series_at_x1": {
+    "0": 1,
+    "1": -1,
+    "3": 1,
+    "4": -1,
+    "5": -1,
+    "6": -2,
+    "7": 1,
+    "8": 2,
+    "9": 2,
+    "10": 3,
+    "11": -1,
+    "12": -3
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  },
+  "C_-1(x;q)": {
+   "side": "q",
+   "variable": "x",
+   "Q": 12,
+   "prefactor": "theta(-q^(-1/2) x; q)^(-2) x^(-m)",
+   "series_part": "J^+/H^+ including its (q..;q)_inf factors",
+   "series_at_x1": {
+    "0": 1,
+    "1": -1,
+    "3": 1,
+    "4": -1,
+    "5": -1,
+    "6": -2,
+    "7": 1,
+    "8": 2,
+    "9": 2,
+    "10": 3,
+    "11": -1,
+    "12": -3
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  },
+  "A_0(x;q)": {
+   "side": "q",
+   "variable": "x",
+   "Q": 12,
+   "prefactor": "1",
+   "series_part": "J^+/H^+ including its (q..;q)_inf factors",
+   "series_at_x1": {
+    "0": 1,
+    "1": -2,
+    "3": 3,
+    "5": -1,
+    "6": -5,
+    "7": -1,
+    "8": 1,
+    "9": 3,
+    "10": 8,
+    "11": 3
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  },
+  "B_0(x;q)": {
+   "side": "q",
+   "variable": "x",
+   "Q": 12,
+   "prefactor": "theta(-q^(1/2) x; q)^(-2) x^m",
+   "series_part": "J^+/H^+ including its (q..;q)_inf factors",
+   "series_at_x1": {
+    "0": 1,
+    "1": -2,
+    "3": 3,
+    "5": -1,
+    "6": -5,
+    "7": -1,
+    "8": 1,
+    "9": 3,
+    "10": 8,
+    "11": 3
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  },
+  "C_0(x;q)": {
+   "side": "q",
+   "variable": "x",
+   "Q": 12,
+   "prefactor": "theta(-q^(-1/2) x; q)^(-2) x^(-m)",
+   "series_part": "J^+/H^+ including its (q..;q)_inf factors",
+   "series_at_x1": {
+    "0": 1,
+    "1": -2,
+    "3": 3,
+    "5": -1,
+    "6": -5,
+    "7": -1,
+    "8": 1,
+    "9": 3,
+    "10": 8,
+    "11": 3
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  },
+  "A_1(x;q)": {
+   "side": "q",
+   "variable": "x",
+   "Q": 12,
+   "prefactor": "1",
+   "series_part": "J^+/H^+ including its (q..;q)_inf factors",
+   "series_at_x1": {
+    "0": 1,
+    "1": -2,
+    "2": -1,
+    "3": 3,
+    "4": 2,
+    "5": 1,
+    "6": -5,
+    "7": -4,
+    "8": -3,
+    "10": 8,
+    "11": 8,
+    "12": 7
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  },
+  "B_1(x;q)": {
+   "side": "q",
+   "variable": "x",
+   "Q": 12,
+   "prefactor": "theta(-q^(1/2) x; q)^(-2) x^m",
+   "series_part": "J^+/H^+ including its (q..;q)_inf factors",
+   "series_at_x1": {
+    "0": 1,
+    "1": -2,
+    "2": -1,
+    "3": 3,
+    "4": 2,
+    "5": 1,
+    "6": -5,
+    "7": -4,
+    "8": -3,
+    "10": 8,
+    "11": 8,
+    "12": 7
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  },
+  "C_1(x;q)": {
+   "side": "q",
+   "variable": "x",
+   "Q": 12,
+   "prefactor": "theta(-q^(-1/2) x; q)^(-2) x^(-m)",
+   "series_part": "J^+/H^+ including its (q..;q)_inf factors",
+   "series_at_x1": {
+    "0": 1,
+    "1": -2,
+    "2": -1,
+    "3": 3,
+    "4": 2,
+    "5": 1,
+    "6": -5,
+    "7": -4,
+    "8": -3,
+    "10": 8,
+    "11": 8,
+    "12": 7
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  },
+  "A_1(xt;qt^-1)": {
+   "side": "qt",
+   "variable": "xt",
+   "Q": 12,
+   "prefactor": "1/((xt;qt)_inf (xt^-1;qt)_inf)",
+   "series_part": "the n-sum of J^-/H^- only",
+   "series_at_x1": {
+    "1": -2,
+    "2": -3,
+    "3": -2,
+    "4": 1,
+    "5": 9,
+    "6": 20,
+    "7": 38,
+    "8": 57,
+    "9": 79,
+    "10": 94,
+    "11": 99,
+    "12": 76
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  },
+  "B_1(xt;qt^-1)": {
+   "side": "qt",
+   "variable": "xt",
+   "Q": 12,
+   "prefactor": "theta(-qt^(-1/2) xt; qt)^2 xt^(-mu) / ((xt;qt)_inf (xt^2;qt)_inf)",
+   "series_part": "the n-sum of J^-/H^- only",
+   "series_at_x1": {
+    "1": -2,
+    "2": -3,
+    "3": -2,
+    "4": 1,
+    "5": 9,
+    "6": 20,
+    "7": 38,
+    "8": 57,
+    "9": 79,
+    "10": 94,
+    "11": 99,
+    "12": 76
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  },
+  "C_1(xt;qt^-1)": {
+   "side": "qt",
+   "variable": "xt",
+   "Q": 12,
+   "prefactor": "theta(-qt^(1/2) xt; qt)^2 xt^(mu) / ((xt^-1;qt)_inf (xt^-2;qt)_inf)",
+   "series_part": "the n-sum of J^-/H^- only",
+   "series_at_x1": {
+    "1": -2,
+    "2": -3,
+    "3": -2,
+    "4": 1,
+    "5": 9,
+    "6": 20,
+    "7": 38,
+    "8": 57,
+    "9": 79,
+    "10": 94,
+    "11": 99,
+    "12": 76
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  },
+  "A_0(xt;qt^-1)": {
+   "side": "qt",
+   "variable": "xt",
+   "Q": 12,
+   "prefactor": "1/((xt;qt)_inf (xt^-1;qt)_inf)",
+   "series_part": "the n-sum of J^-/H^- only",
+   "series_at_x1": {
+    "0": 1,
+    "1": -1,
+    "2": -3,
+    "3": -5,
+    "4": -7,
+    "5": -6,
+    "6": -3,
+    "7": 8,
+    "8": 24,
+    "9": 52,
+    "10": 87,
+    "11": 135,
+    "12": 183
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  },
+  "B_0(xt;qt^-1)": {
+   "side": "qt",
+   "variable": "xt",
+   "Q": 12,
+   "prefactor": "theta(-qt^(-1/2) xt; qt)^2 xt^(-mu) / ((xt;qt)_inf (xt^2;qt)_inf)",
+   "series_part": "the n-sum of J^-/H^- only",
+   "series_at_x1": {
+    "0": 1,
+    "1": -1,
+    "2": -3,
+    "3": -5,
+    "4": -7,
+    "5": -6,
+    "6": -3,
+    "7": 8,
+    "8": 24,
+    "9": 52,
+    "10": 87,
+    "11": 135,
+    "12": 183
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  },
+  "C_0(xt;qt^-1)": {
+   "side": "qt",
+   "variable": "xt",
+   "Q": 12,
+   "prefactor": "theta(-qt^(1/2) xt; qt)^2 xt^(mu) / ((xt^-1;qt)_inf (xt^-2;qt)_inf)",
+   "series_part": "the n-sum of J^-/H^- only",
+   "series_at_x1": {
+    "0": 1,
+    "1": -1,
+    "2": -3,
+    "3": -5,
+    "4": -7,
+    "5": -6,
+    "6": -3,
+    "7": 8,
+    "8": 24,
+    "9": 52,
+    "10": 87,
+    "11": 135,
+    "12": 183
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  },
+  "A_-1(xt;qt^-1)": {
+   "side": "qt",
+   "variable": "xt",
+   "Q": 12,
+   "prefactor": "1/((xt;qt)_inf (xt^-1;qt)_inf)",
+   "series_part": "the n-sum of J^-/H^- only",
+   "series_at_x1": {
+    "0": 1,
+    "2": -1,
+    "3": -3,
+    "4": -6,
+    "5": -9,
+    "6": -12,
+    "7": -12,
+    "8": -9,
+    "9": 2,
+    "10": 21,
+    "11": 55,
+    "12": 101
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  },
+  "B_-1(xt;qt^-1)": {
+   "side": "qt",
+   "variable": "xt",
+   "Q": 12,
+   "prefactor": "theta(-qt^(-1/2) xt; qt)^2 xt^(-mu) / ((xt;qt)_inf (xt^2;qt)_inf)",
+   "series_part": "the n-sum of J^-/H^- only",
+   "series_at_x1": {
+    "0": 1,
+    "2": -1,
+    "3": -3,
+    "4": -6,
+    "5": -9,
+    "6": -12,
+    "7": -12,
+    "8": -9,
+    "9": 2,
+    "10": 21,
+    "11": 55,
+    "12": 101
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  },
+  "C_-1(xt;qt^-1)": {
+   "side": "qt",
+   "variable": "xt",
+   "Q": 12,
+   "prefactor": "theta(-qt^(1/2) xt; qt)^2 xt^(mu) / ((xt^-1;qt)_inf (xt^-2;qt)_inf)",
+   "series_part": "the n-sum of J^-/H^- only",
+   "series_at_x1": {
+    "0": 1,
+    "2": -1,
+    "3": -3,
+    "4": -6,
+    "5": -9,
+    "6": -12,
+    "7": -12,
+    "8": -9,
+    "9": 2,
+    "10": 21,
+    "11": 55,
+    "12": 101
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  },
+  "DS_0(x;q) (trivial block)": {
+   "side": "q",
+   "variable": "x",
+   "Q": 12,
+   "prefactor": "f_m = DS_m / ((1-x)(1-1/x)) (f_0 = F_K; pole of order 2 in U)",
+   "series_part": "DS_m (Campbell)",
+   "series_at_x1": {
+    "-1": -1,
+    "0": 1,
+    "2": -2,
+    "3": -2,
+    "4": -2,
+    "8": -1,
+    "9": -5,
+    "10": -7,
+    "11": -11,
+    "12": -13
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  },
+  "DS_1(x;q) (trivial block)": {
+   "side": "q",
+   "variable": "x",
+   "Q": 12,
+   "prefactor": "f_m = DS_m / ((1-x)(1-1/x)) (f_0 = F_K; pole of order 2 in U)",
+   "series_part": "DS_m (Campbell)",
+   "series_at_x1": {
+    "-2": -1,
+    "-1": 1,
+    "0": -1,
+    "1": -3,
+    "2": -2,
+    "3": -1,
+    "4": 1,
+    "6": -2,
+    "7": -5,
+    "8": -11,
+    "9": -13,
+    "10": -17,
+    "11": -17,
+    "12": -18
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  },
+  "DS_2(x;q) (trivial block)": {
+   "side": "q",
+   "variable": "x",
+   "Q": 12,
+   "prefactor": "f_m = DS_m / ((1-x)(1-1/x)) (f_0 = F_K; pole of order 2 in U)",
+   "series_part": "DS_m (Campbell)",
+   "series_at_x1": {
+    "-3": -1,
+    "-1": -2,
+    "0": -3,
+    "1": -1,
+    "4": -3,
+    "5": -8,
+    "6": -12,
+    "7": -18,
+    "8": -18,
+    "9": -20,
+    "10": -17,
+    "11": -17,
+    "12": -15
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  }
+ },
+ "x1_singularities": {
+  "A_m(x;q)": "regular at x = 1",
+  "B_m, C_m (x;q)": "prefactor theta^-2: pole of order 2 in U",
+  "qt side": "A: 1/((xt;qt)_inf (1/xt;qt)_inf): pole of order 2 in U; B, C: theta^2/(..)_inf (..)_inf: regular (zeros and poles cancel at order 1+1 vs 2: order 0)"
+ }
+}

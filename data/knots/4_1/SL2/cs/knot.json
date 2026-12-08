@@ -1,0 +1,73 @@
+{
+ "schema": "knot/1",
+ "knot": "4_1",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "ours",
+ "label": "[exact] names, triangulation and polynomials; [num] volume and Chern-Simons invariant (digits as given)",
+ "source": "SnapPy 3.3.2 identify(), ManifoldHP; spherogram tangles",
+ "names": {
+  "identify": [
+   "m004(0,0)",
+   "4_1(0,0)",
+   "K2_1(0,0)",
+   "K4a1(0,0)",
+   "otet02_00001(0,0)"
+  ],
+  "family": "twist",
+  "twist_p": -1,
+  "two_bridge": [
+   5,
+   2
+  ],
+  "continued_fraction": [
+   2,
+   2
+  ],
+  "pretzel_n": null
+ },
+ "triangulation": {
+  "isosig": "cPcbbbiht_BaCB",
+  "N": 2,
+  "solution_type": "all tetrahedra positively oriented",
+  "search": {
+   "attempts": 60,
+   "tetrahedra_seen": [
+    2
+   ],
+   "distinct_isosigs": 1,
+   "positively_oriented": 1
+  }
+ },
+ "triangulation_2": null,
+ "cusps": 1,
+ "volume": {
+  "value": "2.029883212819307250042405108549040571883378615060599584034978214",
+  "label": "[num] ManifoldHP"
+ },
+ "chern_simons": {
+  "value": "-3.07872692274044117549324323301644707400151331207159912903 E-65",
+  "label": "[num] ManifoldHP (SnapPy normalisation)"
+ },
+ "complex_volume_snappy": "2.0298832128193072500424051085490405718833786150605995840350 - 6.077163357286271198382875052519652578701418133516764778419 E-64*I",
+ "riley_polynomial": {
+  "value": "u**2 - u + 1",
+  "convention": "W_11 for rho(x)=[[1,1],[0,1]], rho(y)=[[1,0],[-u,1]], b(alpha,beta)",
+  "label": "[exact]"
+ },
+ "level": {
+  "N": 1,
+  "classes": {
+   "y**2 + y + 1": 1
+  },
+  "status": "conjecture C8",
+  "method": "longitude eigenvalue on the Riley factors [exact]; SnapPy Ptolemy variety, N = 2, Sage engine [exact]; A(x = 1, L) of the recurrence classical limit [exact count]",
+  "orbit_labels": "Riley factors in y (rho(a) = [[1,1],[0,1]], rho(b) = [[1,0],[-y,1]], W_11)",
+  "label": "classes [exact]; N is the prediction of conjecture C8, observed independently only where check C15 says so",
+  "source": "computed"
+ }
+}

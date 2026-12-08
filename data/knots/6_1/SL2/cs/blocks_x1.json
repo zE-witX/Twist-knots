@@ -1,0 +1,257 @@
+{
+ "schema": "blocks_x1/1",
+ "knot": "6_1",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "ours",
+ "label": "[exact] series; [num] validation",
+ "formula": "holomorphic blocks of 6_1, public-safe re-implementation written from the formulas (five-term factorisation of the\n2d NZ state integral). Integrand (SnapPy 6_1, quads (0,2,0,0)):\nZ^{(m,n)}(u;tau) = int Phi_b(c_b - s1 + s2 + 2u) Phi_b(c_b - s1 + s2 + u) Phi_b(c_b - s1) Phi_b(c_b - s2) e^{pi i (2 s1 s2 - 2 s2^2 + 2 u s1 - 6 u s2)}\ne^{2 pi (b m - n/b).s} d^2 s,\nchirals X_j = M_j.s + c_j: M = [[1,-1],[1,-1],[1,0],[0,1]], c = (-2u, -u, 0, 0); e^{-pi i s^T Q s - 2 pi i l.s}, Q = [[0,-1],[-1,2]], l = u(-1, 3).\nFive terms: the JK pairs P in {13, 23, 14, 24} (closing both contours, eta in (-45, 0) deg) and the boundary (tail-pole) family:\nZ = sum_P (2 pi i)^2 R_P F_P(x;q;m) G_P(xt;qt;n,m) + C_bd F_bd G_bd,\nR_P = [b (q;q)_inf/(2 pi (qt;qt)_inf)]^2 prod_{r not in P} Phi_b(c_b - u gamma_r) e^{E(s0)} / det A_P, E(s) = -pi i s^TQs - 2 pi i l.s + 2 pi (bm - n/b).s.\nq-side: the bad index of every pair is continued analytically by the confluent Heine identity\nsum_k z^k/((q;q)_k (a;q)_k) = 1/((a;q)_inf (z;q)_inf) sum_j (-1)^j q^{j(j-1)/2} a^j (z;q)_j/(q;q)_j (regularised F_P, generic M = m1 + m2);\nqt-side: G_P = convergent residue sums (general JK residue formula with the phase e^{-2 pi i m.lambda});\nboundary family: tail poles of the inner Fourier-type integral (in s = s1 - s2 - u, v = s2 + u):\nC_bd = e^{4 pi i u^2 + 2 pi beta1 (u + i beta) - 2 pi beta2 u} Phi_b(c_b - i beta) Phi_b(c_b - u - i beta), beta_j = b m_j - n_j/b, beta = beta1 + beta2,\nF_bd = sum_k (-1)^k q^{-m1 k}/((q^{1-M})_k (q^{1-M}/x)_k) sum_{k'+k''=k} q^{k'(k'+1)/2 + k''(k''+1)/2 + k k' - M k'} x^{k''-k'}/((q)_{k'} (q)_{k''}),\nG_bd = sum_{l>=0} sum_{j<=l} qt^{l(1+j+n2) + N j} e^{2 pi i (m2 l + M j)} xt^{2j}/((qt/w)_l (qt xt/w)_l (qt)_{l-j} (qt)_j), w = e^{-2 pi i M} qt^{-N}.\nBranch rule: q^a:= e^{2 pi i tau a} for non-integer a (the 'validity wall' of the old code was a principal-log artefact).\nInteger descendants: the poles of T_13, T_14, T_bd at integer M cancel; Z = (Z(m2 + eps) + Z(m2 - eps))/2 + O(eps^2).",
+ "parameters": {
+  "m": [
+   0,
+   0
+  ],
+  "n": [
+   0,
+   0
+  ],
+  "Q": 12,
+  "pairs": [
+   "13",
+   "23",
+   "14",
+   "24"
+  ],
+  "boundary family": true
+ },
+ "conventions": "q = e^{2 pi i tau}, qt = e^{-2 pi i/tau}, x = e^U, xt = e^{U/tau}; series stored as {q-exponent: {x-exponent: integer}}; fractional exponents as fractions; prefactors are formulas (theta functions, Pochhammer ratios, Phi_b values, Gaussians), not expanded",
+ "validation": {
+  "min_digits": 22.0,
+  "points": "tau in {0.3+0.5i, 0.25+0.45i, 0.4+0.6i} x u in {0.05, -0.1}, m = n = 0: deviations 1.5e-23 .. 1.8e-22 = the quadrature self-consistency",
+  "non_integer_check": "m = (0, -0.3): 1e-11 vs a coarse quadrature (L = 12, h = 0.06)",
+  "series_vs_numeric": "exact series = numeric blocks at tau = 0.05 + i to 1e-27 .. 1e-34 (truncation)"
+ },
+ "source": "1-3 and Part2/WP_E_lower61 (branch rule) (formulas, read in place)",
+ "terms": {
+  "Fhat_24": {
+   "side": "q",
+   "variable": "x",
+   "Q": 12,
+   "prefactor": "F_24(x;q;0) = Fhat_24 / ((x^-1;q)_inf (q/x;q)_inf)",
+   "series_at_x1": {
+    "0": 1,
+    "1": -1,
+    "2": -4,
+    "3": -8,
+    "4": -12,
+    "5": -12,
+    "6": -6,
+    "7": 15,
+    "8": 53,
+    "9": 120,
+    "10": 214,
+    "11": 345,
+    "12": 494
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  },
+  "Fhat_23": {
+   "side": "q",
+   "variable": "x",
+   "Q": 12,
+   "prefactor": "F_23(x;q;0) = Fhat_23 / ((x^-1;q)_inf (qx;q)_inf)",
+   "series_at_x1": {
+    "0": 1,
+    "1": -1,
+    "2": -4,
+    "3": -8,
+    "4": -12,
+    "5": -12,
+    "6": -6,
+    "7": 15,
+    "8": 53,
+    "9": 120,
+    "10": 214,
+    "11": 345,
+    "12": 494
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  },
+  "Fres_14": {
+   "side": "q",
+   "variable": "x",
+   "Q": 12,
+   "prefactor": "F_14(x;q;m) = Fres_14 / ((q/x^2;q)_inf (1 - q^-M)) + O(M^0): simple pole at integer M = m1 + m2; stored = first non-vanishing Laurent coefficient (residue part)",
+   "series_at_x1": {
+    "0": 1,
+    "2": -3,
+    "3": -11,
+    "4": -26,
+    "5": -50,
+    "6": -82,
+    "7": -115,
+    "8": -133,
+    "9": -99,
+    "10": 43,
+    "11": 397,
+    "12": 1100
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  },
+  "Fres_13": {
+   "side": "q",
+   "variable": "x",
+   "Q": 12,
+   "prefactor": "F_13(x;q;m) = Fres_13 / ((q x^2;q)_inf (1 - q^-M)) + O(M^0): simple pole at integer M; stored = residue part",
+   "series_at_x1": {
+    "0": 1,
+    "2": -3,
+    "3": -11,
+    "4": -26,
+    "5": -50,
+    "6": -82,
+    "7": -115,
+    "8": -133,
+    "9": -99,
+    "10": 43,
+    "11": 397,
+    "12": 1100
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  },
+  "F_bd": {
+   "side": "q",
+   "variable": "x",
+   "Q": 12,
+   "prefactor": "F_bd(x;q;0) (boundary family, M = 0)",
+   "series_at_x1": {
+    "0": 1,
+    "1": -1,
+    "2": -4,
+    "3": -8,
+    "4": -12,
+    "5": -12,
+    "6": -6,
+    "7": 15,
+    "8": 53,
+    "9": 120,
+    "10": 214,
+    "11": 345,
+    "12": 494
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  },
+  "G_bd": {
+   "side": "qt",
+   "variable": "xt",
+   "Q": 12,
+   "prefactor": "G_bd(xt;qt;0,0) (w = 1)",
+   "series_at_x1": {
+    "0": 1,
+    "1": 1,
+    "2": 5,
+    "3": 13,
+    "4": 30,
+    "5": 61,
+    "6": 124,
+    "7": 236,
+    "8": 446,
+    "9": 809,
+    "10": 1445,
+    "11": 2507,
+    "12": 4289
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  },
+  "G_13": {
+   "side": "qt",
+   "variable": "xt",
+   "Q": 12,
+   "prefactor": "G_13(xt;qt;n=0,m=0)",
+   "series_at_x1": {
+    "0": 1,
+    "2": 1,
+    "3": 1,
+    "5": -2,
+    "6": -4,
+    "7": -8,
+    "8": -13,
+    "9": -22,
+    "10": -34,
+    "11": -52,
+    "12": -74
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  },
+  "G_23": {
+   "side": "qt",
+   "variable": "xt",
+   "Q": 12,
+   "prefactor": "G_23(xt;qt;0,0)",
+   "series_at_x1": {
+    "0": 1,
+    "2": 1,
+    "3": 1,
+    "5": -2,
+    "6": -4,
+    "7": -8,
+    "8": -13,
+    "9": -22,
+    "10": -34,
+    "11": -52,
+    "12": -74
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  },
+  "G_14": {
+   "side": "qt",
+   "variable": "xt",
+   "Q": 12,
+   "prefactor": "G_14(xt;qt;0,0)",
+   "series_at_x1": {
+    "0": 1,
+    "2": 1,
+    "3": 1,
+    "5": -2,
+    "6": -4,
+    "7": -8,
+    "8": -13,
+    "9": -22,
+    "10": -34,
+    "11": -52,
+    "12": -74
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  },
+  "G_24": {
+   "side": "qt",
+   "variable": "xt",
+   "Q": 12,
+   "prefactor": "G_24(xt;qt;0,0)",
+   "series_at_x1": {
+    "0": 1,
+    "2": 1,
+    "3": 1,
+    "5": -2,
+    "6": -4,
+    "7": -8,
+    "8": -13,
+    "9": -22,
+    "10": -34,
+    "11": -52,
+    "12": -74
+   },
+   "stored_coefficient": "value at x = 1 (order-0 Taylor coefficient): the series part is regular at x = 1"
+  }
+ },
+ "x1_singularities": {
+  "F_23, F_24, F_bd, G_P, G_bd": "regular at x = 1 (value stored); Fhat includes the factor (x^-1;q)_inf (zero of order 1 in U)",
+  "F_13, F_14": "pole in M at integer descendants (cancels in Z against T_bd); residue parts stored, regular at x = 1",
+  "R_P": "prod_{r not in P} Phi_b(c_b - u gamma_r): pole of order 2 in u (two chirals with gamma_r != 0); C_bd: Phi_b(c_b - i beta) Phi_b(c_b - u - i beta) at m = n = 0: pole order 1 (beta = 0) x pole order 1 in u",
+  "x = 1 (6_1/7_2 research sessions)": "the u -> 0 and eps -> 0 limits mix blocks with their derivatives; no square block matrix at x = 1 (WP_A sec. 4)"
+ }
+}

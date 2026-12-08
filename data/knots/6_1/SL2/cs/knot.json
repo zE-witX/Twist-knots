@@ -1,0 +1,77 @@
+{
+ "schema": "knot/1",
+ "knot": "6_1",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "ours",
+ "label": "[exact] names, triangulation and polynomials; [num] volume and Chern-Simons invariant (digits as given)",
+ "source": "SnapPy 3.3.2 identify(), ManifoldHP; spherogram tangles",
+ "names": {
+  "identify": [
+   "m032(0,0)",
+   "6_1(0,0)",
+   "K4_1(0,0)",
+   "K6a3(0,0)",
+   "ribbon_1_6_e73be35b(0,0)"
+  ],
+  "family": "twist",
+  "twist_p": -2,
+  "two_bridge": [
+   9,
+   2
+  ],
+  "continued_fraction": [
+   4,
+   2
+  ],
+  "pretzel_n": null
+ },
+ "triangulation": {
+  "isosig": "eLAkbccddmejdj_BacB",
+  "N": 4,
+  "solution_type": "all tetrahedra positively oriented",
+  "search": {
+   "attempts": 60,
+   "tetrahedra_seen": [
+    4
+   ],
+   "distinct_isosigs": 3,
+   "positively_oriented": 3
+  }
+ },
+ "triangulation_2": {
+  "isosig": "eLPkbcddddcwjb_BabB",
+  "N": 4,
+  "solution_type": "all tetrahedra positively oriented"
+ },
+ "cusps": 1,
+ "volume": {
+  "value": "3.163963228883143983991014715973154484812787671518115266582922442",
+  "label": "[num] ManifoldHP"
+ },
+ "chern_simons": {
+  "value": "-0.155977016743515161236016645699315761220516234595001092757",
+  "label": "[num] ManifoldHP (SnapPy normalisation)"
+ },
+ "complex_volume_snappy": "3.1639632288831439839910147159731544848127876715181152665829 - 3.0788629018411716286626785560666346257790459519431543851798*I",
+ "riley_polynomial": {
+  "value": "u**4 - 5*u**3 + 7*u**2 - 2*u + 1",
+  "convention": "W_11 for rho(x)=[[1,1],[0,1]], rho(y)=[[1,0],[-u,1]], b(alpha,beta)",
+  "label": "[exact]"
+ },
+ "level": {
+  "N": 1,
+  "classes": {
+   "y**4 + 5*y**3 + 7*y**2 + 2*y + 1": 1
+  },
+  "status": "conjecture C8",
+  "method": "longitude eigenvalue on the Riley factors [exact]; SnapPy Ptolemy variety, N = 2, Sage engine [exact]; A(x = 1, L) of the recurrence classical limit [exact count]",
+  "orbit_labels": "Riley factors in y (rho(a) = [[1,1],[0,1]], rho(b) = [[1,0],[-y,1]], W_11)",
+  "label": "classes [exact]; N is the prediction of conjecture C8, observed independently only where check C15 says so",
+  "source": "computed"
+ }
+}

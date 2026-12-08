@@ -1,0 +1,1227 @@
+{
+ "schema": "qdiff_module/1",
+ "knot": "7_2",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "ours",
+ "label": "[exact] guessed by exact linear algebra on block series at numeric (x, M1, M2), validated on held-out series; flatness, classical limit and saddle exponents checked; radial/Stokes parts conjectural",
+ "kind": "qdiff_module_reduced",
+ "source": "blocks: blocks_x.json",
+ "ring": "Q(q,x)[M1^+-1, M2^+-1], M_i = q^{m_i}; all entries are Laurent polynomials in q, x, M1, M2 except where stated",
+ "chirality": "block q = Masbaum chirality = mirror of the pantry recurrence (SnapPy 7_2): A_cl(1/x, L) with L = -x^5 lambda, consistent with C0 (h_block = h_family = -h_rec); under q -> 1/q, x -> 1/x the recurrence becomes the operator on J^Masbaum",
+ "structure": {
+  "generic": {
+   "rank": 6,
+   "rows": "descendants m + r, r in (0,0), (0,-1), (-1,0), (-1,-1), (-2,-1), (-2,0)",
+   "columns": [
+    "F_2^0",
+    "F_2^1",
+    "F_1^0",
+    "F_1^1",
+    "F_0^0",
+    "F_0^1"
+   ],
+   "note": "rank 6 at generic M1, M2, for both nomes (F at |q|<1, G = F at nome 1/qt)"
+  },
+  "reduction": "The flat direction K = 2 k1 - k2 = 0 gives a pole of the row (0,0) at M1 M2^2 = q (factor q - M1 M2^2 in M1, M2).  On the line M1 M2^2 = q the five rows of absolute charge m1 + 2 m2 <= 0 close: column 0 of N, M1, M2 vanishes on rows 1..5.  This rank 5 quotient is the reduced module; its line variable is W = M2.",
+  "integer_points": "at integer m (charge 0, BAS frame) the same reduction is the relation a_0 R = v: G rows have rank 5 (v = 0), F rows have rank 6 (v != 0, the 6-th direction). a_m transported by M is rational in q, x for every m but NOT uniformly rational in M1 or M2 off the line [negative: no rational function of degree <= 75 along (-1,0) or (0,-1)]; along the line direction (-2,+1) it is rational.",
+  "a0": "a_0 = [x^-1+x^-2+x^-3, 0, -(1+x^-2-q/x), -1/x, 0, 1] on (0,0), (0,-1), (-1,0), (-1,-1), (-2,-1), (-2,0)",
+  "line_multiplier": {
+   "formula": "a_0(qx) N(x; M=1) = c(x) a_0(x)",
+   "c": "1/(x^2*q^4)"
+  }
+ },
+ "multipliers": {
+  "formula": "R(qx) D = N R(x); entry of descendant m: x^{j m1} F_j^eps; D_j = q^{-j} x^{-c} q^{-c/2} prod_{d = j'-j} (q^{1+d} x^d;q)_inf/(q x^d;q)_inf, c = 4 j - 2 j^2, and x^{j m1} -> M1^j x^{j m1} in the row",
+  "D_2": "q^-2 (1 - 1/x)(1 - x^-2)(1 - x^-2/q)",
+  "D_1": "x^-2 q^-2 (1 - 1/x)/(1 - q x)",
+  "D_0": "1/((1 - q x)(1 - q x^2)(1 - q^2 x^2))",
+  "note": "per family; eps is a spectator"
+ },
+ "M_generic": [
+  {
+   "name": "M1",
+   "direction": "R(M1/q, M2) = M1(M) R(M1, M2)",
+   "variables": [
+    "q",
+    "x",
+    "M1",
+    "M2"
+   ],
+   "text": [
+    [
+     "0",
+     "0",
+     "1",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "0",
+     "1",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0",
+     "1"
+    ],
+    [
+     "0",
+     "0",
+     "0",
+     "0",
+     "1",
+     "0"
+    ],
+    [
+     "0",
+     "1/(x^3)",
+     "0",
+     "-(x^2 + x + 1)/(x^3)",
+     "(x^2 + x + 1)/(x^2)",
+     "-q^2/(M1*x)"
+    ],
+    [
+     "-(q - M1*M2^2)/(M2^2*M1*x^3)",
+     "0",
+     "-(x^2 + x + 1)/(x^3)",
+     "0",
+     "q/(M1*x)",
+     "-(q^2*x + q*x - x^2*M1 - x*M1 - M1)/(M1*x^2)"
+    ]
+   ],
+   "degrees": {
+    "num_q": [
+     0,
+     2
+    ],
+    "num_x": [
+     0,
+     2
+    ],
+    "num_M1": [
+     0,
+     1
+    ],
+    "num_M2": [
+     0,
+     2
+    ],
+    "den_q": [
+     0,
+     0
+    ],
+    "den_x": [
+     0,
+     3
+    ],
+    "den_M1": [
+     0,
+     1
+    ],
+    "den_M2": [
+     0,
+     2
+    ]
+   },
+   "size": {
+    "chars": 185
+   },
+   "text_check_failures": 0
+  },
+  {
+   "name": "M2",
+   "direction": "R(M1, M2/q) = M2(M) R(M1, M2)",
+   "variables": [
+    "q",
+    "x",
+    "M1",
+    "M2"
+   ],
+   "text": [
+    [
+     "0",
+     "1",
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "q*(q - M1*M2^2)/(M2^2*M1)",
+     "(q^2*x^4 + q^2*x^3 + 2*q^2*x^2 + q^2*x + q^2 + q*x^2*M2^2 + x^2*M2^2)/(M2^2*x^2)",
+     "q^3*(x^2 + x + 1)/(M2^2*M1)",
+     "-q^2*(x^2 + 1)*(x + 1)^2/(M2^2*x)",
+     "x*q^2*(x^2 + x + 1)/(M2^2)",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "0",
+     "1",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "q^2*(x^2 + x + 1)/(M2^2*x^2)",
+     "q*(q^2 - M1*M2^2)/(M2^2*M1)",
+     "-(q^2*x^2 + q^2*x + q^2 - q*x*M2^2 - x*M2^2)/(M2^2*x)",
+     "x*q^2/(M2^2)",
+     "0"
+    ],
+    [
+     "0",
+     "q^2/(M2^2*x^2)",
+     "0",
+     "0",
+     "(q + 1)",
+     "-q"
+    ],
+    [
+     "0",
+     "0",
+     "0",
+     "0",
+     "1",
+     "0"
+    ]
+   ],
+   "degrees": {
+    "num_q": [
+     0,
+     3
+    ],
+    "num_x": [
+     0,
+     4
+    ],
+    "num_M1": [
+     0,
+     1
+    ],
+    "num_M2": [
+     0,
+     2
+    ],
+    "den_q": [
+     0,
+     0
+    ],
+    "den_x": [
+     0,
+     2
+    ],
+    "den_M1": [
+     0,
+     1
+    ],
+    "den_M2": [
+     0,
+     2
+    ]
+   },
+   "size": {
+    "chars": 358
+   },
+   "text_check_failures": 0
+  }
+ ],
+ "N_generic": {
+  "name": "N",
+  "direction": "R(qx) D = N R(x)",
+  "variables": [
+   "q",
+   "x",
+   "M1",
+   "M2"
+  ],
+  "text": [
+   [
+    "M1/(x^2*q^2)",
+    "M1^2*(q*x^2 - 1)/(x^2*q^3)",
+    "M1*(q*x^2 - 1)/(x^2*q^2)",
+    "-M1^2*(x + 1)*(q*x^2 - 1)/(x^2*q^3)",
+    "M1^2*(q*x^2 - 1)/(x*q^3)",
+    "0"
+   ],
+   [
+    "M1*(q - M1*M2^2)*(q*x^2 - 1)/(M2^2*x^2*q^2)",
+    "M1*(q^3*x^4*M1 + q^2*x^2*M1*M2^2 - q^2*x^2*M1 + q*x^2*M1*M2^2 - q*M1*M2^2 + q*M2^2 - M1*M2^2)/(M2^2*x^2*q^3)",
+    "M1*(q*x^2 - 1)*(q^2*x^2 + x*M1*M2^2 + M1*M2^2)/(M2^2*x^2*q^2)",
+    "-M1*(q*x^2 - 1)*(q^2*x^3*M1 + q^2*x^2*M1 + q*x*M1*M2^2 + q*M1*M2^2 - q*M2^2 + x*M1*M2^2 + M1*M2^2)/(M2^2*x^2*q^3)",
+    "M1^2*(q*x^2 - 1)*(q^2*x^2 + q*M2^2 + M2^2)/(M2^2*x*q^3)",
+    "-M1^2*(q*x^2 - 1)/(x*q^2)"
+   ],
+   [
+    "0",
+    "M1^2*(q*x^2 - 1)/(x^4*q^5)",
+    "M1/(x^2*q^3)",
+    "-M1^2*(x + 1)*(q*x^2 - 1)/(x^4*q^5)",
+    "M1^2*(q*x^2 - 1)/(x^3*q^5)",
+    "0"
+   ],
+   [
+    "M1*(q - M1*M2^2)*(q*x^2 - 1)/(M2^2*x^4*q^4)",
+    "M1^2*(q*x^2 - 1)*(q^2*x^2 + q*M2^2 + M2^2)/(M2^2*x^4*q^5)",
+    "M1*(q*x^2 - 1)*(q^2*x^2 + x*M1*M2^2 + M1*M2^2)/(M2^2*x^4*q^4)",
+    "-M1*(q^3*x^5*M1 + q^3*x^4*M1 + q^2*x^3*M1*M2^2 - q^2*x^3*M1 + q^2*x^2*M1*M2^2 - q^2*x^2*M1 - q^2*x^2*M2^2 + q*x^3*M1*M2^2 + q*x^2*M1*M2^2 - q*x*M1*M2^2 - q*M1*M2^2 - x*M1*M2^2 - M1*M2^2)/(M2^2*x^4*q^5)",
+    "M1^2*(q*x^2 - 1)*(q^2*x^2 + q*M2^2 + M2^2)/(M2^2*x^3*q^5)",
+    "-M1^2*(q*x^2 - 1)/(x^3*q^4)"
+   ],
+   [
+    "M1*(q - M1*M2^2)*(q*x^2 - 1)/(M2^2*x^6*q^6)",
+    "M1^2*(q*x^2 - 1)*(q^2*x^2 + q*M2^2 + M2^2)/(M2^2*x^6*q^7)",
+    "M1*(q*x^2 - 1)*(q^2*x^2 + x*M1*M2^2 + M1*M2^2)/(M2^2*x^6*q^6)",
+    "-M1^2*(x + 1)*(q*x^2 - 1)*(q^2*x^2 + q*M2^2 + M2^2)/(M2^2*x^6*q^7)",
+    "M1*(q^3*x^4*M1 + q^2*x^2*M1*M2^2 - q^2*x^2*M1 + q^2*x*M2^2 + q*x^2*M1*M2^2 - q*M1*M2^2 - M1*M2^2)/(M2^2*x^5*q^7)",
+    "-M1^2*(q*x^2 - 1)/(x^5*q^6)"
+   ],
+   [
+    "0",
+    "M1^2*(q*x^2 - 1)/(x^6*q^7)",
+    "0",
+    "-M1^2*(x + 1)*(q*x^2 - 1)/(x^6*q^7)",
+    "M1^2*(q*x^2 - 1)/(x^5*q^7)",
+    "M1/(x^4*q^5)"
+   ]
+  ],
+  "degrees": {
+   "num_q": [
+    -7,
+    1
+   ],
+   "num_x": [
+    0,
+    5
+   ],
+   "num_M1": [
+    1,
+    2
+   ],
+   "num_M2": [
+    0,
+    2
+   ],
+   "den_q": [
+    0,
+    0
+   ],
+   "den_x": [
+    1,
+    6
+   ],
+   "den_M1": [
+    0,
+    0
+   ],
+   "den_M2": [
+    0,
+    2
+   ]
+  },
+  "size": {
+   "chars": 1541
+  },
+  "text_check_failures": 0
+ },
+ "det_generic": {
+  "M1": "-(q - M1*M2^2)/(M2^2*M1*x^6)",
+  "M2": "q^3*(q - M1*M2^2)*(q^2 - M1*M2^2)/(M2^4*M1^2)",
+  "N": "M1^6/(x^16*q^20)"
+ },
+ "line": {
+  "variable": "W = M2, M1 = q/W^2 (m1 + 2 m2 = 1); rows (absolute) m + r, r in (0,-1), (-1,0), (-1,-1), (-2,-1), (-2,0); W = 1: rows (1,-1), (0,0), (0,-1), (-1,-1), (-1,0)",
+  "N": {
+   "name": "N5",
+   "direction": "R5(qx) D = N5 R5(x)",
+   "variables": [
+    "q",
+    "x",
+    "W"
+   ],
+   "text": [
+    [
+     "(q^3*x^4 + q^2*x^2*W^2 - q^2*x^2 + q*x^2*W^2 - q*W^2 + W^4 - W^2)/(W^6*x^2*q)",
+     "(q*x^2 - 1)*(q*x^2 + x + 1)/(W^4*x^2)",
+     "-(q*x^2 - 1)*(q^2*x^3 + q^2*x^2 + q*x*W^2 + q*W^2 + x*W^2 - W^4 + W^2)/(W^6*x^2*q)",
+     "(q*x^2 - 1)*(q^2*x^2 + q*W^2 + W^2)/(W^6*x*q)",
+     "-(q*x^2 - 1)/(W^4*x)"
+    ],
+    [
+     "(q*x^2 - 1)/(W^4*x^4*q^3)",
+     "1/(W^2*x^2*q^2)",
+     "-(x + 1)*(q*x^2 - 1)/(W^4*x^4*q^3)",
+     "(q*x^2 - 1)/(W^4*x^3*q^3)",
+     "0"
+    ],
+    [
+     "(q*x^2 - 1)*(q^2*x^2 + q*W^2 + W^2)/(W^6*x^4*q^3)",
+     "(q*x^2 - 1)*(q*x^2 + x + 1)/(W^4*x^4*q^2)",
+     "-(q^3*x^5 + q^3*x^4 + q^2*x^3*W^2 - q^2*x^3 + q^2*x^2*W^2 - q^2*x^2 + q*x^3*W^2 - q*x^2*W^4 + q*x^2*W^2 - q*x*W^2 - q*W^2 - x*W^2 - W^2)/(W^6*x^4*q^3)",
+     "(q*x^2 - 1)*(q^2*x^2 + q*W^2 + W^2)/(W^6*x^3*q^3)",
+     "-(q*x^2 - 1)/(W^4*x^3*q^2)"
+    ],
+    [
+     "(q*x^2 - 1)*(q^2*x^2 + q*W^2 + W^2)/(W^6*x^6*q^5)",
+     "(q*x^2 - 1)*(q*x^2 + x + 1)/(W^4*x^6*q^4)",
+     "-(x + 1)*(q*x^2 - 1)*(q^2*x^2 + q*W^2 + W^2)/(W^6*x^6*q^5)",
+     "(q^3*x^4 + q^2*x^2*W^2 - q^2*x^2 + q*x^2*W^2 + q*x*W^4 - q*W^2 - W^2)/(W^6*x^5*q^5)",
+     "-(q*x^2 - 1)/(W^4*x^5*q^4)"
+    ],
+    [
+     "(q*x^2 - 1)/(W^4*x^6*q^5)",
+     "0",
+     "-(x + 1)*(q*x^2 - 1)/(W^4*x^6*q^5)",
+     "(q*x^2 - 1)/(W^4*x^5*q^5)",
+     "1/(W^2*x^4*q^4)"
+    ]
+   ],
+   "degrees": {
+    "num_q": [
+     -5,
+     2
+    ],
+    "num_x": [
+     0,
+     5
+    ],
+    "num_W": [
+     -4,
+     0
+    ],
+    "den_q": [
+     0,
+     0
+    ],
+    "den_x": [
+     1,
+     6
+    ],
+    "den_W": [
+     0,
+     2
+    ]
+   },
+   "size": {
+    "chars": 1033
+   },
+   "text_check_failures": 0
+  },
+  "M_line": {
+   "name": "M_line",
+   "direction": "R5(W q) = M_line(W) R5(W) (shift (m1, m2) -> (m1 - 2, m2 + 1))",
+   "variables": [
+    "q",
+    "x",
+    "W"
+   ],
+   "text": [
+    [
+     "0",
+     "0",
+     "0",
+     "0",
+     "1"
+    ],
+    [
+     "-1/(x^3*q)",
+     "-(q*x^2*W^2 + q*x*W^2 + q*W^2 + x^2*W^2 + x*W^2 - x + W^2)/(W^2*x^3*q)",
+     "(x^2 + x + 1)/(x^3*q)",
+     "(q*x*W^2 - x^2 + x*W^2 - x - 1)/(x^2*q)",
+     "-(q^2*x*W^2 - q*x^2 + q*x*W^2 - q*x - q - x^2 + x*W^2 - x - 1)/(x^2*q)"
+    ],
+    [
+     "0",
+     "-(x^2 + x + 1)/(x^3)",
+     "0",
+     "W^2/(x)",
+     "-(q*x*W^2 - x^2 + x*W^2 - x - 1)/(x^2)"
+    ],
+    [
+     "W^2*q/(x^4)",
+     "(q^2*x^3*W^2 + q^2*x^2*W^2 + q^2*x*W^2 + q*x^3*W^2 + q*x^2*W^2 - q*x^2 + q*x*W^2 - x^4 - 2*x^3 - 2*x^2 - 2*x - 1)/(x^5)",
+     "-W^2*q*(x^2 + x + 1)/(x^4)",
+     "-W^2*(q + 1)*(q*x*W^2 - x^2 - x - 1)/(x^3)",
+     "(q^3*x^2*W^4 - q^2*x^3*W^2 + q^2*x^2*W^4 - q^2*x^2*W^2 - q^2*x*W^2 - 2*q*x^3*W^2 + q*x^2*W^4 - 2*q*x^2*W^2 - 2*q*x*W^2 + x^4 - x^3*W^2 + x^3 - x^2*W^2 + 2*x^2 - x*W^2 + x + 1)/(x^4)"
+    ],
+    [
+     "(q^2*x*W^2 + q*x*W^2 - x^2 - x - 1)/(x^5*q)",
+     "(q^3*x^3*W^2 + q^3*x^2*W^2 + q^3*x*W^2 + q^2*x^3*W^2 + q^2*x^2*W^2 - q^2*x^2 + q^2*x*W^2 - q*x^4 + q*x^3*W^2 - 2*q*x^3 + q*x^2*W^2 - 3*q*x^2 + q*x*W^2 - 2*q*x - q - x^4 - 2*x^3 - 2*x^2 - 2*x - 1)/(x^5*q)",
+     "-(q^2*x^3*W^2 + q^2*x^2*W^2 + q^2*x*W^2 + q*x^3*W^2 + q*x^2*W^2 + q*x*W^2 - x^4 - 2*x^3 - 2*x^2 - 2*x - 1)/(x^5*q)",
+     "-(q^3*x^2*W^4 - q^2*x^3*W^2 + q^2*x^2*W^4 - q^2*x^2*W^2 - q^2*x*W^2 - 2*q*x^3*W^2 + q*x^2*W^4 - 2*q*x^2*W^2 - 2*q*x*W^2 + x^4 - x^3*W^2 + x^3 - x^2*W^2 + 2*x^2 - x*W^2 + x + 1)/(x^4*q)",
+     "(q^4*x^2*W^6 - q^3*x^3*W^4 + q^3*x^2*W^6 - q^3*x^2*W^4 - q^3*x*W^4 - 2*q^2*x^3*W^4 + q^2*x^2*W^6 - 2*q^2*x^2*W^4 - 2*q^2*x*W^4 + q*x^4*W^2 - 2*q*x^3*W^4 + q*x^3*W^2 + q*x^2*W^6 - 2*q*x^2*W^4 + 2*q*x^2*W^2 - 2*q*x*W^4 + q*x*W^2 + q*W^2 + x^4*W^2 - x^3*W^4 + x^3*W^2 - x^2*W^4 + 2*x^2*W^2 + x^2 - x*W^4 + x*W^2 + W^2)/(W^2*x^4*q)"
+    ]
+   ],
+   "degrees": {
+    "num_q": [
+     0,
+     4
+    ],
+    "num_x": [
+     0,
+     4
+    ],
+    "num_W": [
+     0,
+     6
+    ],
+    "den_q": [
+     0,
+     1
+    ],
+    "den_x": [
+     0,
+     5
+    ],
+    "den_W": [
+     0,
+     2
+    ]
+   },
+   "size": {
+    "chars": 1532
+   },
+   "text_check_failures": 0
+  },
+  "M1": {
+   "name": "M5_1",
+   "direction": "one step off the line, rows of (M1/q, M2) in terms of the line rows",
+   "variables": [
+    "q",
+    "x",
+    "W"
+   ],
+   "text": [
+    [
+     "0",
+     "0",
+     "1",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "0",
+     "0",
+     "1"
+    ],
+    [
+     "0",
+     "0",
+     "0",
+     "1",
+     "0"
+    ],
+    [
+     "1/(x^3)",
+     "0",
+     "-(x^2 + x + 1)/(x^3)",
+     "(x^2 + x + 1)/(x^2)",
+     "-W^2*q/(x)"
+    ],
+    [
+     "0",
+     "-(x^2 + x + 1)/(x^3)",
+     "0",
+     "W^2/(x)",
+     "-(q*x*W^2 - x^2 + x*W^2 - x - 1)/(x^2)"
+    ]
+   ],
+   "degrees": {
+    "num_q": [
+     0,
+     2
+    ],
+    "num_x": [
+     0,
+     2
+    ],
+    "num_W": [
+     -2,
+     0
+    ],
+    "den_q": [
+     0,
+     1
+    ],
+    "den_x": [
+     0,
+     3
+    ],
+    "den_W": [
+     -2,
+     0
+    ]
+   },
+   "size": {
+    "chars": 139
+   },
+   "text_check_failures": 0
+  },
+  "M2": {
+   "name": "M5_2",
+   "direction": "one step off the line, rows of (M1, M2/q) in terms of the line rows",
+   "variables": [
+    "q",
+    "x",
+    "W"
+   ],
+   "text": [
+    [
+     "(q^2*x^4 + q^2*x^3 + 2*q^2*x^2 + q^2*x + q^2 + q*x^2*W^2 + x^2*W^2)/(W^2*x^2)",
+     "q^2*(x^2 + x + 1)",
+     "-q^2*(x^2 + 1)*(x + 1)^2/(W^2*x)",
+     "x*q^2*(x^2 + x + 1)/(W^2)",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "1",
+     "0",
+     "0"
+    ],
+    [
+     "q^2*(x^2 + x + 1)/(W^2*x^2)",
+     "q*(q - 1)",
+     "-(q^2*x^2 + q^2*x + q^2 - q*x*W^2 - x*W^2)/(W^2*x)",
+     "x*q^2/(W^2)",
+     "0"
+    ],
+    [
+     "q^2/(W^2*x^2)",
+     "0",
+     "0",
+     "(q + 1)",
+     "-q"
+    ],
+    [
+     "0",
+     "0",
+     "0",
+     "1",
+     "0"
+    ]
+   ],
+   "degrees": {
+    "num_q": [
+     0,
+     3
+    ],
+    "num_x": [
+     0,
+     4
+    ],
+    "num_W": [
+     0,
+     2
+    ],
+    "den_q": [
+     0,
+     1
+    ],
+    "den_x": [
+     0,
+     2
+    ],
+    "den_W": [
+     0,
+     2
+    ]
+   },
+   "size": {
+    "chars": 284
+   },
+   "text_check_failures": 0
+  },
+  "flatness_failures": 0,
+  "det": {
+   "M_line": "W^2/(x^10*q^2)",
+   "N5": "1/(W^10*x^14*q^13)"
+  }
+ },
+ "BAS_frame": {
+  "rows": "(0,0), (0,-1), (-1,0), (-1,-1), (-2,-1) = cones_reduced descendants with n = -m; modulo the relation a_0",
+  "N": {
+   "name": "N_BAS",
+   "direction": "R_BAS(qx) D = N_BAS R_BAS(x), m = 0",
+   "variables": [
+    "q",
+    "x"
+   ],
+   "text": [
+    [
+     "1/(x^2*q^2)",
+     "(q*x^2 - 1)/(x^2*q^3)",
+     "(q*x^2 - 1)/(x^2*q^2)",
+     "-(x + 1)*(q*x^2 - 1)/(x^2*q^3)",
+     "(q*x^2 - 1)/(x*q^3)"
+    ],
+    [
+     "(q*x^2 - 1)*(q*x^2 + x + 1)/(x^4*q^2)",
+     "(q^3*x^4 + q*x^2 - 1)/(x^2*q^3)",
+     "(q*x^2 - 1)*(q^2*x^3 + q*x + x - 1)/(x^3*q^2)",
+     "-(x + 1)*(q*x^2 - 1)*(q^2*x^2 + q + 1)/(x^2*q^3)",
+     "(q*x^2 - 1)*(q^2*x^2 + q + 1)/(x*q^3)"
+    ],
+    [
+     "0",
+     "(q*x^2 - 1)/(x^4*q^5)",
+     "1/(x^2*q^3)",
+     "-(x + 1)*(q*x^2 - 1)/(x^4*q^5)",
+     "(q*x^2 - 1)/(x^3*q^5)"
+    ],
+    [
+     "(q*x^2 - 1)*(q*x^2 + x + 1)/(x^6*q^4)",
+     "(q*x^2 - 1)*(q^2*x^2 + q + 1)/(x^4*q^5)",
+     "(q*x^2 - 1)*(q^2*x^3 + q*x + x - 1)/(x^5*q^4)",
+     "-(q^3*x^5 + q^3*x^4 + q*x^3 + q*x^2 - q*x - 2*q - x - 1)/(x^4*q^5)",
+     "(q*x^2 - 1)*(q^2*x^2 + q + 1)/(x^3*q^5)"
+    ],
+    [
+     "(q*x^2 - 1)*(q*x^2 + x + 1)/(x^8*q^6)",
+     "(q*x^2 - 1)*(q^2*x^2 + q + 1)/(x^6*q^7)",
+     "(q*x^2 - 1)*(q^2*x^3 + q*x + x - 1)/(x^7*q^6)",
+     "-(q*x^2 - 1)*(q^2*x^3 + q^2*x^2 + q*x + 2*q + x + 1)/(x^6*q^7)",
+     "(q^3*x^4 + q^2*x + q*x^2 - q - 1)/(x^5*q^7)"
+    ]
+   ],
+   "degrees": {
+    "num_q": [
+     0,
+     3
+    ],
+    "num_x": [
+     0,
+     5
+    ],
+    "den_q": [
+     2,
+     7
+    ],
+    "den_x": [
+     1,
+     8
+    ]
+   },
+   "size": {
+    "chars": 836
+   },
+   "text_check_failures": 0
+  },
+  "M1": {
+   "name": "M1_BAS",
+   "direction": "rows m = (-1,0) + BAS in terms of BAS",
+   "variables": [
+    "q",
+    "x"
+   ],
+   "text": [
+    [
+     "0",
+     "0",
+     "1",
+     "0",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "0",
+     "1",
+     "0"
+    ],
+    [
+     "-(x^2 + x + 1)/(x^3)",
+     "0",
+     "-(q*x - x^2 - 1)/(x^2)",
+     "1/(x)",
+     "0"
+    ],
+    [
+     "0",
+     "0",
+     "0",
+     "0",
+     "1"
+    ],
+    [
+     "q^2*(x^2 + x + 1)/(x^4)",
+     "1/(x^3)",
+     "q^2*(q*x - x^2 - 1)/(x^3)",
+     "-(q^2*x + x^2 + x + 1)/(x^3)",
+     "(x^2 + x + 1)/(x^2)"
+    ]
+   ],
+   "degrees": {
+    "num_q": [
+     0,
+     3
+    ],
+    "num_x": [
+     0,
+     2
+    ],
+    "den_q": [
+     0,
+     0
+    ],
+    "den_x": [
+     0,
+     4
+    ]
+   },
+   "size": {
+    "chars": 166
+   },
+   "text_check_failures": 0
+  },
+  "M2": {
+   "name": "M2_BAS",
+   "direction": "rows m = (0,-1) + BAS in terms of BAS",
+   "variables": [
+    "q",
+    "x"
+   ],
+   "text": [
+    [
+     "0",
+     "1",
+     "0",
+     "0",
+     "0"
+    ],
+    [
+     "q*(q - 1)",
+     "(q^2*x^4 + q^2*x^3 + 2*q^2*x^2 + q^2*x + q^2 + q*x^2 + x^2)/(x^2)",
+     "q^3*(x^2 + x + 1)",
+     "-q^2*(x^2 + 1)*(x + 1)^2/(x)",
+     "x*q^2*(x^2 + x + 1)"
+    ],
+    [
+     "0",
+     "0",
+     "0",
+     "1",
+     "0"
+    ],
+    [
+     "0",
+     "q^2*(x^2 + x + 1)/(x^2)",
+     "q*(q - 1)*(q + 1)",
+     "-(q^2*x^2 + q^2*x + q^2 - q*x - x)/(x)",
+     "x*q^2"
+    ],
+    [
+     "q*(x^2 + x + 1)/(x^3)",
+     "q^2/(x^2)",
+     "q*(q*x - x^2 - 1)/(x^2)",
+     "-q/(x)",
+     "(q + 1)"
+    ]
+   ],
+   "degrees": {
+    "num_q": [
+     0,
+     3
+    ],
+    "num_x": [
+     0,
+     4
+    ],
+    "den_q": [
+     0,
+     0
+    ],
+    "den_x": [
+     0,
+     3
+    ]
+   },
+   "size": {
+    "chars": 298
+   },
+   "text_check_failures": 0
+  },
+  "det_N": "1/(x^14*q^16)"
+ },
+ "x_to_1": {
+  "M1": [
+   [
+    "0",
+    "0",
+    "1",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "0",
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "0",
+    "0",
+    "0",
+    "1"
+   ],
+   [
+    "0",
+    "0",
+    "0",
+    "0",
+    "1",
+    "0"
+   ],
+   [
+    "0",
+    "1",
+    "0",
+    "-3",
+    "3",
+    "-q^2/(M1)"
+   ],
+   [
+    "-(q - M1*M2^2)/(M2^2*M1)",
+    "0",
+    "-3",
+    "0",
+    "q/(M1)",
+    "-(q^2 + q - 3*M1)/(M1)"
+   ]
+  ],
+  "M2": [
+   [
+    "0",
+    "1",
+    "0",
+    "0",
+    "0",
+    "0"
+   ],
+   [
+    "q*(q - M1*M2^2)/(M2^2*M1)",
+    "(6*q^2 + q*M2^2 + M2^2)/(M2^2)",
+    "3*q^3/(M2^2*M1)",
+    "-8*q^2/(M2^2)",
+    "3*q^2/(M2^2)",
+    "0"
+   ],
+   [
+    "0",
+    "0",
+    "0",
+    "1",
+    "0",
+    "0"
+   ],
+   [
+    "0",
+    "3*q^2/(M2^2)",
+    "q*(q^2 - M1*M2^2)/(M2^2*M1)",
+    "-(3*q^2 - q*M2^2 - M2^2)/(M2^2)",
+    "q^2/(M2^2)",
+    "0"
+   ],
+   [
+    "0",
+    "q^2/(M2^2)",
+    "0",
+    "0",
+    "(q + 1)",
+    "-q"
+   ],
+   [
+    "0",
+    "0",
+    "0",
+    "0",
+    "1",
+    "0"
+   ]
+  ],
+  "N": [
+   [
+    "M1/(q^2)",
+    "M1^2*(q - 1)/(q^3)",
+    "M1*(q - 1)/(q^2)",
+    "-2*M1^2*(q - 1)/(q^3)",
+    "M1^2*(q - 1)/(q^3)",
+    "0"
+   ],
+   [
+    "M1*(q - 1)*(q - M1*M2^2)/(M2^2*q^2)",
+    "M1*(q^3*M1 + q^2*M1*M2^2 - q^2*M1 + q*M2^2 - M1*M2^2)/(M2^2*q^3)",
+    "M1*(q - 1)*(q^2 + 2*M1*M2^2)/(M2^2*q^2)",
+    "-M1*(q - 1)*(2*q^2*M1 + 2*q*M1*M2^2 - q*M2^2 + 2*M1*M2^2)/(M2^2*q^3)",
+    "M1^2*(q - 1)*(q^2 + q*M2^2 + M2^2)/(M2^2*q^3)",
+    "-M1^2*(q - 1)/(q^2)"
+   ],
+   [
+    "0",
+    "M1^2*(q - 1)/(q^5)",
+    "M1/(q^3)",
+    "-2*M1^2*(q - 1)/(q^5)",
+    "M1^2*(q - 1)/(q^5)",
+    "0"
+   ],
+   [
+    "M1*(q - 1)*(q - M1*M2^2)/(M2^2*q^4)",
+    "M1^2*(q - 1)*(q^2 + q*M2^2 + M2^2)/(M2^2*q^5)",
+    "M1*(q - 1)*(q^2 + 2*M1*M2^2)/(M2^2*q^4)",
+    "-M1*(2*q^3*M1 + 2*q^2*M1*M2^2 - 2*q^2*M1 - q^2*M2^2 - 2*M1*M2^2)/(M2^2*q^5)",
+    "M1^2*(q - 1)*(q^2 + q*M2^2 + M2^2)/(M2^2*q^5)",
+    "-M1^2*(q - 1)/(q^4)"
+   ],
+   [
+    "M1*(q - 1)*(q - M1*M2^2)/(M2^2*q^6)",
+    "M1^2*(q - 1)*(q^2 + q*M2^2 + M2^2)/(M2^2*q^7)",
+    "M1*(q - 1)*(q^2 + 2*M1*M2^2)/(M2^2*q^6)",
+    "-2*M1^2*(q - 1)*(q^2 + q*M2^2 + M2^2)/(M2^2*q^7)",
+    "M1*(q^3*M1 + q^2*M1*M2^2 - q^2*M1 + q^2*M2^2 - M1*M2^2)/(M2^2*q^7)",
+    "-M1^2*(q - 1)/(q^6)"
+   ],
+   [
+    "0",
+    "M1^2*(q - 1)/(q^7)",
+    "0",
+    "-2*M1^2*(q - 1)/(q^7)",
+    "M1^2*(q - 1)/(q^7)",
+    "M1/(q^5)"
+   ]
+  ],
+  "ranks": {
+   "M1": 6,
+   "M2": 6,
+   "N": 6
+  },
+  "note": "finite at x = 1; M_i invertible at generic q, M"
+ },
+ "flatness": {
+  "statement": "M_i(qx, M) N(x, M) = N(x, M q^{-e_i}) M_i(x, M); M1(M2/q..) commutation",
+  "failures": {
+   "M1": 0,
+   "M2": 0,
+   "commutation": 0
+  },
+  "points": "8 random points in each of two primes"
+ },
+ "validation": {
+  "primes": [
+   "2305843009213693951",
+   "2305843009213693921"
+  ],
+  "points": 3,
+  "order_q_min": 53,
+  "mismatches": 0,
+  "note": "held-out x, M1, M2 in a second prime: the exact entries against fresh series"
+ },
+ "classical": {
+  "apoly": "L^5*x^11 - 2*L^4*x^11 + 4*L^4*x^10 + 3*L^4*x^9 - L^4*x^5 + L^4*x^4 + L^3*x^11 - 4*L^3*x^10 + 2*L^3*x^9 + 5*L^3*x^8 + 6*L^3*x^7 - 4*L^3*x^5 + L^3*x^4 + 5*L^3*x^3 - 2*L^3*x^2 - 2*L^2*x^9 + 5*L^2*x^8 + L^2*x^7 - 4*L^2*x^6 + 6*L^2*x^4 + 5*L^2*x^3 + 2*L^2*x^2 - 4*L^2*x + L^2 + L*x^7 - L*x^6 + 3*L*x^2 + 4*L*x - 2*L + 1",
+  "chirality_recurrence": "SnapPy 7_2",
+  "result_N5": {
+   "same_x_Linv": {
+    "c_num": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "c_den": [
+     1
+    ],
+    "score": 34
+   },
+   "mirror_x_L": {
+    "c_num": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "c_den": [
+     1
+    ],
+    "score": 34
+   }
+  },
+  "result_NBAS": {
+   "same_x_Linv": {
+    "c_num": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "c_den": [
+     1
+    ],
+    "score": 34
+   },
+   "mirror_x_L": {
+    "c_num": [
+     0,
+     0,
+     0,
+     0,
+     0,
+     -1
+    ],
+    "c_den": [
+     1
+    ],
+    "score": 34
+   }
+  },
+  "statement": "char poly of N (q = 1, M = 1) = A_cl(1/x, L)/monomial, L = -x^5 lambda (equivalently A_cl(x, 1/L))"
+ },
+ "saddles": {
+  "statement": "eigenvalues c lambda = -exp(+- dV_s/du) of classical_xgrid (the -1 is the -i pi of dV_du)",
+  "max_residual_per_x": {
+   "21/20": 1.6083571623182307e-40,
+   "11/10": 1.5554528144208562e-40,
+   "6/5": 1.6096145699216477e-40
+  },
+  "digits": 40
+ },
+ "conjugation_law": {
+  "statement": "T: xt -> xt/qt (U -> U + 2 pi i, x fixed).  S^+(T xt) L_I(xt) = L_II(xt) S^+(xt)",
+  "L_I": [
+   [
+    "-(qt^2 - qt*xt^2 - xt^3)/(xt^5)",
+    "(qt - xt^2)*(qt*xt + 2*qt + xt^2 + xt)/(xt^3)",
+    "(qt + xt)*(qt - xt^2)/(xt^3)",
+    "-(xt + 1)*(qt + xt)*(qt - xt^2)/(xt^3)",
+    "(qt + xt)*(qt - xt^2)/(xt^3)"
+   ],
+   [
+    "-qt^2*(qt - xt^2)/(xt^6)",
+    "qt^2*(qt*xt + 2*qt - xt^3 - xt^2)/(xt^4)",
+    "qt^2*(qt - xt^2)/(xt^4)",
+    "-qt^2*(xt + 1)*(qt - xt^2)/(xt^4)",
+    "qt^2*(qt - xt^2)/(xt^4)"
+   ],
+   [
+    "(qt + xt)*(qt - xt^2)/(xt^5)",
+    "-(xt + 1)*(qt + xt)*(qt - xt^2)/(xt^3)",
+    "-(qt^3 - qt*xt^4 - xt^5)/(xt^5)",
+    "(qt - xt^2)*(qt^2*xt + 2*qt^2 + qt*xt^3 + 2*qt*xt^2 + qt*xt + xt^4 + xt^3)/(xt^5)",
+    "-(qt + xt)*(qt - xt^2)*(qt + xt^2)/(xt^5)"
+   ],
+   [
+    "(qt - xt^2)/(xt^4)",
+    "-(xt + 1)*(qt - xt^2)/(xt^2)",
+    "-(qt - xt^2)*(qt + xt^2)/(xt^4)",
+    "(qt^2*xt + 2*qt^2 - xt^5 - xt^4)/(xt^4)",
+    "-(qt - xt^2)*(qt + xt^2)/(xt^4)"
+   ],
+   [
+    "(qt - xt^2)/(xt^2*qt^2)",
+    "-(xt + 1)*(qt - xt^2)/(qt^2)",
+    "-(qt - xt^2)*(qt + xt^2)/(xt^2*qt^2)",
+    "(xt + 1)*(qt - xt^2)*(qt + xt^2)/(xt^2*qt^2)",
+    "xt^2/(qt^2)"
+   ]
+  ],
+  "L_II": [
+   [
+    "(qt*xt + 2*qt - xt^3 - xt^2)/(xt^4)",
+    "-(qt - xt^2)/(xt^2)",
+    "-(xt + 1)*(qt - xt^2)/(xt^2)",
+    "(qt - xt^2)/(xt^2)",
+    "(qt - xt^2)/(xt^2)"
+   ],
+   [
+    "qt^2*(qt - xt^2)*(qt*xt + 2*qt + xt^2 + xt)/(xt^7)",
+    "-qt^2*(qt^2 - qt*xt^2 - xt^3)/(xt^5)",
+    "-qt^2*(xt + 1)*(qt + xt)*(qt - xt^2)/(xt^5)",
+    "qt^2*(qt + xt)*(qt - xt^2)/(xt^5)",
+    "qt^2*(qt + xt)*(qt - xt^2)/(xt^5)"
+   ],
+   [
+    "-(xt + 1)*(qt - xt^2)/(xt^4)",
+    "(qt - xt^2)/(xt^2)",
+    "(qt^2*xt + 2*qt^2 - xt^5 - xt^4)/(xt^4)",
+    "-(qt - xt^2)*(qt + xt^2)/(xt^4)",
+    "-(qt - xt^2)*(qt + xt^2)/(xt^4)"
+   ],
+   [
+    "-(xt + 1)*(qt + xt)*(qt - xt^2)/(xt^5)",
+    "(qt + xt)*(qt - xt^2)/(xt^3)",
+    "(qt - xt^2)*(qt^2*xt + 2*qt^2 + qt*xt^3 + 2*qt*xt^2 + qt*xt + xt^4 + xt^3)/(xt^5)",
+    "-(qt^3 - qt*xt^4 - xt^5)/(xt^5)",
+    "-(qt + xt)*(qt - xt^2)*(qt + xt^2)/(xt^5)"
+   ],
+   [
+    "-(xt + 1)*(qt - xt^2)/(xt^2*qt^2)",
+    "(qt - xt^2)/(qt^2)",
+    "(xt + 1)*(qt - xt^2)*(qt + xt^2)/(xt^2*qt^2)",
+    "-(qt - xt^2)*(qt + xt^2)/(xt^2*qt^2)",
+    "xt^2/(qt^2)"
+   ]
+  ],
+  "variables": [
+   "qt",
+   "xt"
+  ],
+  "det_L_I": "qt^6/(xt^14)",
+  "det_L_II": "qt^6/(xt^14)",
+  "tests": {
+   "A_YT_D_eq_Nt_Y": {
+    "order": 63,
+    "nonzero_entries": 0
+   },
+   "B_r_identity": {
+    "j2": 74,
+    "j1": 62,
+    "j0": 72
+   },
+   "C_law_p1": {
+    "order": 57,
+    "nonzero_entries": 0
+   },
+   "C_law_p2": {
+    "order": 57,
+    "nonzero_entries": 0
+   },
+   "L_I_minus_L_II": {
+    "order": -2,
+    "nonzero_entries": 24
+   },
+   "S_plus_vs_table": {
+    "tested_coefficients": 311,
+    "mismatches": 0,
+    "K_qt": 12
+   }
+  },
+  "note": "L_I = N_I(T) Nt N_I^-1, L_II = K(T) Pi N_I(qt/xt) Nt(qt/xt)^-1 N_I(1/xt)^-1 Pi K^-1, Nt = N_BAS(q = 1/qt).  The law follows from test A and the theta identity B, it holds for any invertible rational frame; it validates N and the blocks, not N_I"
+ },
+ "comparison": {}
+}

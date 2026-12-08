@@ -1,0 +1,140 @@
+{
+ "schema": "classical/1",
+ "knot": "P-2_3_11",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "partial",
+ "label": "[exact] polynomials; [num] decimal values (digits as given)",
+ "a1": {
+  "chirality": {
+   "convention": "Garoufalidis-Koutschan CJK table",
+   "snappy_reference_manifold": "s384",
+   "diagram": "spherogram tangle sum (-1/2)+(1/3)+(1/11)",
+   "jones_diagram_t": {
+    "-19": -1.0,
+    "-18": 1.0,
+    "-17": -1.0,
+    "-16": 1.0,
+    "-15": -1.0,
+    "-14": 1.0,
+    "-13": -1.0,
+    "-9": 1.0,
+    "-7": 1.0
+   },
+   "J2_ours_q": {
+    "7": 1,
+    "9": 1,
+    "13": -1,
+    "14": 1,
+    "15": -1,
+    "16": 1,
+    "17": -1,
+    "18": 1,
+    "19": -1
+   },
+   "amphichiral": false,
+   "ours_equals_diagram": false,
+   "diagram_equals_reference": true,
+   "cs_reference": -0.15614758863554593,
+   "cs_pantry_triangulation": -0.15614758863554593,
+   "ours_equals_snappy_reference": false,
+   "pantry_triangulation_equals_snappy_reference": true,
+   "pantry_triangulation_equals_ours": false,
+   "rule": "same knot <=> J_2(q) = V(t = q), V from the Kauffman bracket with A = t^(-1/4)"
+  },
+  "nz_reduced_dimension": {
+   "tetrahedra": 6,
+   "min_rank_B": 3,
+   "quad": [
+    0,
+    1,
+    2,
+    2,
+    2,
+    2
+   ]
+  },
+  "n_galois_sectors_snappy": 7,
+  "a_polynomial_classical_limit": {
+   "chirality": "SnapPy s384",
+   "content": "-1",
+   "factors": [
+    {
+     "factor": "x^2 + 1",
+     "mult": 1,
+     "L_degree": 0,
+     "x_degree": 2
+    },
+    {
+     "factor": "x^8 - 4*x^7 + 4*x^6 + 4*x^5 - 8*x^4 + 4*x^3 + 4*x^2 - 4*x + 1",
+     "mult": 1,
+     "L_degree": 0,
+     "x_degree": 8
+    },
+    {
+     "factor": "4*x^16 - 14*x^15 + 33*x^14 + 12*x^13 - 330*x^12 + 328*x^11 - 9*x^10 + 226*x^9 + 650*x^8 + 226*x^7 - 9*x^6 + 328*x^5 - 330*x^4 + 12*x^3 + 33*x^2 - 14*x + 4",
+     "mult": 1,
+     "L_degree": 0,
+     "x_degree": 16
+    },
+    {
+     "factor": "L^12*x^155 - L^11*x^147 + L^11*x^146 - 2*L^11*x^145 + 2*L^11*x^144 - 3*L^11*x^143 + 8*L^11*x^142 - 3*L^11*x^141 - 6*L^10*x^133 + 6*L^10*x^132 - 5*L^10*x^131 - 2*L^10*x^130 + 17*L^10*x^129 - 17*L^10*x^128 + 3*L^10*x^127 - 2*L^9*x^120 + 3*L^9*x^119 - 8*L^9*x^118 + 19*L^9*x^117 - 11*L^9*x^116 - 20*L^9*x^115 + 10*L^9*x^114 - L^9*x^113 + 3*L^8*x^107 + 19*L^8*x^105 - 3*L^8*x^104 - 28*L^8*x^103 + 7*L^8*x^102 + 8*L^8*x^101 - L^8*x^100 + 3*L^7*x^94 + 6*L^7*x^93 + 12*L^7*x^92 - 25*L^7*x^91 + 19*L^7*x^89 + 7*L^7*x^88 - 2*L^7*x^87 + 2*L^6*x^81 + 3*L^6*x^80 - 14*L^6*x^79 - 25*L^6*x^78 + 25*L^6*x^77 + 14*L^6*x^76 - 3*L^6*x^75 - 2*L^6*x^74 + 2*L^5*x^68 - 7*L^5*x^67 - 19*L^5*x^66 + 25*L^5*x^64 - 12*L^5*x^63 - 6*L^5*x^62 - 3*L^5*x^61 + L^4*x^55 - 8*L^4*x^54 - 7*L^4*x^53 + 28*L^4*x^52 + 3*L^4*x^51 - 19*L^4*x^50 - 3*L^4*x^48 + L^3*x^42 - 10*L^3*x^41 + 20*L^3*x^40 + 11*L^3*x^39 - 19*L^3*x^38 + 8*L^3*x^37 - 3*L^3*x^36 + 2*L^3*x^35 - 3*L^2*x^28 + 17*L^2*x^27 - 17*L^2*x^26 + 2*L^2*x^25 + 5*L^2*x^24 - 6*L^2*x^23 + 6*L^2*x^22 + 3*L*x^14 - 8*L*x^13 + 3*L*x^12 - 2*L*x^11 + 2*L*x^10 - L*x^9 + L*x^8 - 1",
+     "mult": 1,
+     "L_degree": 12,
+     "x_degree": 155
+    },
+    {
+     "factor": "x + 1",
+     "mult": 3,
+     "L_degree": 0,
+     "x_degree": 1
+    },
+    {
+     "factor": "x - 1",
+     "mult": 7,
+     "L_degree": 0,
+     "x_degree": 1
+    }
+   ],
+   "L_degree_total": 12,
+   "convention": "A_cl(x, L) = sum_j A_j(x, q = 1) L^j of the pantry recurrence (SnapPy chirality); x = q^n"
+  },
+  "branch_rule": "(-2,3,9), (-2,3,11): Neumann classes mod pi^2/6 only",
+  "sectors_x1": [
+   {
+    "neumann_index": 0,
+    "neumann_class_mod_pi2_over_6": "(-9.4936828766343015593564002103586468564285383703087387616635682 - 3.622271631530684947003647716355116712273012479255655275833046e-71j)"
+   },
+   {
+    "neumann_index": 1,
+    "neumann_class_mod_pi2_over_6": "(-6.8889412940931445648466273106320302643434563910384815558336016 + 0.48421209868937322980845254798283210408671518942354131786578098j)"
+   },
+   {
+    "neumann_index": 2,
+    "neumann_class_mod_pi2_over_6": "(-6.8889412940931445648466273106320302643434563910384815558336016 - 0.48421209868937322980845254798283210408671518942354131786578098j)"
+   },
+   {
+    "neumann_index": 3,
+    "neumann_class_mod_pi2_over_6": "(0.32888254213541364547575531016218098024837033720098582430137376 + 2.6923436133337391471408274914406063132853587219690976540663299j)"
+   },
+   {
+    "neumann_index": 4,
+    "neumann_class_mod_pi2_over_6": "(0.32888254213541364547575531016218098024837033720098582430137376 - 2.6923436133337391471408274914406063132853587219690976540663299j)"
+   },
+   {
+    "neumann_index": 5,
+    "neumann_class_mod_pi2_over_6": "(-16.656978946144967720981985727333255504412793081523708329140478 + 4.6119613744973188947868081213090160759286633526883456217763434j)"
+   },
+   {
+    "neumann_index": 6,
+    "neumann_class_mod_pi2_over_6": "(-16.656978946144967720981985727333255504412793081523708329140478 - 4.6119613744973188947868081213090160759286633526883456217763434j)"
+   }
+  ],
+  "x_grid": "not obtained",
+  "status": "partial"
+ }
+}

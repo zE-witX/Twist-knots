@@ -1,0 +1,130 @@
+{
+ "schema": "classical/1",
+ "knot": "6_2",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "partial",
+ "label": "[exact] polynomials; [num] decimal values (digits as given)",
+ "a1": {
+  "chirality": {
+   "convention": "mirror of Lovejoy-Osburn K^II_(2,2)",
+   "snappy_reference_manifold": "6_2",
+   "diagram": "spherogram Link('6_2')",
+   "jones_diagram_t": {
+    "-1": 1,
+    "0": -1,
+    "1": 2,
+    "2": -2,
+    "3": 2,
+    "4": -2,
+    "5": 1
+   },
+   "J2_ours_q": {
+    "-1": 1,
+    "0": -1,
+    "1": 2,
+    "2": -2,
+    "3": 2,
+    "4": -2,
+    "5": 1
+   },
+   "amphichiral": false,
+   "ours_equals_diagram": true,
+   "diagram_equals_reference": true,
+   "cs_reference": -0.2024924984337839,
+   "cs_pantry_triangulation": -0.2024924984337839,
+   "ours_equals_snappy_reference": true,
+   "pantry_triangulation_equals_snappy_reference": true,
+   "pantry_triangulation_equals_ours": true,
+   "rule": "same knot <=> J_2(q) = V(t = q), V from the Kauffman bracket with A = t^(-1/4)"
+  },
+  "nz_reduced_dimension": {
+   "tetrahedra": 5,
+   "min_rank_B": 2,
+   "quad": [
+    2,
+    1,
+    0,
+    2,
+    2
+   ]
+  },
+  "n_galois_sectors_snappy": 5,
+  "a_polynomial_classical_limit": {
+   "chirality": "SnapPy 6_2",
+   "content": "1",
+   "factors": [
+    {
+     "factor": "L^5*x^2 - 3*L^4*x^6 + 5*L^4*x^5 + 5*L^4*x^4 - 2*L^4*x^3 - L^4*x^2 + 2*L^4*x - L^4 + 3*L^3*x^10 - 8*L^3*x^9 - 3*L^3*x^8 + 13*L^3*x^7 + 12*L^3*x^6 - 3*L^3*x^5 - 5*L^3*x^4 - L^3*x^3 + 3*L^3*x^2 - L^3*x - L^2*x^14 + 3*L^2*x^13 - L^2*x^12 - 5*L^2*x^11 - 3*L^2*x^10 + 12*L^2*x^9 + 13*L^2*x^8 - 3*L^2*x^7 - 8*L^2*x^6 + 3*L^2*x^5 - L*x^15 + 2*L*x^14 - L*x^13 - 2*L*x^12 + 5*L*x^11 + 5*L*x^10 - 3*L*x^9 + x^13",
+     "mult": 1,
+     "L_degree": 5,
+     "x_degree": 15
+    },
+    {
+     "factor": "x + 1",
+     "mult": 4,
+     "L_degree": 0,
+     "x_degree": 1
+    },
+    {
+     "factor": "x - 1",
+     "mult": 5,
+     "L_degree": 0,
+     "x_degree": 1
+    }
+   ],
+   "L_degree_total": 5,
+   "convention": "A_cl(x, L) = sum_j A_j(x, q = 1) L^j of the pantry recurrence (SnapPy chirality); x = q^n"
+  },
+  "branch_rule": "the LO II Theorem 3 sum has no usable saddle structure (its exponentiated critical equations have only the degenerate point Y = 1 at x = 1, Groebner basis {1} after saturation; one point at x = 6/5), so V_sigma is known mod pi^2/6 (Neumann class) and the lift k is fixed only for the sectors visible as leading Borel singularities of phi_0(1; h) (80 exact orders from the Habiro coefficients)",
+  "sectors_x1": [
+   {
+    "neumann_index": 0,
+    "neumann_class_mod_pi2_over_6": "(-15.560553831466128437403378645238358881253081141482310583774447 - 3.622271631530684947003647716355116712273012479255655275833046e-71j)",
+    "status": "partial (lift unknown)"
+   },
+   {
+    "neumann_index": 1,
+    "neumann_class_mod_pi2_over_6": "(-3.6189680925432618453731589065170178473590448418882212902700863 + 1.5305795757513833170537853948030234903157993855856292067784383j)",
+    "status": "lift from the Borel plane: V = conjN + (2) pi^2/6 (residual 0.00233)"
+   },
+   {
+    "neumann_index": 2,
+    "neumann_class_mod_pi2_over_6": "(-3.6189680925432618453731589065170178473590448418882212902700863 - 1.5305795757513833170537853948030234903157993855856292067784383j)",
+    "status": "partial (lift unknown)"
+   },
+   {
+    "neumann_index": 3,
+    "neumann_class_mod_pi2_over_6": "(-9.1624308273265043918303413539391175772512883524556038895371679 + 4.4008325161230461014412038656409280339834854185164654585217525j)",
+    "status": "partial (lift unknown)"
+   },
+   {
+    "neumann_index": 4,
+    "neumann_class_mod_pi2_over_6": "(-9.1624308273265043918303413539391175772512883524556038895371679 - 4.4008325161230461014412038656409280339834854185164654585217525j)",
+    "status": "partial (lift unknown)"
+   }
+  ],
+  "borel_lifts": [
+   {
+    "pole": "(0.330303641017 - 1.52858961732j)",
+    "neumann_index": 1,
+    "map": "N + (2) pi^2/6",
+    "zeta = s (V - V_0), s": -1,
+    "residual": "0.00233"
+   },
+   {
+    "pole": "(0.330303641017 + 1.52858961732j)",
+    "neumann_index": 1,
+    "map": "conjN + (2) pi^2/6",
+    "zeta = s (V - V_0), s": -1,
+    "residual": "0.00233"
+   }
+  ],
+  "x_grid": "not obtained (needs a potential with saddles or the NZ x-deformation with a fixed branch)",
+  "status": "partial"
+ }
+}

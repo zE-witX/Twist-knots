@@ -1,0 +1,156 @@
+{
+ "schema": "nz/1",
+ "knot": "4_1",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "ours",
+ "label": "[num] shapes to 65 digits (Newton at 80 digits); Neumann sums R(z;p,q) with an integer flattening, i(Vol + i CS) modulo pi^2/6",
+ "source": "computed",
+ "nz": {
+  "gluing_equations": [
+   [
+    0,
+    1,
+    2,
+    2,
+    0,
+    1
+   ],
+   [
+    2,
+    1,
+    0,
+    0,
+    2,
+    1
+   ],
+   [
+    1,
+    0,
+    0,
+    -1,
+    0,
+    0
+   ],
+   [
+    0,
+    0,
+    0,
+    -2,
+    2,
+    0
+   ]
+  ],
+  "A": [
+   [
+    -1,
+    2
+   ],
+   [
+    1,
+    -2
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    0,
+    -4
+   ]
+  ],
+  "B": [
+   [
+    1,
+    1
+   ],
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    -2
+   ]
+  ],
+  "nu": [
+   1,
+   -1,
+   0,
+   -2
+  ],
+  "convention": "rows: N edges, meridian, longitude; columns (z, z', z'') per tetrahedron, z' = 1/(1-z), z'' = 1 - 1/z (SnapPy); A = a - b, B = c - b; nu as in kdb.index3d"
+ },
+ "nz_2": null,
+ "shape_field": {
+  "generator_coordinate": 0,
+  "minpoly": [
+   1,
+   -1,
+   1
+  ],
+  "degree": 2,
+  "degrees_per_coordinate": [
+   2,
+   2
+  ],
+  "label": "[num] PSLQ at 220 digits, relation verified to 1e-140"
+ },
+ "galois_method": "shapes expressed in the generator by PSLQ, conjugated by the roots of its minimal polynomial",
+ "galois_orbit": [
+  {
+   "shapes": [
+    "(0.5 - 0.86602540378443864676372317075293618347140262690519031402790348973j)",
+    "(0.5 - 0.86602540378443864676372317075293618347140262690519031402790348973j)"
+   ],
+   "neumann_sum_mod_pi2_over_6": "(1.811135815765342473501823858177558356136506239627827637916523e-71 - 2.0298832128193072500424051085490405718833786150605995840349782j)",
+   "flattening": [
+    [
+     0,
+     1,
+     0
+    ],
+    [
+     0,
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "shapes": [
+    "(0.5 + 0.86602540378443864676372317075293618347140262690519031402790348973j)",
+    "(0.5 + 0.86602540378443864676372317075293618347140262690519031402790348973j)"
+   ],
+   "neumann_sum_mod_pi2_over_6": "(1.811135815765342473501823858177558356136506239627827637916523e-71 + 2.0298832128193072500424051085490405718833786150605995840349782j)",
+   "flattening": [
+    [
+     0,
+     -1,
+     0
+    ],
+    [
+     0,
+     0,
+     -1
+    ]
+   ]
+  }
+ ],
+ "geometric_index": 1,
+ "other_solutions": [],
+ "digits": 60,
+ "reduced_dimension": {
+  "generic": 1,
+  "reduced": null,
+  "method": "none certified (C12 not run)"
+ }
+}

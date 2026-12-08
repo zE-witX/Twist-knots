@@ -1,0 +1,177 @@
+{
+ "schema": "classical/1",
+ "knot": "8_3",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "partial",
+ "label": "[exact] polynomials; [num] decimal values (digits as given)",
+ "a1": {
+  "chirality": {
+   "convention": "Lovejoy-Osburn K^I_(2,-2)",
+   "snappy_reference_manifold": "8_3",
+   "diagram": "spherogram Link('8_3')",
+   "jones_diagram_t": {
+    "-4": 1,
+    "-3": -1,
+    "-2": 2,
+    "-1": -3,
+    "0": 3,
+    "1": -3,
+    "2": 2,
+    "3": -1,
+    "4": 1
+   },
+   "J2_ours_q": {
+    "-4": 1,
+    "-3": -1,
+    "-2": 2,
+    "-1": -3,
+    "0": 3,
+    "1": -3,
+    "2": 2,
+    "3": -1,
+    "4": 1
+   },
+   "amphichiral": true,
+   "ours_equals_diagram": true,
+   "diagram_equals_reference": true,
+   "cs_reference": 9.139970551885685e-66,
+   "cs_pantry_triangulation": -4.1370393024324676e-65,
+   "ours_equals_snappy_reference": true,
+   "pantry_triangulation_equals_snappy_reference": true,
+   "pantry_triangulation_equals_ours": true,
+   "rule": "same knot <=> J_2(q) = V(t = q), V from the Kauffman bracket with A = t^(-1/4)"
+  },
+  "nz_reduced_dimension": {
+   "tetrahedra": 6,
+   "min_rank_B": 3,
+   "quad": [
+    1,
+    1,
+    1,
+    1,
+    0,
+    1
+   ]
+  },
+  "n_galois_sectors_snappy": 8,
+  "a_polynomial_classical_limit": {
+   "chirality": "SnapPy 8_3",
+   "content": "1",
+   "factors": [
+    {
+     "factor": "2*x^2 + 3*x + 2",
+     "mult": 1,
+     "L_degree": 0,
+     "x_degree": 2
+    },
+    {
+     "factor": "L^8*x^8 - 2*L^7*x^12 + 3*L^7*x^11 - 2*L^7*x^10 + L^7*x^9 + 8*L^7*x^8 + L^7*x^7 - 2*L^7*x^6 + 3*L^7*x^5 - 2*L^7*x^4 + L^6*x^16 - 3*L^6*x^15 + 3*L^6*x^14 - L^6*x^13 - 4*L^6*x^12 - 9*L^6*x^11 + 15*L^6*x^10 + 13*L^6*x^9 - 2*L^6*x^8 + 13*L^6*x^7 + 15*L^6*x^6 - 9*L^6*x^5 - 4*L^6*x^4 - L^6*x^3 + 3*L^6*x^2 - 3*L^6*x + L^6 - 4*L^5*x^16 + 16*L^5*x^15 - 14*L^5*x^14 - 21*L^5*x^13 + 24*L^5*x^12 + 16*L^5*x^11 - 56*L^5*x^10 + 17*L^5*x^9 + 100*L^5*x^8 + 17*L^5*x^7 - 56*L^5*x^6 + 16*L^5*x^5 + 24*L^5*x^4 - 21*L^5*x^3 - 14*L^5*x^2 + 16*L^5*x - 4*L^5 + 6*L^4*x^16 - 26*L^4*x^15 + 22*L^4*x^14 + 40*L^4*x^13 - 59*L^4*x^12 - 64*L^4*x^11 + 82*L^4*x^10 + 50*L^4*x^9 - 32*L^4*x^8 + 50*L^4*x^7 + 82*L^4*x^6 - 64*L^4*x^5 - 59*L^4*x^4 + 40*L^4*x^3 + 22*L^4*x^2 - 26*L^4*x + 6*L^4 - 4*L^3*x^16 + 16*L^3*x^15 - 14*L^3*x^14 - 21*L^3*x^13 + 24*L^3*x^12 + 16*L^3*x^11 - 56*L^3*x^10 + 17*L^3*x^9 + 100*L^3*x^8 + 17*L^3*x^7 - 56*L^3*x^6 + 16*L^3*x^5 + 24*L^3*x^4 - 21*L^3*x^3 - 14*L^3*x^2 + 16*L^3*x - 4*L^3 + L^2*x^16 - 3*L^2*x^15 + 3*L^2*x^14 - L^2*x^13 - 4*L^2*x^12 - 9*L^2*x^11 + 15*L^2*x^10 + 13*L^2*x^9 - 2*L^2*x^8 + 13*L^2*x^7 + 15*L^2*x^6 - 9*L^2*x^5 - 4*L^2*x^4 - L^2*x^3 + 3*L^2*x^2 - 3*L^2*x + L^2 - 2*L*x^12 + 3*L*x^11 - 2*L*x^10 + L*x^9 + 8*L*x^8 + L*x^7 - 2*L*x^6 + 3*L*x^5 - 2*L*x^4 + x^8",
+     "mult": 1,
+     "L_degree": 8,
+     "x_degree": 16
+    },
+    {
+     "factor": "2*x^6 - 5*x^5 + 12*x^4 - 14*x^3 + 12*x^2 - 5*x + 2",
+     "mult": 2,
+     "L_degree": 0,
+     "x_degree": 6
+    },
+    {
+     "factor": "x + 1",
+     "mult": 7,
+     "L_degree": 0,
+     "x_degree": 1
+    },
+    {
+     "factor": "x - 1",
+     "mult": 8,
+     "L_degree": 0,
+     "x_degree": 1
+    }
+   ],
+   "L_degree_total": 8,
+   "convention": "A_cl(x, L) = sum_j A_j(x, q = 1) L^j of the pantry recurrence (SnapPy chirality); x = q^n"
+  },
+  "sectors_x1": [
+   {
+    "label": "s1",
+    "kind": "non-abelian",
+    "V_1": "(4.21687917729220928973942962050800760308398455294740302003110521e-81 + 5.2386841007984401554864731063661609234225336039122565670185838109j)",
+    "map_vs_neumann": "-N + (-13) pi^2/6",
+    "multiplicity": 1,
+    "status": "done",
+    "digits": 60
+   },
+   {
+    "label": "s2",
+    "kind": "non-abelian",
+    "V_1": "(-6.6095883536584067735804796887130398796711569605593969838022859876 + 2.1853569537286337839847929197583048573863221598684110547014246839j)",
+    "map_vs_neumann": "-N + (-7) pi^2/6",
+    "multiplicity": 1,
+    "status": "done",
+    "digits": 60
+   },
+   {
+    "label": "s3",
+    "kind": "non-abelian",
+    "V_1": "(6.6095883536584067735804796887130398796711569605593969838022859876 + 2.1853569537286337839847929197583048573863221598684110547014246839j)",
+    "map_vs_neumann": "conjN + (7) pi^2/6",
+    "multiplicity": 1,
+    "status": "done",
+    "digits": 60
+   },
+   {
+    "label": "s4",
+    "kind": "non-abelian",
+    "V_1": "(1.265063753187662786921828886152402280925195365884220906009331563e-80 + 1.0460034572474007343371435475898186915135326067271215380431528637j)",
+    "map_vs_neumann": "-N + (11) pi^2/6",
+    "multiplicity": 1,
+    "status": "done",
+    "digits": 60
+   },
+   {
+    "label": "s5",
+    "kind": "non-abelian",
+    "V_1": "(8.4337583545844185794788592410160152061679691058948060400622104201e-81 - 1.0460034572474007343371435475898186915135326067271215380431528637j)",
+    "map_vs_neumann": "N + (-11) pi^2/6",
+    "multiplicity": 1,
+    "status": "done",
+    "digits": 60
+   },
+   {
+    "label": "s6",
+    "kind": "non-abelian",
+    "V_1": "(-6.6095883536584067735804796887130398796711569605593969838022859876 - 2.1853569537286337839847929197583048573863221598684110547014246839j)",
+    "map_vs_neumann": "-conjN + (-7) pi^2/6",
+    "multiplicity": 1,
+    "status": "done",
+    "digits": 60
+   },
+   {
+    "label": "s7",
+    "kind": "non-abelian",
+    "V_1": "(6.6095883536584067735804796887130398796711569605593969838022859876 - 2.1853569537286337839847929197583048573863221598684110547014246839j)",
+    "map_vs_neumann": "N + (7) pi^2/6",
+    "multiplicity": 1,
+    "status": "done",
+    "digits": 60
+   },
+   {
+    "label": "s8",
+    "kind": "non-abelian",
+    "V_1": "(0.0 - 5.2386841007984401554864731063661609234225336039122565670185838109j)",
+    "map_vs_neumann": "N + (13) pi^2/6",
+    "multiplicity": 1,
+    "status": "done",
+    "digits": 60
+   }
+  ],
+  "branch_rule": "critical value of the cyclotomic potential of the Lovejoy-Osburn I (1.1)/(1.2) sum (each q-Pochhammer / q-binomial replaced by its dilogarithm asymptotics), integer-lifted, V_{sigma_0} = 0",
+  "status": "done"
+ }
+}

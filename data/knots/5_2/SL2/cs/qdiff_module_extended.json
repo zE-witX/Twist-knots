@@ -1,0 +1,372 @@
+{
+ "schema": "qdiff_module/1",
+ "knot": "5_2",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "ours",
+ "label": "[exact] from the pantry recurrence and the reduced N; x-direction checked on the colored Jones tables; m-direction: see status_m",
+ "kind": "qdiff_module_extended",
+ "source": "recurrence.json, colored_jones.json",
+ "ring": "rational functions of q , x",
+ "shape": "N_ext = [[1, 0], [eps, rho N]], block lower triangular: 1 + r, first row and column the trivial object, lower-right block the reduced matrix times the scalar rho",
+ "reduced_frame": "R_0 at m = 0",
+ "order_r": 3,
+ "recurrence": {
+  "convention": "B + sum_j A_j J(q^j x) = 0 (recurrence.json, SnapPy chirality)",
+  "block_form": "mirror = 1: B(1/q,1/x) + sum A_j(1/q,1/x) J(q^j x) = 0 in the block variables, J = Masbaum J_N(q); mirror = 0: as stored",
+  "mirror": 0
+ },
+ "hit": "A-hat acts on the m = 0 row: A-hat (g f_0) = 0 for all columns f_0 of the reduced system, g(qx)/g(x) = rho [scan over the rows of the basis and descendants within q^-8 .. q^8: only the rows equal to m = 0 hit]",
+ "comparison": {},
+ "rho": "-x^3*q^2*(x - 1)/((q*x - 1))",
+ "generators": {
+  "frame": "V_ext = (1, Y), (J(x), ..., J(q^(r-1) x))^T = Gamma(x) Y(x), Gamma row j = prod_{i<j} rho(q^i x) * e_0 N(q^(j-1) x)...N(x)"
+ },
+ "eps": {
+  "text": [
+   "0",
+   "-(q^3*x^2 - 1)/(q*(q^2*x - 1)*(q*x - 1)^2)",
+   "-(q*x - q + 1)*(q^3*x^2 - 1)/(q*(q^2*x - 1)*(q*x - 1)^2)"
+  ],
+  "formula": "Y(qx) = rho N Y + eps, eps = Gamma(qx)^-1 (0,...,0,-B/A_r)^T",
+  "text_check_failures": 0,
+  "degrees": {
+   "num_q": [
+    0,
+    4
+   ],
+   "num_x": [
+    0,
+    3
+   ],
+   "den_q": [
+    1,
+    5
+   ],
+   "den_x": [
+    0,
+    3
+   ]
+  }
+ },
+ "validation": {
+  "all_j_failures": 0,
+  "colored_jones_table": {
+   "tested": 78,
+   "failures": 0,
+   "prime": "2305843009213693907",
+   "table_N_max": 30
+  }
+ },
+ "status_m": {
+  "status": "open",
+  "reason": "m-direction of the trivial object has the excess e = 2 of the Habiro descendants (L_5, GGMW (163)); not on the NZ/GGM descendant index"
+ },
+ "note": "F_K = DS_0/((1-x)(1-1/x)) satisfies the recurrence; L_3 DS_m is not a rational function at generic M [negative]: the trivial object does not extend the rank 3 m-system with a rational source",
+ "module_relations": {
+  "source_moment_module_4_1": {
+   "object": "E = (Q F0s, Q^2 F1s, Q^3 F2s)^T (lower dual source vector, Q = q~ = 1/y)",
+   "B_src": [
+    [
+     "(X - 1)*(X**5*y**2 - X**4*y**2 + X**4*y + X**2*y - X**2 - X - 1)/(X**5*y**2*(X*y - 1))",
+     "-(X - 1)*(X**2*y - 1)*(X**2*y + X**2 - X*y + X + 1)/(X**5*y**2*(X*y - 1))",
+     "(X - 1)*(X**2*y - 1)/(X**4*y**2*(X*y - 1))"
+    ],
+    [
+     "(X - 1)*(X**2*y - 1)*(X**4*y**2 + X**3*y + X**2 + X + 1)/(X**6*y**3*(X*y - 1))",
+     "-(X - 1)*(X**5*y**3 + X**4*y**2 + X**4*y - X**3*y**2 + X**3*y - X**2 + X*y - X - 1)/(X**6*y**3*(X*y - 1))",
+     "(X - 1)*(X**2*y - 1)/(X**5*y**3*(X*y - 1))"
+    ],
+    [
+     "(X - 1)*(X**2*y - 1)*(X**4*y**2 + X**3*y + X**2 + X + 1)/(X**7*y**4*(X*y - 1))",
+     "(X - 1)*(X**2*y - 1)*(X**5*y**3 - X**2*y - X**2 + X*y - X - 1)/(X**7*y**4*(X*y - 1))",
+     "-(X - 1)*(X**5*y**4 - X**2*y + 1)/(X**6*y**4*(X*y - 1))"
+    ]
+   ],
+   "b_src": [
+    "(X**2*y - 1)/(X**3*y*(X*y - 1))",
+    "(X**2*y - 1)/(X**4*y**2*(X*y - 1))",
+    "(X**2*y - 1)/(X**5*y**3*(X*y - 1))"
+   ],
+   "det_B_src": "-(X - 1)**3/(X**7*y**2*(X*y - 1)**3)",
+   "derivation": "mixed relation at X -> yX (TR (19)) for m = 0, 1, 2, with F_3 eliminated by R3 at X and at yX",
+   "check_on_series (F(yX) = Bf F(X) + bf, sym series)": {
+    "row 0 (F_sym)": {
+     "nonzero_monomials": 0,
+     "through_y": 7
+    },
+    "row 1 (F_sym)": {
+     "nonzero_monomials": 0,
+     "through_y": 7
+    },
+    "row 2 (F_sym)": {
+     "nonzero_monomials": 0,
+     "through_y": 7
+    }
+   }
+  },
+  "block_shift_4_2": {
+   "K_inside": "K'(X,y) = N_red(X; M = y^-1; q = y) (qdiff_module_reduced.json, frame R_{-1} = rows m = -1, 0, 1); R_{-1}(yX) = K' R_{-1}(X) for the GGM (241) blocks at nome y",
+   "K_outside": "K(X,y) = N_red(yX; M = Q^-1; q = Q)^T for Z_B = W(X;Q)^{-T} b (|Q| > 1 blocks)",
+   "numeric_check": [
+    {
+     "x": "(1.3+0.2j)",
+     "q": "(0.1+0.05j)",
+     "max_abs_residual W(qx) - N(x, M=1/q) W(x)": "1.71e-38",
+     "scale": "68.1"
+    },
+    {
+     "x": "(0.7-0.4j)",
+     "q": "(-0.12+0.08j)",
+     "max_abs_residual W(qx) - N(x, M=1/q) W(x)": "3.59e-38",
+     "scale": "175.0"
+    }
+   ]
+  },
+  "intertwiner_4_3": {
+   "equation": "rho B_src^T Lam(yX) K(X) = Lam(X)  (pairing m Phi_hat = E^T Lam Z; Lam = L for Z_B = W(X;Q)^{-T} b, Lam = L O^-1 for Z = W(X;y) b)",
+   "rho_expected": "delta(U + 2 pi i)/delta(U) = y^(-1/2) (yX - 1)/(X - 1) up to the sign of the continued X^(1/2) (Conj-22 delta, no exponential prefactor)",
+   "known_pattern_test": {
+    "inside (Lam = L O^-1, K' = N_red(X;1/y;y))": {
+     "scalar": true,
+     "S = B^T Lam(yX) K Lam(X)^-1": [
+      [
+       "-(X - 1)/(X**3*y*(X*y - 1))",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "-(X - 1)/(X**3*y*(X*y - 1))",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "-(X - 1)/(X**3*y*(X*y - 1))"
+      ]
+     ],
+     "rho_required": "-X**3*y*(X*y - 1)/(X - 1)"
+    },
+    "outside (Lam = L, K = N_red(yX;1/Q;Q)^T)": {
+     "scalar": true,
+     "S = B^T Lam(yX) K Lam(X)^-1": [
+      [
+       "-(X - 1)/(X**3*y*(X*y - 1))",
+       "0",
+       "0"
+      ],
+      [
+       "0",
+       "-(X - 1)/(X**3*y*(X*y - 1))",
+       "0"
+      ],
+      [
+       "0",
+       "0",
+       "-(X - 1)/(X**3*y*(X*y - 1))"
+      ]
+     ],
+     "rho_required": "-X**3*y*(X*y - 1)/(X - 1)"
+    }
+   },
+   "rho_analysis": {
+    "rho_required": "-X**3*y*(X*y - 1)/(X - 1)",
+    "rho_delta (x^(1/2) -> -x^(1/2) under U -> U + 2 pi i included)": "-(X*y - 1)/(sqrt(y)*(X - 1))",
+    "ratio rho_required / rho_delta": "X**3*y**(3/2)",
+    "reading": "the ratio X^3 y^(3/2) is the U -> U + 2 pi i monodromy of exp(3 U^2/(2h)) (X^(2c) y^c for exp(c U^2/h)); i.e. the dual block vector Z_B carries a Gaussian factor relative to Phi_hat that the Conj-22 delta does not show [diagnosis, not derived]. rho_required * rho_g = X^6 y^3, rho_g = -X^3 y^2 (X-1)/(yX-1) the multiplier of qdiff_module_extended.json in dual variables.",
+    "rho_required * rho_g": "X**6*y**3"
+   },
+   "from_scratch": {
+    "ansatz": "Lam(X) general 3x3, entries Laurent in X with |power| <= 3, coefficients rational numbers at a rational y; no triangular shape imposed",
+    "with rho_required": [
+     {
+      "y": "1/7",
+      "deg_X": 3,
+      "unknowns": 63,
+      "solution_space_dim": 1,
+      "L O^-1 in it": true
+     },
+     {
+      "y": "2/11",
+      "deg_X": 3,
+      "unknowns": 63,
+      "solution_space_dim": 1,
+      "L O^-1 in it": true
+     }
+    ],
+    "controls (other rho)": [
+     {
+      "rho": "rho_required * X^-3",
+      "dim": 0
+     },
+     {
+      "rho": "rho_required * X^-2",
+      "dim": 0
+     },
+     {
+      "rho": "rho_required * X^-1",
+      "dim": 0
+     },
+     {
+      "rho": "rho_required * X^1",
+      "dim": 0
+     },
+     {
+      "rho": "rho_required * X^3",
+      "dim": 0
+     },
+     {
+      "rho": "rho_delta at y = 1/9 (= -3 (X/9 - 1)/(X - 1))",
+      "dim": 0
+     }
+    ]
+   },
+   "verdict": "PASS: the known pattern solves the intertwiner equation exactly over Q(X,y) (B_src^T Lam(yX) K Lam(X)^-1 is the scalar 1/rho_required, inside form Lam = L O^-1 and outside form Lam = L); with rho_required the from-scratch solution space is 1-dimensional and contains L O^-1, i.e. the pattern L is returned uniquely up to a scalar."
+  },
+  "trivial_row_shift_4_4": {
+   "m_IV": "m_IV = E^T L T_IV (row); m_IV(yX)^T = G m_IV(X)^T + u",
+   "G": [
+    [
+     "-(X - 1)*(2*X**3*y + X**2*y - X - 1)/(X**4*y*(X*y - 1))",
+     "(X - 1)*(X**2*y - 1)/(X**3*y*(X*y - 1))",
+     "-(X - 1)*(X**2*y - 1)/(X**4*y*(X*y - 1))"
+    ],
+    [
+     "-(X - 1)*(X**2*y - 1)*(2*X**2*y + X*y + X + 1)/(X**4*y*(X*y - 1))",
+     "(X - 1)*(X**3*y**2 - X*y - 1)/(X**3*y*(X*y - 1))",
+     "-(X - 1)*(X*y + 1)*(X**2*y - 1)/(X**4*y*(X*y - 1))"
+    ],
+    [
+     "(X - 1)*(X + 1)*(X**2*y - 1)/(X**5*y**2*(X*y - 1))",
+     "-(X - 1)*(X**2*y - 1)/(X**4*y**2*(X*y - 1))",
+     "-(X - 1)/(X**5*y**2*(X*y - 1))"
+    ]
+   ],
+   "u": [
+    "(X**2*y - 1)/(X**3*y*(X*y - 1))",
+    "(X*y + 1)*(X**2*y - 1)/(X**3*y*(X*y - 1))",
+    "-(X**2*y - 1)*(X**2*y + 1)/(X**4*y**2*(X*y - 1))"
+   ],
+   "reduced_law A^-(yX) = (T_IV^-1 K T_IV) A^-(X) (T_III^-1 K T_III)^-1": {
+    "through_y": 8,
+    "mismatched_monomials": 0,
+    "K": "N_red(yX; M = Q^-1; q = Q)^T (outside form)"
+   },
+   "trivial_row_law Gamma(yX) rho (T_III^-1 K T_III) = Gamma(X)": {
+    "through_y": 8,
+    "mismatched_monomials": 189,
+    "rho": "-X**3*y*(X*y - 1)/(X - 1)",
+    "lowest_order_residual": {
+     "0": "(-2)*X^(1) + (-2)*X^(2)",
+     "1": "(-2)*X^(2)",
+     "2": "(2)*X^(1)"
+    }
+   },
+   "trivial_row_law with -rho": {
+    "mismatched_monomials": 237
+   },
+   "extended_law Gamma(yX) rho (T_III^-1 K T_III) = Gamma(X) - w (T_III + T_IV A^-(X))": {
+    "w = rho b_src^T L(yX) K": [
+     "-X*(X**2*y - 1)*(X**2*y + 1)/(X - 1)",
+     "-X**2*y*(X**2*y - 1)/(X - 1)",
+     "-X*y*(X**2*y - 1)/(X - 1)"
+    ],
+    "through_y": 8,
+    "mismatched_monomials": 0,
+    "derivation": "m_R = eps_R E^T L T_R (eps_IV = +1, eps_III = -1), rho m_R(yX) K_R = m_R + eps_R w T_R by the intertwiner, and A^-(yX) K_III = K_IV A^-(X); the affine term w is the Stokes jump crossed by the logarithmic lift (4.4)"
+   }
+  },
+  "verdicts": null,
+  "m_direction_4_0": {
+   "mixed_relation": "(1-QX)F_{m+1}(QX) + QX(1-X)F_{m+1}(X) = (1-X)F_m(X) + X(1-QX)F_m(QX)  (first order in m and in x; m-independent coefficients)",
+   "R3_m0": {
+    "D": "X**2",
+    "c0": "(Q**2*X**2 + Q*X**4 + Q*X**3 + Q*X**2 + Q*X + Q - X**2)/Q**5",
+    "c1": "-(Q**2*X**3 + Q**2*X**2 + Q**2*X + Q*X**4 + Q*X**3 + 2*Q*X**2 + Q*X + Q - X**3 - X)/Q**4",
+    "c2": "X*(Q + 1)*(Q*X**2 + Q*X + Q - X)/Q**3",
+    "d": "-X**2/Q**6"
+   },
+   "R3_in_w": "F_3 = [Q^-4 (w^2 + w - 2) + Q^-3 + Q^-4 - Q^-5] F_0 - [Q^-3 (w^2 - 2) + (Q^-2 + Q^-3 - Q^-4) w + Q^-2 + 2 Q^-3] F_1 + [(Q^-1 + Q^-2) w + Q^-1 - Q^-3] F_2 - Q^-6   (w = X + 1/X; Weyl-symmetric coefficients)",
+   "R3_source": "exact modular linear algebra (p = 2^61-1) at 60 values of Q + rational reconstruction in Q; verified below exactly",
+   "R3_check": {
+    "F (times 1-X)": {
+     "nonzero_monomials": 0,
+     "through_y": 24
+    },
+    "F_sym": {
+     "nonzero_monomials": 0,
+     "through_y": 24
+    }
+   },
+   "GGMW_163_check": {
+    "F (times 1-X) m=0": {
+     "nonzero_monomials_through_y^16": 0,
+     "lowest_y": 27
+    },
+    "F (times 1-X) m=1": {
+     "nonzero_monomials_through_y^16": 0,
+     "lowest_y": 25
+    },
+    "F_sym m=0": {
+     "nonzero_monomials_through_y^16": 0,
+     "lowest_y": 27
+    },
+    "F_sym m=1": {
+     "nonzero_monomials_through_y^16": 0,
+     "lowest_y": 25
+    }
+   },
+   "uniformity_in_m": {
+    "result": "NO m-uniform rational rank-4 M_ext on the Jones slice",
+    "evidence": "exact modular linear algebra at Q = 3, 5 (p = 2^61-1): the minimal X-degree of the order-3 relation F_{m+3} = sum_k c_k F_{m+k} + d is 4, 8, 12, 16, 20 for m = 0..4 (homogeneous coefficients included); the mixed-frame shift F_{m+1} in span(1, F_m(Q^j X)) has degree 9, 13, 17, 21 and the level-m x-equation 12, 16, 20, 24. An ansatz polynomial in (X, M = Q^m) with deg_X <= 6, deg_M <= 3 over m = 0..9 has no solution. So at each level the slice is rank 1+3 (F_{m+1} lies in the rank-4 x-module of F_0: F_1, F_2 checked) but the m-shift is not rational in (X, M); the uniform rational m-module is GGMW (163), rank 1+5 (excess 2).",
+    "label": "[exact mod p] structural; not a proof"
+   },
+   "rank6_flatness": {
+    "M6": "companion of GGMW (163) on V_m = (1, F_m..F_{m+4})",
+    "X6": "x-shift on V_m from the mixed relation (levels m..m+4) + (163) at QX",
+    "points": [
+     {
+      "Q": "13/7",
+      "M": "27/7",
+      "X": "35/2",
+      "max |M6(QX,M) X6(X,M) - X6(X,QM) M6(X,M)|": "0"
+     },
+     {
+      "Q": "14/5",
+      "M": "11",
+      "X": "4",
+      "max |M6(QX,M) X6(X,M) - X6(X,QM) M6(X,M)|": "0"
+     },
+     {
+      "Q": "16/9",
+      "M": "29/3",
+      "X": "13/5",
+      "max |M6(QX,M) X6(X,M) - X6(X,QM) M6(X,M)|": "0"
+     }
+    ],
+    "pass": true
+   },
+   "slice_x_shift_vs_stored_x_module": {
+    "construction": "x-shift X4 on (1, F0, F1, F2) from the mixed relation (levels 0, 1, 2) + R3 at QX",
+    "Jones equation sum_j a_j F_0(Q^j X) - b from X4 (all four components must vanish)": [
+     "0",
+     "0",
+     "0",
+     "0"
+    ],
+    "pass": true,
+    "meaning": "the stored x-direction module (qdiff_module_extended.json N_ext, built from the same recurrence) is gauge-equivalent to X4 on the slice; the m=0 relation R3 and the mixed relation are compatible with it (flatness at the level of the slice, m = 0)"
+   }
+  }
+ },
+ "trivial_row_shift": {
+  "statement": "m(yX)^T = G m(X)^T + u (U -> U + 2 pi i at fixed x), lower half-plane, cone IV",
+  "label": "[exact] through the stated order",
+  "source": "computed"
+ }
+}

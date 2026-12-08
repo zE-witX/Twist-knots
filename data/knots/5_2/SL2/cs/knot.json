@@ -1,0 +1,72 @@
+{
+ "schema": "knot/1",
+ "knot": "5_2",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "ours",
+ "label": "[exact] names, triangulation and polynomials; [num] volume and Chern-Simons invariant (digits as given)",
+ "source": "SnapPy 3.3.2 identify(), ManifoldHP; spherogram tangles",
+ "names": {
+  "identify": [
+   "m015(0,0)",
+   "5_2(0,0)",
+   "K3_2(0,0)",
+   "K5a1(0,0)"
+  ],
+  "family": "twist",
+  "twist_p": 2,
+  "two_bridge": [
+   7,
+   2
+  ],
+  "continued_fraction": [
+   3,
+   2
+  ],
+  "pretzel_n": null
+ },
+ "triangulation": {
+  "isosig": "dLQbcccdero_aBBC",
+  "N": 3,
+  "solution_type": "all tetrahedra positively oriented",
+  "search": {
+   "attempts": 60,
+   "tetrahedra_seen": [
+    3
+   ],
+   "distinct_isosigs": 1,
+   "positively_oriented": 1
+  }
+ },
+ "triangulation_2": null,
+ "cusps": 1,
+ "volume": {
+  "value": "2.828122088330783162763898809276634942770981317300649477043520327",
+  "label": "[num] ManifoldHP"
+ },
+ "chern_simons": {
+  "value": "0.153204133297151868296935487898880064382992730593962274394",
+  "label": "[num] ManifoldHP (SnapPy normalisation)"
+ },
+ "complex_volume_snappy": "2.8281220883307831627638988092766349427709813173006494770435 + 3.0241283765093016597199512216946009939844502422707353125033*I",
+ "riley_polynomial": {
+  "value": "u**3 - 3*u**2 + 2*u + 1",
+  "convention": "W_11 for rho(x)=[[1,1],[0,1]], rho(y)=[[1,0],[-u,1]], b(alpha,beta)",
+  "label": "[exact]"
+ },
+ "level": {
+  "N": 1,
+  "classes": {
+   "y**3 - y**2 + 2*y - 1": 1
+  },
+  "status": "conjecture C8",
+  "method": "longitude eigenvalue on the Riley factors [exact]; SnapPy Ptolemy variety, N = 2, Sage engine [exact]; A(x = 1, L) of the recurrence classical limit [exact count]",
+  "orbit_labels": "Riley factors in y (rho(a) = [[1,1],[0,1]], rho(b) = [[1,0],[-y,1]], W_11)",
+  "label": "classes [exact]; N is the prediction of conjecture C8, observed independently only where check C15 says so",
+  "source": "computed"
+ }
+}

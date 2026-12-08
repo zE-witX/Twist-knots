@@ -1,0 +1,2705 @@
+{
+ "schema": "manifest/1",
+ "release": "v1.0.0",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "files": [
+  {
+   "path": "data/knots/10_1/SL2/cs/classical.json",
+   "sha256": "86403bb04fde51ccdfb43e26ab9fbd206f5924ab71874d686d13ff61c1000820",
+   "bytes": 5834,
+   "schema": "classical/1",
+   "status": "known",
+   "label": "known",
+   "order": null
+  },
+  {
+   "path": "data/knots/10_1/SL2/cs/classical_xgrid.json",
+   "sha256": "1d631856aff1411b057c5b45bb1ae46c5930b8224436f2f8f0d1a3ce6022506b",
+   "bytes": 38170,
+   "schema": "classical_xgrid/1",
+   "status": "partial",
+   "label": "[num]",
+   "order": null
+  },
+  {
+   "path": "data/knots/10_1/SL2/cs/colored_jones.json",
+   "sha256": "06f1267803bdb8535e94625262b690f40ac74ed429e0789f05c76b485372344c",
+   "bytes": 194750,
+   "schema": "colored_jones/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/10_1/SL2/cs/habiro.json",
+   "sha256": "ba4ea6c8a39eb83258bc1d756b5c43eff0a88353e7a7fa93cd5f4f7da58bb103",
+   "bytes": 660555,
+   "schema": "habiro/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/10_1/SL2/cs/inverted_habiro.json",
+   "sha256": "5944f173322f724f4d83430b3fc7598298c21e4bd74ba04f98493662a7ddda2e",
+   "bytes": 697,
+   "schema": "inverted_habiro/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/10_1/SL2/cs/inverted_habiro_x1.json",
+   "sha256": "964d2abc306c878c90f349a4fdf12c82d82f7e1baa48712db875649a613134fa",
+   "bytes": 1078,
+   "schema": "inverted_habiro_x1/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/10_1/SL2/cs/knot.json",
+   "sha256": "e98c156f7c82dc43309095c762bf6648e9e51640a8ee993d1e0de5c3deab4bb0",
+   "bytes": 2087,
+   "schema": "knot/1",
+   "status": "ours",
+   "label": "[exact] names, triangulation and polynomials; [num] volume and Chern-Simons invariant (digits as given)",
+   "order": null
+  },
+  {
+   "path": "data/knots/10_1/SL2/cs/nz.json",
+   "sha256": "27ba4b8ee4aa87e03b4964d89a5de2ccf602148e43dee1be1f8e8ca9d48ce494",
+   "bytes": 13764,
+   "schema": "nz/1",
+   "status": "ours",
+   "label": "[num] shapes to 65 digits (Newton at 80 digits); Neumann sums R(z;p,q) with an integer flattening, i(Vol + i CS) modulo pi^2/6",
+   "order": null
+  },
+  {
+   "path": "data/knots/10_1/SL2/cs/recurrence.json",
+   "sha256": "bf0d7621331252918ef19b07b2147f122ec7dc997aafe7423f3602141239081f",
+   "bytes": 271666,
+   "schema": "recurrence/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": 8
+  },
+  {
+   "path": "data/knots/10_1/SL2/cs/series.json",
+   "sha256": "ab50619a001476caa32b6691a5cabad74c1d96d10b8f37a9bd42bb0bba80558b",
+   "bytes": 7827,
+   "schema": "series/1",
+   "status": "known",
+   "label": "known; [exact] rational functions of x",
+   "order": null
+  },
+  {
+   "path": "data/knots/10_1/SL2/cs/series_nonabelian_x1.json",
+   "sha256": "6460d0e364047dc1179a5d8e64650f81bb2bcb3630e26f59c63e4e8b852ce891",
+   "bytes": 17777,
+   "schema": "series_nonabelian_x1/1",
+   "status": "ours",
+   "label": "[num] (40 digits)",
+   "order": null
+  },
+  {
+   "path": "data/knots/10_1/SL2/cs/series_nonabelian_x11-10.json",
+   "sha256": "efb42d31e6f37089c44de5549907c018eef5bc1b53b73cf28517f91616409d43",
+   "bytes": 134524,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/10_1/SL2/cs/series_nonabelian_x21-20.json",
+   "sha256": "d5d2b8ec7f953f86fd1d08177b83fb2069b7beac230f3777516807627e3633a9",
+   "bytes": 197697,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/10_1/SL2/cs/series_nonabelian_x6-5.json",
+   "sha256": "7fc790488b9ceddcb16ad8a6d89a30930d6856af82dea364794829c5b5dc9171",
+   "bytes": 197607,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/10_1/SL2/cs/series_trivial_x1.json",
+   "sha256": "17bd1d0c69194133c65d1ae69362ee4645c27b04d0e474edc0480efb1d3ac200",
+   "bytes": 53579,
+   "schema": "series_trivial_x1/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": 150
+  },
+  {
+   "path": "data/knots/10_1/SL2/dual/fk.json",
+   "sha256": "941ad2b1a7d2911ae33b40e8a28e6ebad7d98745102872905831188cfed0a674",
+   "bytes": 11049,
+   "schema": "fk/1",
+   "status": "ours",
+   "label": "[exact] truncated q-series",
+   "order": null
+  },
+  {
+   "path": "data/knots/10_1/SL2/dual/index.json",
+   "sha256": "42938d325193bc1d019bc0ee8e4008963597f4b4fdd726808b019cab16005a13",
+   "bytes": 11157,
+   "schema": "index/1",
+   "status": "ours",
+   "label": "[exact] to the stated order",
+   "order": 10
+  },
+  {
+   "path": "data/knots/4_1/SL2/critical/critical_series.json",
+   "sha256": "709862098a728ad7b03aeabdfa7ca5091b4b5aad965dd1df078b487b7db0c4e3",
+   "bytes": 3788,
+   "schema": "critical_series/1",
+   "status": "computed",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/4_1/SL2/critical/critical_stokes.json",
+   "sha256": "24082055b8f0a39a6b36a35b927a8ca19d658496ce86c6ef43f652a59a02b9bb",
+   "bytes": 2521,
+   "schema": "critical_stokes_public/1",
+   "status": "conjectural",
+   "label": "conjectural (radial formula)",
+   "order": null
+  },
+  {
+   "path": "data/knots/4_1/SL2/cs/blocks_x.json",
+   "sha256": "3b12f2a1809f7165afe06ff533a0ab5a17222ebb1e340e8d8ad53da09049e25b",
+   "bytes": 19722,
+   "schema": "blocks_x/1",
+   "status": "ours",
+   "label": "[exact] series; [num] validation",
+   "order": null
+  },
+  {
+   "path": "data/knots/4_1/SL2/cs/blocks_x1.json",
+   "sha256": "a3afedd9c601f1b7126fff2557ca9bb3eb9c9100f7c3ed8122ea091739c3f706",
+   "bytes": 8562,
+   "schema": "blocks_x1/1",
+   "status": "ours",
+   "label": "[exact] series; [num] validation",
+   "order": null
+  },
+  {
+   "path": "data/knots/4_1/SL2/cs/classical.json",
+   "sha256": "4a95866e6024dfad0938d1f94668d114d8e83ef18d408268f64b0e28094774c6",
+   "bytes": 3077,
+   "schema": "classical/1",
+   "status": "known",
+   "label": "known",
+   "order": null
+  },
+  {
+   "path": "data/knots/4_1/SL2/cs/classical_xgrid.json",
+   "sha256": "8b399087e95b8d882f180ea96ab40243fbbaff7075329e3ddf23315749828c0c",
+   "bytes": 10453,
+   "schema": "classical_xgrid/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": null
+  },
+  {
+   "path": "data/knots/4_1/SL2/cs/colored_jones.json",
+   "sha256": "74c6b5d7db734bcb1fb6a169ab945ca1a6a27e4a60bafb9fc60e2287de7557a9",
+   "bytes": 258256,
+   "schema": "colored_jones/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/4_1/SL2/cs/habiro.json",
+   "sha256": "806af764c8601ee47f36f090612f13bc8a573b77da8f9d648c3ae975c7cf32fd",
+   "bytes": 1175,
+   "schema": "habiro/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/4_1/SL2/cs/inverted_habiro.json",
+   "sha256": "6e0beddab69fd8d6316ae63c18b4c604cfa05eb82565bf5138cda67a7313442e",
+   "bytes": 423,
+   "schema": "inverted_habiro/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/4_1/SL2/cs/inverted_habiro_x1.json",
+   "sha256": "d98fd7d2cc78defda22f217d54ec83f571ca95c3c44e7f968944606530d27ca3",
+   "bytes": 1456,
+   "schema": "inverted_habiro_x1/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/4_1/SL2/cs/knot.json",
+   "sha256": "a6eaaebf22d98970b9766f06d0c667709638523cc5bd837cc29c55282bbb925c",
+   "bytes": 1978,
+   "schema": "knot/1",
+   "status": "ours",
+   "label": "[exact] names, triangulation and polynomials; [num] volume and Chern-Simons invariant (digits as given)",
+   "order": null
+  },
+  {
+   "path": "data/knots/4_1/SL2/cs/nz.json",
+   "sha256": "9624391ac4715f7e3779603f9af9b847652767be9bbef12dcfd21a79f4a2eb56",
+   "bytes": 2446,
+   "schema": "nz/1",
+   "status": "ours",
+   "label": "[num] shapes to 65 digits (Newton at 80 digits); Neumann sums R(z;p,q) with an integer flattening, i(Vol + i CS) modulo pi^2/6",
+   "order": null
+  },
+  {
+   "path": "data/knots/4_1/SL2/cs/qdiff_module_extended.json",
+   "sha256": "b7d47ca8d88488b2337c2b0308d1880abdf2fb7b1c33ab5d3d241638dce21ca8",
+   "bytes": 2890,
+   "schema": "qdiff_module/1",
+   "status": "ours",
+   "label": "[exact] from the pantry recurrence and the reduced N; x-direction checked on the colored Jones tables; m-direction: see status_m",
+   "order": null
+  },
+  {
+   "path": "data/knots/4_1/SL2/cs/qdiff_module_reduced.json",
+   "sha256": "63994a0b5d3a6773d46f17ac334c34da9bfcad3614817c8bb61975dd69c5b55c",
+   "bytes": 1970,
+   "schema": "qdiff_module/1",
+   "status": "known",
+   "label": "[exact] guessed by exact linear algebra on block series; validated on held-out series",
+   "order": null
+  },
+  {
+   "path": "data/knots/4_1/SL2/cs/recurrence.json",
+   "sha256": "29f3f75e00d978a2ce16f2ca123fac6b3f97d12c2c0a36b2a13f321897c13eb7",
+   "bytes": 1810,
+   "schema": "recurrence/1",
+   "status": "guessed",
+   "label": "[exact] verified on J_1..J_30",
+   "order": 2
+  },
+  {
+   "path": "data/knots/4_1/SL2/cs/series.json",
+   "sha256": "762020eec04a7da760a9a4ddbcef32e37325e64145452e907af7365dc7f6e4df",
+   "bytes": 2740,
+   "schema": "series/1",
+   "status": "known",
+   "label": "known; [exact] rational functions of x",
+   "order": null
+  },
+  {
+   "path": "data/knots/4_1/SL2/cs/series_nonabelian_x1.json",
+   "sha256": "8d9d77b160f7ead7d7a13027ef1a62a95c3d82a85cd27ebe946786d744c46044",
+   "bytes": 2534,
+   "schema": "series_nonabelian_x1/1",
+   "status": "ours",
+   "label": "[num] (40 digits)",
+   "order": null
+  },
+  {
+   "path": "data/knots/4_1/SL2/cs/series_nonabelian_x11-10.json",
+   "sha256": "849efc3209e9e29f1c1fd71b735c5fe74a9d4a89ecb3cabb3f6b1dfa2ae7c712",
+   "bytes": 13139,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/4_1/SL2/cs/series_nonabelian_x21-20.json",
+   "sha256": "bf55e2e5926eacacf9f8c06a58aac3c5213815f04ca41c6dfb63274f8627b4ff",
+   "bytes": 29449,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/4_1/SL2/cs/series_nonabelian_x6-5.json",
+   "sha256": "374042e55975e7035265cedce50841409ed17b1ea8af78e1193ef7e71ac08437",
+   "bytes": 29401,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/4_1/SL2/cs/series_trivial_x1.json",
+   "sha256": "8dec54392f8b600714dd35fa9896e091bb682a3820638ae271a9dc309664a4f4",
+   "bytes": 241475,
+   "schema": "series_trivial_x1/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": 300
+  },
+  {
+   "path": "data/knots/4_1/SL2/cs/series_trivial_xgrid.json",
+   "sha256": "5bdaab0d23628522813e3d04328b8825c830e50861436a43c8ca3e77950ac959",
+   "bytes": 121451,
+   "schema": "series_trivial_xgrid/1",
+   "status": "ours",
+   "label": "[num] 260-digit recurrence jets; agree with the exact MMR route to h^30 (C01)",
+   "order": null
+  },
+  {
+   "path": "data/knots/4_1/SL2/cs/stokes_phi0.json",
+   "sha256": "c13792f930a5c9379441eef1a15c29e83c35534f9cba41f3c931ffdfcba94862",
+   "bytes": 11297,
+   "schema": "stokes_phi0/2",
+   "status": "conjectural",
+   "label": "conjectural (radial formula)",
+   "order": null
+  },
+  {
+   "path": "data/knots/4_1/SL2/cs/stokes_x.json",
+   "sha256": "76f8c2b4b7821e979a6aa57d83a4536e72aaabf85cda60584bb8d0ff25160a98",
+   "bytes": 87394,
+   "schema": "stokes_x/1",
+   "status": "conjectural (radial formula)",
+   "label": "conjectural (radial formula)",
+   "order": {
+    "S_plus": 30,
+    "S_minus": 30
+   }
+  },
+  {
+   "path": "data/knots/4_1/SL2/cs/stokes_x1.json",
+   "sha256": "b9ff2d9eee19950cb15c5ace7bfe6bcc789a8f5611a673d1f7a5b3416bdfff91",
+   "bytes": 9001,
+   "schema": "stokes_x1/1",
+   "status": "conjectural (GGMW radial formula)",
+   "label": "conjectural (radial formula)",
+   "order": {
+    "S_plus": 30,
+    "S_minus": 30
+   }
+  },
+  {
+   "path": "data/knots/4_1/SL2/cs/trivial_radial.json",
+   "sha256": "a78445b71ad4c737bd6ac026ba70af6deed03fab99b7ee3ae70d22b597c62357",
+   "bytes": 27634,
+   "schema": "trivial_radial/1",
+   "status": "conjectural",
+   "label": "conjectural (radial formula)",
+   "order": null
+  },
+  {
+   "path": "data/knots/4_1/SL2/cs/trivial_radial_x1.json",
+   "sha256": "e3c0d91bef1c6c480296e951d33d58c7c6227b0b7ad0e73202480a3171f60802",
+   "bytes": 1152,
+   "schema": "trivial_radial_x1/1",
+   "status": "conjectural",
+   "label": "conjectural (radial formula)",
+   "order": null
+  },
+  {
+   "path": "data/knots/4_1/SL2/dual/fk.json",
+   "sha256": "a9f49a12f3aeee488c3b78c9740663a9bc6deba8de15375b53aecc50b7b2ecfc",
+   "bytes": 4655,
+   "schema": "fk/1",
+   "status": "ours",
+   "label": "[exact] truncated q-series",
+   "order": null
+  },
+  {
+   "path": "data/knots/4_1/SL2/dual/index.json",
+   "sha256": "fbf8e72a14ea4916a5cdeb8c38f9ce41377ed3ffb24457d3e01455827d3955ae",
+   "bytes": 10481,
+   "schema": "index/1",
+   "status": "ours",
+   "label": "[exact] to the stated order",
+   "order": 10
+  },
+  {
+   "path": "data/knots/5_2/SL2/critical/critical_series.json",
+   "sha256": "ed7d8a1ee622718e17d170176ef8f2c0eb694fa835c129c27da0eaeafaac35c5",
+   "bytes": 196697,
+   "schema": "critical_series/1",
+   "status": "computed",
+   "label": "[exact] node; [num-strong] folds (decimals with the stated digits)",
+   "order": null
+  },
+  {
+   "path": "data/knots/5_2/SL2/critical/critical_stokes.json",
+   "sha256": "fa8d2426e5231f0a6d23afe8cdfaf52dbe071920498212b7ec0a41985586e50c",
+   "bytes": 2165044,
+   "schema": "critical_stokes_public/1",
+   "status": "conjectural",
+   "label": "conjectural (radial formula)",
+   "order": null
+  },
+  {
+   "path": "data/knots/5_2/SL2/cs/blocks_x.json",
+   "sha256": "acee7f82a9125f4bf8b5f5f2d8f57367df1873e0c5a467434a5789d0779eaad2",
+   "bytes": 41491,
+   "schema": "blocks_x/1",
+   "status": "ours",
+   "label": "[exact] series; [num] validation",
+   "order": null
+  },
+  {
+   "path": "data/knots/5_2/SL2/cs/blocks_x1.json",
+   "sha256": "4476c62704e0b4074f62318c7e8d0a967f75a05b62c2c4abe41cd517e4f1554b",
+   "bytes": 12888,
+   "schema": "blocks_x1/1",
+   "status": "ours",
+   "label": "[exact] series; [num] validation",
+   "order": null
+  },
+  {
+   "path": "data/knots/5_2/SL2/cs/classical.json",
+   "sha256": "2cc7ee347ad2a87681225b3382a04d6d2a5557c2a5a00849d4f194dcc32e735c",
+   "bytes": 3679,
+   "schema": "classical/1",
+   "status": "known",
+   "label": "known",
+   "order": null
+  },
+  {
+   "path": "data/knots/5_2/SL2/cs/classical_xgrid.json",
+   "sha256": "f792fa90d3201c5f44a6a119e701f9a752b47d4e6c25e3904587590d806940cf",
+   "bytes": 15354,
+   "schema": "classical_xgrid/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": null
+  },
+  {
+   "path": "data/knots/5_2/SL2/cs/colored_jones.json",
+   "sha256": "38f98801827ec1750405019bf8f2f6424e4d09549a5e099bbcd3e883b05d1a75",
+   "bytes": 345064,
+   "schema": "colored_jones/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/5_2/SL2/cs/habiro.json",
+   "sha256": "e93f82d9af801688eefe8626b68072f73a7997efd8ada2e083cc8c284f62d47f",
+   "bytes": 147331,
+   "schema": "habiro/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/5_2/SL2/cs/inverted_habiro.json",
+   "sha256": "0a0c79bf4611a361af4a0ce237ada13642f2377750f0cd29d90af7414bd11965",
+   "bytes": 1174,
+   "schema": "inverted_habiro/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/5_2/SL2/cs/inverted_habiro_x1.json",
+   "sha256": "b0f7d81b4cfd656fe8947b675437f3260016e19486656b80de9ad3c12361932c",
+   "bytes": 1355,
+   "schema": "inverted_habiro_x1/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/5_2/SL2/cs/knot.json",
+   "sha256": "1c1d4538f375fc2323ca01596ecd206fb407551765a0c122d68139c1482a8071",
+   "bytes": 1966,
+   "schema": "knot/1",
+   "status": "ours",
+   "label": "[exact] names, triangulation and polynomials; [num] volume and Chern-Simons invariant (digits as given)",
+   "order": null
+  },
+  {
+   "path": "data/knots/5_2/SL2/cs/nz.json",
+   "sha256": "d8eb2b96f926bb77165736bd15b374ff64b4b7933e56e84cb8c5dd8ed1c9856d",
+   "bytes": 3955,
+   "schema": "nz/1",
+   "status": "ours",
+   "label": "[num] shapes to 65 digits (Newton at 80 digits); Neumann sums R(z;p,q) with an integer flattening, i(Vol + i CS) modulo pi^2/6",
+   "order": null
+  },
+  {
+   "path": "data/knots/5_2/SL2/cs/qdiff_module_extended.json",
+   "sha256": "6e60131becb79ba66bcb2c1eafbc73c8149654ea5153209c740497b0f094d356",
+   "bytes": 13037,
+   "schema": "qdiff_module/1",
+   "status": "ours",
+   "label": "[exact] from the pantry recurrence and the reduced N; x-direction checked on the colored Jones tables; m-direction: see status_m",
+   "order": null
+  },
+  {
+   "path": "data/knots/5_2/SL2/cs/qdiff_module_reduced.json",
+   "sha256": "628d23f31cada84a7f74882dc16ea5e5dc73cb513d71348bd438f7c8272fa462",
+   "bytes": 2569,
+   "schema": "qdiff_module/1",
+   "status": "ours",
+   "label": "[exact] guessed by exact linear algebra on block series; validated on held-out series",
+   "order": null
+  },
+  {
+   "path": "data/knots/5_2/SL2/cs/recurrence.json",
+   "sha256": "fddca0ccb518c72cd388edde3312cec9bce62e843673830a0a61ddcd93f49b7e",
+   "bytes": 4656,
+   "schema": "recurrence/1",
+   "status": "guessed",
+   "label": "[exact] verified on J_1..J_30",
+   "order": 3
+  },
+  {
+   "path": "data/knots/5_2/SL2/cs/series.json",
+   "sha256": "11c1151ce6ee5baa40d84080a36c2ec01c1898135b6a40a379f0b03696c5e81a",
+   "bytes": 6627,
+   "schema": "series/1",
+   "status": "known",
+   "label": "known; [exact] rational functions of x",
+   "order": null
+  },
+  {
+   "path": "data/knots/5_2/SL2/cs/series_nonabelian_x1.json",
+   "sha256": "072a2d1a8b180bcf387e4a8f058b361b395916d90974a8028805e70b481e9adf",
+   "bytes": 6112,
+   "schema": "series_nonabelian_x1/1",
+   "status": "ours",
+   "label": "[num] (40 digits)",
+   "order": null
+  },
+  {
+   "path": "data/knots/5_2/SL2/cs/series_nonabelian_x11-10.json",
+   "sha256": "b063cedaecfcc14c5288b9334e6ea835529820dbae4ec830dc149e848d2654f5",
+   "bytes": 31956,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/5_2/SL2/cs/series_nonabelian_x21-20.json",
+   "sha256": "954312de5dd2132443c3a61210d5cc642d7b3d5aee689b46bf4e45c7fc9b1e52",
+   "bytes": 59787,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/5_2/SL2/cs/series_nonabelian_x6-5.json",
+   "sha256": "2fa7a4c3a47dc6873654133df5380bd5fee1b8ae35a45c9580c25a32263b1189",
+   "bytes": 59714,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/5_2/SL2/cs/series_trivial_x1.json",
+   "sha256": "a2adb0cd71b5f0a22b20d42599fff9ffa8283e249e0d9d65df02bdac348361a3",
+   "bytes": 495332,
+   "schema": "series_trivial_x1/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": 300
+  },
+  {
+   "path": "data/knots/5_2/SL2/cs/series_trivial_xgrid.json",
+   "sha256": "12ade4e78629f0141227a992ca2c99c5e08d62b537f7c78ae8c0053c215a704c",
+   "bytes": 1224890,
+   "schema": "series_trivial_xgrid/1",
+   "status": "ours",
+   "label": "[num] 260-digit recurrence jets; agree with the exact MMR route to h^30 (C01)",
+   "order": null
+  },
+  {
+   "path": "data/knots/5_2/SL2/cs/stokes_phi0.json",
+   "sha256": "430af1476a67aa6c2de6dc07d808cabc56969167811fde4a921b66d3af21344d",
+   "bytes": 265645,
+   "schema": "stokes_phi0/2",
+   "status": "conjectural",
+   "label": "conjectural (radial formula)",
+   "order": null
+  },
+  {
+   "path": "data/knots/5_2/SL2/cs/stokes_x.json",
+   "sha256": "bcfaf260bd8805b7c1715d711d4d0543b1bd38418f684c1db7b5527167b78008",
+   "bytes": 677315,
+   "schema": "stokes_x/1",
+   "status": "conjectural (radial formula)",
+   "label": "conjectural (radial formula)",
+   "order": {
+    "S_plus": 60,
+    "S_minus": 60
+   }
+  },
+  {
+   "path": "data/knots/5_2/SL2/cs/stokes_x1.json",
+   "sha256": "68bc9f21fdb89a248a07e0fd089d6d4375a07928e4227175843e8e291124b91f",
+   "bytes": 26852,
+   "schema": "stokes_x1/1",
+   "status": "conjectural (radial formula, GGM/GGMW)",
+   "label": "conjectural (radial formula)",
+   "order": {
+    "S_plus": 60,
+    "S_minus": 60
+   }
+  },
+  {
+   "path": "data/knots/5_2/SL2/cs/trivial_radial.json",
+   "sha256": "36c51ea1282b9ef2aa3e132f7da04b03afe34e4e8f1dc96d4a51b86ade2b955a",
+   "bytes": 1312630,
+   "schema": "trivial_radial/1",
+   "status": "conjectural",
+   "label": "conjectural (radial formula)",
+   "order": {
+    "gamma_plus": 60,
+    "gamma_minus": 60,
+    "m_I, m_II": 60,
+    "m_III, m_IV": 60,
+    "sources_y": 34,
+    "ggmw_240_rederived": 12,
+    "g4_test": 28
+   }
+  },
+  {
+   "path": "data/knots/5_2/SL2/cs/trivial_radial_x1.json",
+   "sha256": "a58b5655e468a1d69ebb305058d285dc43195b61404d3e8bb6f1ca226fcdeb9c",
+   "bytes": 5541,
+   "schema": "trivial_radial_x1/1",
+   "status": "conjectural",
+   "label": "conjectural (radial formula)",
+   "order": null
+  },
+  {
+   "path": "data/knots/5_2/SL2/dual/fk.json",
+   "sha256": "a2d737a5811c09dda76faafaba4fe9572af5ef953723ae158d61f08af2196db7",
+   "bytes": 13045,
+   "schema": "fk/1",
+   "status": "ours",
+   "label": "[exact] truncated q-series",
+   "order": null
+  },
+  {
+   "path": "data/knots/5_2/SL2/dual/index.json",
+   "sha256": "061b7b71d13aff7ed6cdcde0f25175e9b424968f282c434d26c4cadbe6a45d45",
+   "bytes": 11423,
+   "schema": "index/1",
+   "status": "ours",
+   "label": "[exact] to the stated order",
+   "order": 10
+  },
+  {
+   "path": "data/knots/6_1/SL2/cs/blocks_x.json",
+   "sha256": "22e0d41c87d9ac4c792d7394b52a1df642b137bf7750bae8583b4377ee964623",
+   "bytes": 22934,
+   "schema": "blocks_x/1",
+   "status": "ours",
+   "label": "[exact] series; [num] validation",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_1/SL2/cs/blocks_x1.json",
+   "sha256": "09804e373ab435fb1a431735ce141b42f18d24117162350313afbcbc0fb52895",
+   "bytes": 8115,
+   "schema": "blocks_x1/1",
+   "status": "ours",
+   "label": "[exact] series; [num] validation",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_1/SL2/cs/classical.json",
+   "sha256": "c633a4525cc82614fe113fa4154e7658821b9b7f643cf312ddae1428c637bc93",
+   "bytes": 4220,
+   "schema": "classical/1",
+   "status": "known",
+   "label": "known",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_1/SL2/cs/classical_xgrid.json",
+   "sha256": "6b9ce2ac077c0b82be524d39fd3a5b6545deb3f5ea3943f35458c9a81f78ab9a",
+   "bytes": 19471,
+   "schema": "classical_xgrid/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_1/SL2/cs/colored_jones.json",
+   "sha256": "1deb9e65ac27b8327d561191cd4897320308e9a71b7710315e79e7a4d557723f",
+   "bytes": 428689,
+   "schema": "colored_jones/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_1/SL2/cs/habiro.json",
+   "sha256": "2f3ddf4bc23e47af5a25fa786e692c972c06ddfeb7ab58ad58deb53fe73ccd52",
+   "bytes": 163803,
+   "schema": "habiro/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_1/SL2/cs/inverted_habiro.json",
+   "sha256": "d3a39c43375a7be9af3f9fea404ad3af5e21def7d284376308bf70c4de9cfcd0",
+   "bytes": 1191,
+   "schema": "inverted_habiro/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_1/SL2/cs/inverted_habiro_x1.json",
+   "sha256": "78a647fa76b579ac356238a70b905592a8d74569c37d5e677492058da1ca5abd",
+   "bytes": 1210,
+   "schema": "inverted_habiro_x1/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_1/SL2/cs/knot.json",
+   "sha256": "78d4b8db7657354c2be1cfcaaaf85249f5dff49e8691217b46cc8c61b927a930",
+   "bytes": 2123,
+   "schema": "knot/1",
+   "status": "ours",
+   "label": "[exact] names, triangulation and polynomials; [num] volume and Chern-Simons invariant (digits as given)",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_1/SL2/cs/nz.json",
+   "sha256": "5df90f1e28907a7e32900e15c08ce04404f0c49a612d258f6e15a7fdaac8469a",
+   "bytes": 6611,
+   "schema": "nz/1",
+   "status": "ours",
+   "label": "[num] shapes to 65 digits (Newton at 80 digits); Neumann sums R(z;p,q) with an integer flattening, i(Vol + i CS) modulo pi^2/6",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_1/SL2/cs/qdiff_module_extended.json",
+   "sha256": "40b735e476a9c9f0afc2d180a85cc0b3d0e7dc6c473cd64ebcf682aa772ecc6d",
+   "bytes": 3956,
+   "schema": "qdiff_module/1",
+   "status": "ours",
+   "label": "[exact] from the pantry recurrence and the reduced N; x-direction checked on the colored Jones tables; m-direction: see status_m",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_1/SL2/cs/qdiff_module_reduced.json",
+   "sha256": "e01b65a2aa7ce1c8d509b1e871cf532115c0b3adf744a701fada7e7faef3f2e8",
+   "bytes": 15653,
+   "schema": "qdiff_module/1",
+   "status": "ours",
+   "label": "[exact] guessed by exact linear algebra on block series at numeric (x, M1, M2), validated on held-out series; flatness, classical limit, saddle exponents checked; radial/Stokes parts conjectural",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_1/SL2/cs/recurrence.json",
+   "sha256": "421456094b200df74f382b3c5f0e6aa6c946be77fe12e6ecd77e84348e6e6199",
+   "bytes": 13912,
+   "schema": "recurrence/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": 4
+  },
+  {
+   "path": "data/knots/6_1/SL2/cs/series.json",
+   "sha256": "de8afebb83bd943bd5f89cd3ef4250711776beb0076b3f17e0297fb5843a8bd7",
+   "bytes": 6688,
+   "schema": "series/1",
+   "status": "known",
+   "label": "known; [exact] rational functions of x",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_1/SL2/cs/series_nonabelian_x1.json",
+   "sha256": "ca1d1ce2aa08cd8cb4fe271f7c877512f282ad4acabd357ac30abf96733a4936",
+   "bytes": 9035,
+   "schema": "series_nonabelian_x1/1",
+   "status": "ours",
+   "label": "[num] (40 digits)",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_1/SL2/cs/series_nonabelian_x11-10.json",
+   "sha256": "8d2086d9f4ded8232169e9c1d0415dca3a47d2008a0b53b70ede490350cabe10",
+   "bytes": 41766,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/6_1/SL2/cs/series_nonabelian_x21-20.json",
+   "sha256": "e62e2f4c977ee58f4c6b731e9ce980b253150e82764b83a44f13bef7d26d72f1",
+   "bytes": 73352,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/6_1/SL2/cs/series_nonabelian_x6-5.json",
+   "sha256": "a4ebb47ddf5b73bfa35bfaa7a3dea4b68c13ac99cd6dc6af047ebc6f3a394dc2",
+   "bytes": 73302,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/6_1/SL2/cs/series_trivial_x1.json",
+   "sha256": "e00c3da456099fc6568b209728f4eb2e39cd1d7d8244ec4a2ed2355bd17030b1",
+   "bytes": 294533,
+   "schema": "series_trivial_x1/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": 150
+  },
+  {
+   "path": "data/knots/6_1/SL2/cs/series_trivial_xgrid.json",
+   "sha256": "642e1163eb61597f70e0541996373ae22b28537ef1f062dcaad3e64d07a5bc6b",
+   "bytes": 935609,
+   "schema": "series_trivial_xgrid/1",
+   "status": "ours",
+   "label": "[num] certified ball arithmetic (digits per point); gate: agreement with the exact MMR route to h^30",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_1/SL2/cs/stokes_phi0.json",
+   "sha256": "a95b8d0606dc42ea5718f813bdb9f9385ae8813dd1bdc64f9fe0f192fcad0697",
+   "bytes": 59378,
+   "schema": "stokes_phi0/2",
+   "status": "conjectural",
+   "label": "conjectural (radial formula)",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_1/SL2/cs/stokes_x.json",
+   "sha256": "416baa4ae99d35fd24f367d72daa798f520229bfb534383bf0d0639a2c3035f6",
+   "bytes": 453981,
+   "schema": "stokes_x/1",
+   "status": "conjectural (radial formula); non-abelian upper sweep only",
+   "label": "conjectural (radial formula)",
+   "order": {
+    "S_plus": 30,
+    "S_minus": 30
+   }
+  },
+  {
+   "path": "data/knots/6_1/SL2/cs/stokes_x1.json",
+   "sha256": "d23e6d6f18f02ca83b867fc5fd44000188f26737d7ed790cd1bde66ff99dfa21",
+   "bytes": 23850,
+   "schema": "stokes_x1/2",
+   "status": "conjectural (radial formula); non-abelian upper sweep only",
+   "label": "conjectural (radial formula)",
+   "order": 20
+  },
+  {
+   "path": "data/knots/6_1/SL2/cs/trivial_radial.json",
+   "sha256": "d828c06b8353690069dbbc85854eb9381acc1dc350cd427e0aef5f3513696d47",
+   "bytes": 683398,
+   "schema": "trivial_radial/1",
+   "status": "conjectural",
+   "label": "conjectural (radial formula)",
+   "order": {
+    "gamma_plus": 30,
+    "gamma_plus_r": 30,
+    "gamma_minus": 30,
+    "m_rows": 30,
+    "cusp": 30,
+    "reduced_sweeps": {
+     "loader": "K = 30/30",
+     "A_plus_equals_cones_reduced_S_plus_through_12": true,
+     "K_available": 30
+    }
+   }
+  },
+  {
+   "path": "data/knots/6_1/SL2/cs/trivial_radial_x1.json",
+   "sha256": "1837ef08be38e42a6b60b3868da40000fda0e4cd464407c3f319905864cbc3c2",
+   "bytes": 21645,
+   "schema": "trivial_radial_x1/1",
+   "status": "conjectural",
+   "label": "conjectural (radial formula)",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_1/SL2/dual/fk.json",
+   "sha256": "b9f5e70fc0c30bbaa744feb1eb1fb157fefed633427a0bf3c01f4a7f8aebbb38",
+   "bytes": 12821,
+   "schema": "fk/1",
+   "status": "ours",
+   "label": "[exact] truncated q-series",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_1/SL2/dual/index.json",
+   "sha256": "2b2ec68e6fbf029d08dfdfad25295adbd0fa837e5f67ea220ded9c1ae86e5dd9",
+   "bytes": 11460,
+   "schema": "index/1",
+   "status": "ours",
+   "label": "[exact] to the stated order",
+   "order": 10
+  },
+  {
+   "path": "data/knots/6_2/SL2/cs/blocks_x1.json",
+   "sha256": "c5da5835984996ade47a3c88d9373fd3004404f9e340ae267308ed06441aaf86",
+   "bytes": 141661,
+   "schema": "blocks_x1/1",
+   "status": "ours",
+   "label": "[exact] Laurent coefficients in eps as q-series, rational reconstruction modulo 2^61-1 times 2^61-31, verified modulo a third prime",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_2/SL2/cs/classical.json",
+   "sha256": "293a28e54ef296dc9b9c740286a6801ae97012a6cadaee7a89c2986c547bbc4d",
+   "bytes": 4319,
+   "schema": "classical/1",
+   "status": "partial",
+   "label": "[exact] polynomials; [num] decimal values (digits as given)",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_2/SL2/cs/classical_xgrid.json",
+   "sha256": "e95735c08096ff4f8da569ebbc8c989eae81d0441266ac637ac6e83280eac7df",
+   "bytes": 32224,
+   "schema": "classical_xgrid/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_2/SL2/cs/colored_jones.json",
+   "sha256": "32bfd98790820354db0e51396c2e0205f588230bfdd3a14ee047cc5a256a8f6b",
+   "bytes": 122589,
+   "schema": "colored_jones/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_2/SL2/cs/habiro.json",
+   "sha256": "99a494d3216c31f9e7379edbcf4f10736919f78c3f469ba70601fc958c67ccf2",
+   "bytes": 351322,
+   "schema": "habiro/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_2/SL2/cs/inverted_habiro.json",
+   "sha256": "9f45fd549af8cc201ac42449e77f8c9a91d97208e2aa10feb8baa47da3bcfbba",
+   "bytes": 82006,
+   "schema": "inverted_habiro/1",
+   "status": "ours",
+   "label": "[exact] H = -G on x^1..x^26; C-polynomial guessed, verified [conj]; no free data",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_2/SL2/cs/inverted_habiro_x1.json",
+   "sha256": "9b0c409641d46f12091ad10838d3eb6700c763cfd3cdf3ff013edf442ee37ea3",
+   "bytes": 1027,
+   "schema": "inverted_habiro_x1/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_2/SL2/cs/knot.json",
+   "sha256": "a06881e51e0ff685369d24dfb29b543b4db6cd28e76170f53247488d031e37e2",
+   "bytes": 1939,
+   "schema": "knot/1",
+   "status": "ours",
+   "label": "[exact] names, triangulation and polynomials; [num] volume and Chern-Simons invariant (digits as given)",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_2/SL2/cs/nz.json",
+   "sha256": "cab5a9c7927def5ceb74a92ace0a564e935ae24188a0b58096fd89fe6bee102f",
+   "bytes": 8861,
+   "schema": "nz/1",
+   "status": "ours",
+   "label": "[num] shapes to 65 digits (Newton at 80 digits); Neumann sums R(z;p,q) with an integer flattening, i(Vol + i CS) modulo pi^2/6",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_2/SL2/cs/qdiff_module_extended.json",
+   "sha256": "8fbede2dc6d5267718014e94841e7818e76c7ed03fef67b5a15baa6d67e9a59d",
+   "bytes": 3106,
+   "schema": "qdiff_module/1",
+   "status": "ours",
+   "label": "[exact] x direction from the pantry recurrence and the reduced N, checked on colored Jones values; m direction open",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_2/SL2/cs/qdiff_module_reduced.json",
+   "sha256": "ab0cbfd4d870eae31928b4dc21b653e545cab0118fdba496937f1cb6a540ed16",
+   "bytes": 15887,
+   "schema": "qdiff_module/1",
+   "status": "ours",
+   "label": "[exact] M, N guessed by exact linear algebra on the residue blocks, validated on held-out series; flatness, classical limit, saddles checked. The blocks are [num] against quadrature (24 digits); [num] the conjugation-law frames through N_I",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_2/SL2/cs/recurrence.json",
+   "sha256": "a374004759e4fb8490daaf4d85b0efce724587b35541a61f3b640a52654bd691",
+   "bytes": 37390,
+   "schema": "recurrence/1",
+   "status": "guessed",
+   "label": "[exact] verified on J_1..J_40; mod-p on fresh colours",
+   "order": 5
+  },
+  {
+   "path": "data/knots/6_2/SL2/cs/series_nonabelian_x1.json",
+   "sha256": "fd039e6c95672376cac0011eece6f5f514531fccf8afe875986d2b9b58d4f729",
+   "bytes": 10630,
+   "schema": "series_nonabelian_x1/2",
+   "status": "ours",
+   "label": "[num]",
+   "order": 20
+  },
+  {
+   "path": "data/knots/6_2/SL2/cs/series_nonabelian_x11-10.json",
+   "sha256": "2416e0795ff79c8f05320c53f5f5121d38c9e7df98e196d2a2e97bbd5f554652",
+   "bytes": 16671,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/6_2/SL2/cs/series_nonabelian_x21-20.json",
+   "sha256": "063d2602c3db1ffa1c6187de08b7e57adcbe8709029b804dea0fb13a20da6c3a",
+   "bytes": 60236,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/6_2/SL2/cs/series_nonabelian_x6-5.json",
+   "sha256": "2456af1f4453d20a77e7a056e3a419d38a4a4bfef7f8ebfde2fb3dd9bcbd9479",
+   "bytes": 60135,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/6_2/SL2/cs/series_trivial_x1.json",
+   "sha256": "514666b7aa0386a3d5618898db7e82ca08de5decd25325886f6fbf1e618e4685",
+   "bytes": 51295,
+   "schema": "series_trivial_x1/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": 150
+  },
+  {
+   "path": "data/knots/6_2/SL2/cs/series_trivial_xgrid.json",
+   "sha256": "407d8e81574a9f8b6192e710822cdb12823bb11e1456044b4871ec83f2fca77c",
+   "bytes": 849886,
+   "schema": "series_trivial_xgrid/1",
+   "status": "ours",
+   "label": "[num] certified ball arithmetic (digits per point); gate: agreement with the exact MMR route to h^30",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_2/SL2/dual/fk.json",
+   "sha256": "a59703158f575112acf57216cf4ca890fbc53e8eb705916bbbb2adebd522ecf0",
+   "bytes": 47097,
+   "schema": "fk/1",
+   "status": "ours",
+   "label": "[exact] truncated q-series",
+   "order": null
+  },
+  {
+   "path": "data/knots/6_2/SL2/dual/index.json",
+   "sha256": "e65cf079f0e96733afaaeaccb4ddc33705d89b6d41ed57f4d8b187f16ba4616b",
+   "bytes": 11988,
+   "schema": "index/1",
+   "status": "ours",
+   "label": "[exact] to the stated order",
+   "order": 10
+  },
+  {
+   "path": "data/knots/7_2/SL2/cs/blocks_x.json",
+   "sha256": "8cc613729b79a185beb91cf5192d7a9660a32a8640349d7c940eb6e136b4b979",
+   "bytes": 44724,
+   "schema": "blocks_x/1",
+   "status": "ours",
+   "label": "[exact] series; [num] validation",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_2/SL2/cs/blocks_x1.json",
+   "sha256": "178effc473557c923a62a5fc2ec887c17378b9488cdae19f3c020d05d8b5cdbc",
+   "bytes": 10578,
+   "schema": "blocks_x1/1",
+   "status": "ours",
+   "label": "[exact] series; [num] validation",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_2/SL2/cs/classical.json",
+   "sha256": "c1ab6e262d529b872457fbe4611ad8c53c2e00e3d0333ea4dffe99e28651b238",
+   "bytes": 4789,
+   "schema": "classical/1",
+   "status": "known",
+   "label": "known",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_2/SL2/cs/classical_xgrid.json",
+   "sha256": "52ea7e0ce23b098b192c17079e93f0ef6c47d73c0a304c980813218893856838",
+   "bytes": 24179,
+   "schema": "classical_xgrid/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_2/SL2/cs/colored_jones.json",
+   "sha256": "fabcc8988283bfe1c6cde81f19514e67cc42f71a81c6830147bce64557bde7bb",
+   "bytes": 129900,
+   "schema": "colored_jones/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_2/SL2/cs/habiro.json",
+   "sha256": "afe933210bea39ff72c41d1372d856754a654da49a5bf26e5008ed055e92a721",
+   "bytes": 360770,
+   "schema": "habiro/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_2/SL2/cs/inverted_habiro.json",
+   "sha256": "cc104c8108e78c538af8e357ae9dd00f8d6dfbb964d09f5135792899169ebce4",
+   "bytes": 779,
+   "schema": "inverted_habiro/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_2/SL2/cs/inverted_habiro_x1.json",
+   "sha256": "f14fa4621b2bb72ac35f50ee7440a5fb6f219812dff8c7618d9cefd3d01400d7",
+   "bytes": 1208,
+   "schema": "inverted_habiro_x1/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_2/SL2/cs/knot.json",
+   "sha256": "74b2bb14dc17cfac98386044a19ed8b1aa8ff48cba9988cde55bf7272e417126",
+   "bytes": 2012,
+   "schema": "knot/1",
+   "status": "ours",
+   "label": "[exact] names, triangulation and polynomials; [num] volume and Chern-Simons invariant (digits as given)",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_2/SL2/cs/nz.json",
+   "sha256": "693561575c86573f98b2e94fbd97c892a0c7cbb2346b76172943cbb8b3821cd5",
+   "bytes": 6731,
+   "schema": "nz/1",
+   "status": "ours",
+   "label": "[num] shapes to 65 digits (Newton at 80 digits); Neumann sums R(z;p,q) with an integer flattening, i(Vol + i CS) modulo pi^2/6",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_2/SL2/cs/qdiff_module_extended.json",
+   "sha256": "50871998357dc2e446ceac2080ddc76b9c390323b0bea5dba9a67898e430be27",
+   "bytes": 18496,
+   "schema": "qdiff_module/1",
+   "status": "ours",
+   "label": "[exact] from the pantry recurrence and the reduced N; x-direction checked on the colored Jones tables; m-direction: see status_m",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_2/SL2/cs/qdiff_module_reduced.json",
+   "sha256": "8973615c6d893022b4af62f16795dcb2cd47f5679a20c328b737ba16c9b25d73",
+   "bytes": 24776,
+   "schema": "qdiff_module/1",
+   "status": "ours",
+   "label": "[exact] guessed by exact linear algebra on block series at numeric (x, M1, M2), validated on held-out series; flatness, classical limit and saddle exponents checked; radial/Stokes parts conjectural",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_2/SL2/cs/recurrence.json",
+   "sha256": "b91e6deec41dadd8280b67886531b12cb070a4aeae596ee6e542172e39d30341",
+   "bytes": 34496,
+   "schema": "recurrence/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": 5
+  },
+  {
+   "path": "data/knots/7_2/SL2/cs/series.json",
+   "sha256": "c57d631f8fb7c033824434ddfcb1a82b04f2afc2fe2bb5bbc621b92b9b59f3fd",
+   "bytes": 7255,
+   "schema": "series/1",
+   "status": "known",
+   "label": "known; [exact] rational functions of x",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_2/SL2/cs/series_nonabelian_x1.json",
+   "sha256": "8fcb041cb7f22f9ec032df3b0b5d12a32f139c8d4c20893915683270fa31af93",
+   "bytes": 10488,
+   "schema": "series_nonabelian_x1/1",
+   "status": "ours",
+   "label": "[num] (40 digits)",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_2/SL2/cs/series_nonabelian_x11-10.json",
+   "sha256": "0e2e21e93a69aa93eec8b2a3c1f6429a26be07b56c3bdf3ccbe6c6d9558f8f40",
+   "bytes": 60205,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/7_2/SL2/cs/series_nonabelian_x21-20.json",
+   "sha256": "831791dd6f4cdfb2a1826c34128eef380a100967e44f679949945b6e86be589e",
+   "bytes": 99991,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/7_2/SL2/cs/series_nonabelian_x6-5.json",
+   "sha256": "80e7f171548e2f94585a7e0cc1d60f6275a69c3cf4cd06ab39420afa416123b9",
+   "bytes": 99883,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/7_2/SL2/cs/series_trivial_x1.json",
+   "sha256": "02658418cc6e45e9a23e4d0e3247bed44deb6231bad65d5dcc1d57fe03054a96",
+   "bytes": 305761,
+   "schema": "series_trivial_x1/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": 150
+  },
+  {
+   "path": "data/knots/7_2/SL2/cs/series_trivial_xgrid.json",
+   "sha256": "16f2fbca97d8ee0cd5317f245878a5221ea53820189a150ca74f50ca73cab044",
+   "bytes": 916622,
+   "schema": "series_trivial_xgrid/1",
+   "status": "ours",
+   "label": "[num] certified ball arithmetic (digits per point); gate: agreement with the exact MMR route to h^30",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_2/SL2/cs/stokes_phi0.json",
+   "sha256": "fd0e8f79c5c32a9027522dae61dc2b521e0f0f3d391a2badc3d3a36df0244c8e",
+   "bytes": 110054,
+   "schema": "stokes_phi0/2",
+   "status": "conjectural",
+   "label": "conjectural (radial formula)",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_2/SL2/cs/stokes_x.json",
+   "sha256": "c24261ff4f084d69101524e4e8fa01678fa350c30c9cfc772e993f424ae43e06",
+   "bytes": 727038,
+   "schema": "stokes_x/1",
+   "status": "conjectural (radial formula)",
+   "label": "conjectural (radial formula)",
+   "order": {
+    "S_plus": 30,
+    "S_minus": 30
+   }
+  },
+  {
+   "path": "data/knots/7_2/SL2/cs/stokes_x1.json",
+   "sha256": "5e2d24230701b5c583d4ae0f853cc08b080eb36bbf71c9c21f0acf54b3576feb",
+   "bytes": 33798,
+   "schema": "stokes_x1/1",
+   "status": "conjectural (radial formula); reduced sweep to qt^6, trivial row to qt^2",
+   "label": "conjectural (radial formula)",
+   "order": {
+    "S_plus": 30,
+    "S_minus": 30
+   }
+  },
+  {
+   "path": "data/knots/7_2/SL2/cs/trivial_radial.json",
+   "sha256": "fbbccd9f3d0e80146b9e45d1c9f61bd0ab3847dd8eec1d413d4e6505ea79e195",
+   "bytes": 913279,
+   "schema": "trivial_radial/1",
+   "status": "conjectural",
+   "label": "conjectural (radial formula)",
+   "order": 30
+  },
+  {
+   "path": "data/knots/7_2/SL2/cs/trivial_radial_x1.json",
+   "sha256": "3598129af46a6098f4bf30680ef5b237ca1aa7d91714a60928a488c92bc2544d",
+   "bytes": 4361,
+   "schema": "trivial_radial_x1/1",
+   "status": "conjectural",
+   "label": "conjectural (radial formula)",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_2/SL2/dual/fk.json",
+   "sha256": "825ea8a2c1565c8d6fe296a11a437abe5b25cad75e77fa3085b3ee8e5d6dec2a",
+   "bytes": 11878,
+   "schema": "fk/1",
+   "status": "ours",
+   "label": "[exact] truncated q-series",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_2/SL2/dual/index.json",
+   "sha256": "54ab9e53d01e8614d5fbab31734eeea5391fc907ecdbc98500de94ce45e76794",
+   "bytes": 11578,
+   "schema": "index/1",
+   "status": "ours",
+   "label": "[exact] to the stated order",
+   "order": 10
+  },
+  {
+   "path": "data/knots/7_3/SL2/cs/classical.json",
+   "sha256": "d74bf05d5fcb30382abbd99b6f44566e17ed8474cf07f8213d497434caad13d6",
+   "bytes": 4495,
+   "schema": "classical/1",
+   "status": "partial",
+   "label": "[exact] polynomials; [num] decimal values (digits as given)",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_3/SL2/cs/classical_xgrid.json",
+   "sha256": "1377b87002ce3164c605f964c34cad1e0c65f685f8469b60bbd83ba6f3ad8679",
+   "bytes": 36129,
+   "schema": "classical_xgrid/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_3/SL2/cs/colored_jones.json",
+   "sha256": "b0b50d51c4c4331b2377fe939337bc6ae6f9d7b02cce081f38c46257e6e8b1e5",
+   "bytes": 140336,
+   "schema": "colored_jones/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_3/SL2/cs/habiro.json",
+   "sha256": "73d4507030862664fe780231943c1c95fdfc984a643ca4490ae5bef2cc992f6b",
+   "bytes": 1208714,
+   "schema": "habiro/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_3/SL2/cs/inverted_habiro.json",
+   "sha256": "faa04cbc59b8d0d5521f7c14b48c7eac842bc039195e6e9e3a1db23de7c043c0",
+   "bytes": 158555,
+   "schema": "inverted_habiro/1",
+   "status": "ours",
+   "label": "[exact] H = -G on the stated x-orders, q-orders; C-polynomial guessed, verified [conj]; free datum at m = -2 set to 0 (fixed by the abelian branch)",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_3/SL2/cs/inverted_habiro_x1.json",
+   "sha256": "275ff542ad56b8cc162e7ab1a3f569d15096ef05d0836f2f2ed1b3d27758e903",
+   "bytes": 1523,
+   "schema": "inverted_habiro_x1/1",
+   "status": "ours",
+   "label": "[exact] given the extension with free datum 0",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_3/SL2/cs/knot.json",
+   "sha256": "e57c839a74b54901a02e452c9c6cf94c0dbeec4b44a52221030b6b22f22e5711",
+   "bytes": 2145,
+   "schema": "knot/1",
+   "status": "ours",
+   "label": "[exact] names, triangulation and polynomials; [num] volume and Chern-Simons invariant (digits as given)",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_3/SL2/cs/nz.json",
+   "sha256": "1a5fc373cd556bf6dcb39860ae497b6d6f14b37f446e7e05bba8ef0a0c9ec2ee",
+   "bytes": 9597,
+   "schema": "nz/1",
+   "status": "ours",
+   "label": "[num] shapes to 65 digits (Newton at 80 digits); Neumann sums R(z;p,q) with an integer flattening, i(Vol + i CS) modulo pi^2/6",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_3/SL2/cs/recurrence.json",
+   "sha256": "31911f48c716fd7353b9866fcebdb641238f78d695515727972883adcdfa44a4",
+   "bytes": 83932,
+   "schema": "recurrence/1",
+   "status": "guessed",
+   "label": "[exact] verified on J_1..J_40; mod-p on fresh colours",
+   "order": 6
+  },
+  {
+   "path": "data/knots/7_3/SL2/cs/series_nonabelian_x1.json",
+   "sha256": "f9d0e26703d5f48237b395a24eef426d9562929bc801378359a805ec88319d65",
+   "bytes": 12508,
+   "schema": "series_nonabelian_x1/2",
+   "status": "ours",
+   "label": "[num]",
+   "order": 20
+  },
+  {
+   "path": "data/knots/7_3/SL2/cs/series_nonabelian_x11-10.json",
+   "sha256": "79442e1a418bf2f4feb5740edbbd965b9a1fc1c79151975d1a62eeb6145a7de1",
+   "bytes": 19255,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/7_3/SL2/cs/series_nonabelian_x21-20.json",
+   "sha256": "a2c60ce1f19018ddddc384f55eb2cc92d4067c3165c184386614374c668a0105",
+   "bytes": 75508,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/7_3/SL2/cs/series_nonabelian_x6-5.json",
+   "sha256": "1063d2c603ef8fff341c6164028955f4fc484a1f8b951494f2f7289d0b4ab528",
+   "bytes": 75350,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/7_3/SL2/cs/series_trivial_x1.json",
+   "sha256": "a7a32e9a19c1016a6ab857546d2adb32245f12417078c1ef66a5fd68304aac32",
+   "bytes": 54855,
+   "schema": "series_trivial_x1/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": 150
+  },
+  {
+   "path": "data/knots/7_3/SL2/dual/fk.json",
+   "sha256": "cc31e6eae056a1fc81c64ee79227da23aca7a3f572c7173cfdd04702f4ace76e",
+   "bytes": 266334,
+   "schema": "fk/1",
+   "status": "ours",
+   "label": "[exact] truncated q-series",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_3/SL2/dual/index.json",
+   "sha256": "ea32455b948e8b81f35c6987f3e1ae7f18986b325a1b9f1ae9c5a55bc7dffa85",
+   "bytes": 12422,
+   "schema": "index/1",
+   "status": "ours",
+   "label": "[exact] to the stated order",
+   "order": 10
+  },
+  {
+   "path": "data/knots/7_4/SL2/cs/classical.json",
+   "sha256": "96da7435e6d634dea72f72c1f8c2e2744cdc3c6a45c9c496a37489aa30be66c9",
+   "bytes": 4233,
+   "schema": "classical/1",
+   "status": "partial",
+   "label": "[exact] polynomials; [num] decimal values (digits as given)",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_4/SL2/cs/classical_xgrid.json",
+   "sha256": "0ce3bea9994efe11d55699a2b4ca401401411b4726b0f8bfdaadb8b1e15c3050",
+   "bytes": 21191,
+   "schema": "classical_xgrid/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_4/SL2/cs/colored_jones.json",
+   "sha256": "84661600ae162a47c12a58f5d30886bf0a58712369391fd0cc875b845a73661a",
+   "bytes": 578881,
+   "schema": "colored_jones/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_4/SL2/cs/habiro.json",
+   "sha256": "885e75c2c1dc0abf130fc0f4e910b5eca901dc9f2b47aa7104d37b38a0ec3ab3",
+   "bytes": 401536,
+   "schema": "habiro/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_4/SL2/cs/knot.json",
+   "sha256": "f9ad6c01c2065cba6e1a6752d70796336e4267c233f3db01f8ec492f7d6faa5f",
+   "bytes": 1958,
+   "schema": "knot/1",
+   "status": "ours",
+   "label": "[exact] names, triangulation and polynomials; [num] volume and Chern-Simons invariant (digits as given)",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_4/SL2/cs/nz.json",
+   "sha256": "70e8f24f54b14d8c864da0be2bf851063aa3c0b604f86761e335893c5b06d120",
+   "bytes": 7836,
+   "schema": "nz/1",
+   "status": "ours",
+   "label": "[num] shapes to 65 digits (Newton at 80 digits); Neumann sums R(z;p,q) with an integer flattening, i(Vol + i CS) modulo pi^2/6",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_4/SL2/cs/recurrence.json",
+   "sha256": "79218dccb313fb6433e85fe89d33818c411c390c19286a01810826be58bf1d0b",
+   "bytes": 70448,
+   "schema": "recurrence/1",
+   "status": "guessed",
+   "label": "[exact] verified on J_1..J_40; mod-p on fresh colours",
+   "order": 5
+  },
+  {
+   "path": "data/knots/7_4/SL2/cs/series.json",
+   "sha256": "7b8a06b028355d2f6f8dbd2122d2c5f793fb09b0d30851dd52667c528268a4dc",
+   "bytes": 7295,
+   "schema": "series/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/7_4/SL2/cs/series_nonabelian_x1.json",
+   "sha256": "75b54906ecb64f6b6c133730adff7752c00db8310c611aee92824cb6b65d2dd3",
+   "bytes": 7362,
+   "schema": "series_nonabelian_x1/2",
+   "status": "ours",
+   "label": "[num]",
+   "order": 8
+  },
+  {
+   "path": "data/knots/7_4/SL2/cs/series_nonabelian_x11-10.json",
+   "sha256": "5aa78690406cf7a661d3052998a8e4720cb3d12d8ff689f6aa1dbfa807b7f60d",
+   "bytes": 14827,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/7_4/SL2/cs/series_nonabelian_x21-20.json",
+   "sha256": "68e495987cc0e59f49e812385d8910ad6f3eb3e7f4d22dc9b2d60bc4a61226bc",
+   "bytes": 54667,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/7_4/SL2/cs/series_nonabelian_x6-5.json",
+   "sha256": "1c9316a1966bab4e18813652564be8918a75f483f01b59fb399ede41f1d1d475",
+   "bytes": 54545,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/7_4/SL2/cs/series_trivial_x1.json",
+   "sha256": "35aab5dd87d870dccffcce8d506b493c161332226802ca354f25dce223d3987f",
+   "bytes": 54479,
+   "schema": "series_trivial_x1/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": 150
+  },
+  {
+   "path": "data/knots/7_4/SL2/dual/fk.json",
+   "sha256": "58c6ee3a78b9c3f7cd3cb2a7a746fb955a4debb50f6f202be04049eafd3851d6",
+   "bytes": 300405,
+   "schema": "fk/1",
+   "status": "ours",
+   "label": "[exact] truncated q-series",
+   "order": null
+  },
+  {
+   "path": "data/knots/7_4/SL2/dual/index.json",
+   "sha256": "98255c6486aeff8ec75d7150e0e57e9b3cf333a495b6b783059e2598f59b02e7",
+   "bytes": 12356,
+   "schema": "index/1",
+   "status": "ours",
+   "label": "[exact] to the stated order",
+   "order": 10
+  },
+  {
+   "path": "data/knots/8_1/SL2/cs/classical.json",
+   "sha256": "edb6f33e07004416d9d8d5e469b14b9609f54f9c35c8038ed0618f47dc3e17db",
+   "bytes": 4648,
+   "schema": "classical/1",
+   "status": "known",
+   "label": "known",
+   "order": null
+  },
+  {
+   "path": "data/knots/8_1/SL2/cs/classical_xgrid.json",
+   "sha256": "95d9ef04f1e8ffec41049e0f1f7cfa492e4b4eb2a2a35c7e8e05a59fdc8c5d48",
+   "bytes": 29149,
+   "schema": "classical_xgrid/1",
+   "status": "partial",
+   "label": "[num]",
+   "order": null
+  },
+  {
+   "path": "data/knots/8_1/SL2/cs/colored_jones.json",
+   "sha256": "3592015525aa7fc01fb00fd3847ed2ff24030df166ffd243202ec518ed146ccc",
+   "bytes": 153901,
+   "schema": "colored_jones/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/8_1/SL2/cs/habiro.json",
+   "sha256": "ea8eddb99d18ab2cce5103e64895747cdf9f1224a76b2d7ee31dc5df34075782",
+   "bytes": 394093,
+   "schema": "habiro/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/8_1/SL2/cs/inverted_habiro.json",
+   "sha256": "ea0f9ce0862ac501d438324c41b32ea078650d0e87296ed4d86ef61b16198c10",
+   "bytes": 795,
+   "schema": "inverted_habiro/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/8_1/SL2/cs/inverted_habiro_x1.json",
+   "sha256": "b8d5e0b83ed919238cc5ded7a32c3dd846c0b032fa10401721b722e9b4342295",
+   "bytes": 1148,
+   "schema": "inverted_habiro_x1/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/8_1/SL2/cs/knot.json",
+   "sha256": "409d2e9710c05c835d6a6e23d8dc23f2ed5c9276d1d93db35b34bba5a2152bad",
+   "bytes": 2038,
+   "schema": "knot/1",
+   "status": "ours",
+   "label": "[exact] names, triangulation and polynomials; [num] volume and Chern-Simons invariant (digits as given)",
+   "order": null
+  },
+  {
+   "path": "data/knots/8_1/SL2/cs/nz.json",
+   "sha256": "4266ee93b91fe1a20ce3cc6bc61775deac7455fcd0e30476765dd10b55372bb3",
+   "bytes": 9502,
+   "schema": "nz/1",
+   "status": "ours",
+   "label": "[num] shapes to 65 digits (Newton at 80 digits); Neumann sums R(z;p,q) with an integer flattening, i(Vol + i CS) modulo pi^2/6",
+   "order": null
+  },
+  {
+   "path": "data/knots/8_1/SL2/cs/qdiff_module_extended.json",
+   "sha256": "be3a46b88ac6b2be0e74a60215a9773a7a04afb171ebc52745bb8451e142bb98",
+   "bytes": 2886,
+   "schema": "qdiff_module/1",
+   "status": "ours",
+   "label": "[exact] x direction from the pantry recurrence and the reduced N, checked on colored Jones values; m direction open",
+   "order": null
+  },
+  {
+   "path": "data/knots/8_1/SL2/cs/qdiff_module_reduced.json",
+   "sha256": "cbaaf7376692abec2b02e04cef6dac634937a604be758ccd0d9e3f251775b30e",
+   "bytes": 28059,
+   "schema": "qdiff_module/1",
+   "status": "ours",
+   "label": "[exact] M, N guessed by exact linear algebra on block series, validated on held-out series; flatness, classical limit, saddles checked. [num] only the conjugation-law frames L_I, L_II (through N_I, accepted [num])",
+   "order": null
+  },
+  {
+   "path": "data/knots/8_1/SL2/cs/recurrence.json",
+   "sha256": "58ee16a511ec171878b76eec57555741faef9e6d062c8e588a07d03513187295",
+   "bytes": 78196,
+   "schema": "recurrence/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": 6
+  },
+  {
+   "path": "data/knots/8_1/SL2/cs/series.json",
+   "sha256": "2d33d84171f3b9ebfa38a594f396455fa8dfd58e4b8bec0005c022f5b09da2eb",
+   "bytes": 7445,
+   "schema": "series/1",
+   "status": "known",
+   "label": "known; [exact] rational functions of x",
+   "order": null
+  },
+  {
+   "path": "data/knots/8_1/SL2/cs/series_nonabelian_x1.json",
+   "sha256": "b154da64b2d545d24bc6a353fd4508b0868d0a1295e56c20e65cf63de10936f7",
+   "bytes": 13403,
+   "schema": "series_nonabelian_x1/1",
+   "status": "ours",
+   "label": "[num] (40 digits)",
+   "order": null
+  },
+  {
+   "path": "data/knots/8_1/SL2/cs/series_nonabelian_x11-10.json",
+   "sha256": "81bd37554916f2f279aa68d164a40854581822af95d7d76ac577932102316161",
+   "bytes": 81302,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/8_1/SL2/cs/series_nonabelian_x21-20.json",
+   "sha256": "8fbcc7c2605042a5947aee82ae33be86d9fde468f39e5000a5b69149e862d634",
+   "bytes": 128767,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/8_1/SL2/cs/series_nonabelian_x6-5.json",
+   "sha256": "d3dee928c3d1ba2f01b6b406feb683b252e83f88b8e6e721746654ae8aa778a5",
+   "bytes": 128681,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/8_1/SL2/cs/series_trivial_x1.json",
+   "sha256": "09ba43cf4167a87c4189a6ed3a0763e5698b584c94d8af2ba9c97f326a606a59",
+   "bytes": 300288,
+   "schema": "series_trivial_x1/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": 150
+  },
+  {
+   "path": "data/knots/8_1/SL2/cs/series_trivial_xgrid.json",
+   "sha256": "eda69cfb7c71c74dd48f050895cbaee426e10b23cc4140f0f5583e1de950db8c",
+   "bytes": 870640,
+   "schema": "series_trivial_xgrid/1",
+   "status": "ours",
+   "label": "[num] certified ball arithmetic (digits per point); gate: agreement with the exact MMR route to h^30",
+   "order": null
+  },
+  {
+   "path": "data/knots/8_1/SL2/cs/stokes_x.json",
+   "sha256": "6dcaf719f3809594455dd53db381136ddb4a7cae03bf2b581c143e8de9ac49a4",
+   "bytes": 3304197,
+   "schema": "stokes_x/1",
+   "status": "conjectural (radial formula)",
+   "label": "conjectural (radial formula)",
+   "order": 60
+  },
+  {
+   "path": "data/knots/8_1/SL2/cs/stokes_x1.json",
+   "sha256": "a6e7a1ec8811249a20651e1ce86e68a2888eb47bedebe15203de46dc6fb0472f",
+   "bytes": 80252,
+   "schema": "stokes_x1/1",
+   "status": "conjectural (radial formula)",
+   "label": "conjectural (radial formula)",
+   "order": 60
+  },
+  {
+   "path": "data/knots/8_1/SL2/cs/trivial_radial.json",
+   "sha256": "ae73c0fd548848c91b374d381417ba6e07ebe3d44f4ebf90691bcc849061abee",
+   "bytes": 335028,
+   "schema": "trivial_radial/1",
+   "status": "conjectural",
+   "label": "conjectural (radial formula)",
+   "order": 24
+  },
+  {
+   "path": "data/knots/8_1/SL2/dual/fk.json",
+   "sha256": "8409eac2ec61229332397e84e030271a48bd0700448c700427c0bfb84518b8a5",
+   "bytes": 11869,
+   "schema": "fk/1",
+   "status": "ours",
+   "label": "[exact] truncated q-series",
+   "order": null
+  },
+  {
+   "path": "data/knots/8_1/SL2/dual/index.json",
+   "sha256": "a41f4f822d6f26c976a5878b430a6e3dc5a73b83581b1ebc202adf3e799ca745",
+   "bytes": 11416,
+   "schema": "index/1",
+   "status": "ours",
+   "label": "[exact] to the stated order",
+   "order": 10
+  },
+  {
+   "path": "data/knots/8_3/SL2/cs/classical.json",
+   "sha256": "2fb8137d75f73ec013ebb20fba292f31254077feec4cddea1b42836125f52933",
+   "bytes": 5986,
+   "schema": "classical/1",
+   "status": "partial",
+   "label": "[exact] polynomials; [num] decimal values (digits as given)",
+   "order": null
+  },
+  {
+   "path": "data/knots/8_3/SL2/cs/classical_xgrid.json",
+   "sha256": "62ff99a0477a63f9a2d5369791b72ed9fcf184c33afd8fd3cee401136a9a2528",
+   "bytes": 34487,
+   "schema": "classical_xgrid/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": null
+  },
+  {
+   "path": "data/knots/8_3/SL2/cs/colored_jones.json",
+   "sha256": "1fffc2ebbfc0fc5ba25ebf0ea7b991c4b065543d4b833370c4ebb3323cfc2a61",
+   "bytes": 638424,
+   "schema": "colored_jones/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/8_3/SL2/cs/habiro.json",
+   "sha256": "41a121c60efe198a50503315e40b3a809874085e52fe37b39b95262e34a9c716",
+   "bytes": 429852,
+   "schema": "habiro/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/8_3/SL2/cs/knot.json",
+   "sha256": "4e93a3ea3eaf5559a32399dda64ef30fa85b2b1ae595fdad313e932db739373a",
+   "bytes": 2201,
+   "schema": "knot/1",
+   "status": "ours",
+   "label": "[exact] names, triangulation and polynomials; [num] volume and Chern-Simons invariant (digits as given)",
+   "order": null
+  },
+  {
+   "path": "data/knots/8_3/SL2/cs/nz.json",
+   "sha256": "b03260dc49b30555d1320de4b41764fa3710ee378e6adc63f8a2463363505e95",
+   "bytes": 14896,
+   "schema": "nz/1",
+   "status": "ours",
+   "label": "[num] shapes to 65 digits (Newton at 80 digits); Neumann sums R(z;p,q) with an integer flattening, i(Vol + i CS) modulo pi^2/6",
+   "order": null
+  },
+  {
+   "path": "data/knots/8_3/SL2/cs/recurrence.json",
+   "sha256": "1e7f545083c2a35495d1cd50d662da91fde3ee764a1a38a876914658cc35e34a",
+   "bytes": 799657,
+   "schema": "recurrence/1",
+   "status": "guessed",
+   "label": "[exact] verified on J_1..J_40; mod-p on fresh colours",
+   "order": 8
+  },
+  {
+   "path": "data/knots/8_3/SL2/cs/series.json",
+   "sha256": "9aff574ce16455b1b61fa0a6a6c22c82192e9066583cb52633e5effeea96e52e",
+   "bytes": 4210,
+   "schema": "series/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/8_3/SL2/cs/series_nonabelian_x1.json",
+   "sha256": "96666b3970540558482237627722a6d74bef1a15c1d3958ec2aebd07d39388ee",
+   "bytes": 7352,
+   "schema": "series_nonabelian_x1/2",
+   "status": "ours",
+   "label": "[num]",
+   "order": 8
+  },
+  {
+   "path": "data/knots/8_3/SL2/cs/series_trivial_x1.json",
+   "sha256": "86fd8d5358ed958490e29d7cbeae30bd4c5d369982c52091a6317683261fc84e",
+   "bytes": 28081,
+   "schema": "series_trivial_x1/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": 150
+  },
+  {
+   "path": "data/knots/8_3/SL2/dual/fk.json",
+   "sha256": "e7272b39595e6f877acf23787bc88fc74fa3ef5e8baebe24b45d3cde8bba7069",
+   "bytes": 224037,
+   "schema": "fk/1",
+   "status": "ours",
+   "label": "[exact] truncated q-series",
+   "order": null
+  },
+  {
+   "path": "data/knots/8_3/SL2/dual/index.json",
+   "sha256": "570a4f96ee050874d09c5c2a451bc1b427842a68fab9ee5acf9153ad8d0863d4",
+   "bytes": 12722,
+   "schema": "index/1",
+   "status": "ours",
+   "label": "[exact] to the stated order",
+   "order": 10
+  },
+  {
+   "path": "data/knots/9_2/SL2/cs/classical.json",
+   "sha256": "2fd7a3b3b93e2cfbd76172ec58f981fa2c8ae98c7785c72d391d716946c9246b",
+   "bytes": 5206,
+   "schema": "classical/1",
+   "status": "known",
+   "label": "known",
+   "order": null
+  },
+  {
+   "path": "data/knots/9_2/SL2/cs/classical_xgrid.json",
+   "sha256": "e096a898044b6fa2f8f1fb85a6b8dae5127f0cbb791152667d7769c978f8029c",
+   "bytes": 33619,
+   "schema": "classical_xgrid/1",
+   "status": "partial",
+   "label": "[num]",
+   "order": null
+  },
+  {
+   "path": "data/knots/9_2/SL2/cs/colored_jones.json",
+   "sha256": "c8a18f4b06bce1b44e12390619b2b160668f70b4afa338cd2c47d8436202b0bf",
+   "bytes": 168758,
+   "schema": "colored_jones/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/9_2/SL2/cs/habiro.json",
+   "sha256": "705ebda13018572ead748398d05399968ccae9ce93400fdfb6d7bf8914945fef",
+   "bytes": 611962,
+   "schema": "habiro/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/9_2/SL2/cs/inverted_habiro.json",
+   "sha256": "4ba081f2aaf7122ee1dff3804b7fe56171fabbe83efa1fc36197a7e849fcceb3",
+   "bytes": 690,
+   "schema": "inverted_habiro/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/9_2/SL2/cs/inverted_habiro_x1.json",
+   "sha256": "9b7971cdc9c95d7a6d8bfdf9c51aaca3e5a09d14edfb2bf519511ad5edc54fbf",
+   "bytes": 1130,
+   "schema": "inverted_habiro_x1/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/9_2/SL2/cs/knot.json",
+   "sha256": "3adfee311d8445f44698b7ed748f8b470c5562d02c5c9cfcc12a655216d0876a",
+   "bytes": 2058,
+   "schema": "knot/1",
+   "status": "ours",
+   "label": "[exact] names, triangulation and polynomials; [num] volume and Chern-Simons invariant (digits as given)",
+   "order": null
+  },
+  {
+   "path": "data/knots/9_2/SL2/cs/nz.json",
+   "sha256": "9a77e86253af150c07bfdea3b381857c2fd67184797f43f450001f2d8d9b5f77",
+   "bytes": 10357,
+   "schema": "nz/1",
+   "status": "ours",
+   "label": "[num] shapes to 65 digits (Newton at 80 digits); Neumann sums R(z;p,q) with an integer flattening, i(Vol + i CS) modulo pi^2/6",
+   "order": null
+  },
+  {
+   "path": "data/knots/9_2/SL2/cs/qdiff_module_extended.json",
+   "sha256": "bbfd9202a9e33dd09e4ec24314a42015caf2b251d84038c4209baf82b73eef05",
+   "bytes": 3865,
+   "schema": "qdiff_module/1",
+   "status": "ours",
+   "label": "[exact] x direction from the pantry recurrence and the reduced N, checked on colored Jones values; m direction open",
+   "order": null
+  },
+  {
+   "path": "data/knots/9_2/SL2/cs/qdiff_module_reduced.json",
+   "sha256": "56f0653045f38a8b651709f866f40c2e2663f840312fcb23d2f060aaea86d914",
+   "bytes": 34063,
+   "schema": "qdiff_module/1",
+   "status": "ours",
+   "label": "[exact] M, N guessed by exact linear algebra on block series, validated on held-out series; flatness, classical limit, saddles checked. [num] only the conjugation-law frames L_I, L_II (through N_I, accepted [num])",
+   "order": null
+  },
+  {
+   "path": "data/knots/9_2/SL2/cs/recurrence.json",
+   "sha256": "0636f009e8539ef5a0cc3a01c455773d9fc56163b73d43d0d3fa1e0c62184af9",
+   "bytes": 149647,
+   "schema": "recurrence/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": 7
+  },
+  {
+   "path": "data/knots/9_2/SL2/cs/series.json",
+   "sha256": "b31cc0fe523f07201b5496e9b469e4e350c055e207a95fa3631c3e9fbc2ea562",
+   "bytes": 7653,
+   "schema": "series/1",
+   "status": "known",
+   "label": "known; [exact] rational functions of x",
+   "order": null
+  },
+  {
+   "path": "data/knots/9_2/SL2/cs/series_nonabelian_x1.json",
+   "sha256": "2cf3ed52a4c731eb1d4595400e0adb370daa2f1871b0da178522410004b1eb7e",
+   "bytes": 14846,
+   "schema": "series_nonabelian_x1/1",
+   "status": "ours",
+   "label": "[num] (40 digits)",
+   "order": null
+  },
+  {
+   "path": "data/knots/9_2/SL2/cs/series_nonabelian_x11-10.json",
+   "sha256": "9260e5830875e1d02a1a510bf4609da9812c6255bb40168fd19bdff0033e7101",
+   "bytes": 106735,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/9_2/SL2/cs/series_nonabelian_x21-20.json",
+   "sha256": "f408bca828e5a3f35446cafc8c9d181dc75a26e95030613e3ac96b3dd9dfe999",
+   "bytes": 162241,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/9_2/SL2/cs/series_nonabelian_x6-5.json",
+   "sha256": "ccd6e9e45ac3cf04bace61cfb86c578cac93391334b3d9bfc886379d97ba2de2",
+   "bytes": 162110,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/9_2/SL2/cs/series_trivial_x1.json",
+   "sha256": "31dc567ab2a2bff3ac9ad05059f1e8a40fa9e34f9dc6a6515a5d5bce0fce0346",
+   "bytes": 310010,
+   "schema": "series_trivial_x1/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": 150
+  },
+  {
+   "path": "data/knots/9_2/SL2/cs/series_trivial_xgrid.json",
+   "sha256": "be60d24f91889d70213a615370fc78c0f4fc1d4339cf684e436177e1928e818d",
+   "bytes": 814665,
+   "schema": "series_trivial_xgrid/1",
+   "status": "ours",
+   "label": "[num] certified ball arithmetic (digits per point); gate: agreement with the exact MMR route to h^30",
+   "order": null
+  },
+  {
+   "path": "data/knots/9_2/SL2/cs/stokes_phi0.json",
+   "sha256": "9506fb9bb36b9ee41e4bb7799c9aa528cafb42f69263f3cc7fe8034055124323",
+   "bytes": 169640,
+   "schema": "stokes_phi0/2",
+   "status": "conjectural",
+   "label": "conjectural (radial formula)",
+   "order": {
+    "gamma_plus": 30,
+    "gamma_minus": 30
+   }
+  },
+  {
+   "path": "data/knots/9_2/SL2/cs/stokes_x.json",
+   "sha256": "b00bc0c50ee510fe8ccf6a17097b99f6d195c0cd4b9304b11b14a396570f38fb",
+   "bytes": 4690897,
+   "schema": "stokes_x/1",
+   "status": "conjectural (radial formula)",
+   "label": "conjectural (radial formula)",
+   "order": 60
+  },
+  {
+   "path": "data/knots/9_2/SL2/cs/stokes_x1.json",
+   "sha256": "62192299ac506eba0c41cf10c23794b21641c8c2a3d628abda41ed3540899903",
+   "bytes": 106362,
+   "schema": "stokes_x1/1",
+   "status": "conjectural (radial formula)",
+   "label": "conjectural (radial formula)",
+   "order": 60
+  },
+  {
+   "path": "data/knots/9_2/SL2/cs/trivial_radial.json",
+   "sha256": "52c6938972fbb8763b5b238d2f5184a6cf60e6a5dff962f173066c40b15fff60",
+   "bytes": 674072,
+   "schema": "trivial_radial/1",
+   "status": "conjectural",
+   "label": "conjectural (radial formula)",
+   "order": 30
+  },
+  {
+   "path": "data/knots/9_2/SL2/cs/trivial_radial_x1.json",
+   "sha256": "6cde46d3395febe2ef7cf88f0e56d6d625e9b6de6c7d3b240e9b950ef314a843",
+   "bytes": 3026,
+   "schema": "trivial_radial_x1/1",
+   "status": "conjectural",
+   "label": "conjectural (radial formula)",
+   "order": null
+  },
+  {
+   "path": "data/knots/9_2/SL2/dual/fk.json",
+   "sha256": "1e08cc1ce017cbae334095f2a664ecbdfc0d4fe129cfb6502c25260f65403ee7",
+   "bytes": 11035,
+   "schema": "fk/1",
+   "status": "ours",
+   "label": "[exact] truncated q-series",
+   "order": null
+  },
+  {
+   "path": "data/knots/9_2/SL2/dual/index.json",
+   "sha256": "1dcdeb1e4657aa5b8b1ea602be783cd8d7d3c7543e5332c863ba22eee9862030",
+   "bytes": 11280,
+   "schema": "index/1",
+   "status": "ours",
+   "label": "[exact] to the stated order",
+   "order": 10
+  },
+  {
+   "path": "data/knots/9_3/SL2/cs/classical.json",
+   "sha256": "4965ed51f7cd86805f645db3d2457aba9e1ed9bf3412b52671c7a1a03f49143a",
+   "bytes": 6281,
+   "schema": "classical/1",
+   "status": "partial",
+   "label": "[exact] polynomials; [num] decimal values (digits as given)",
+   "order": null
+  },
+  {
+   "path": "data/knots/9_3/SL2/cs/classical_xgrid.json",
+   "sha256": "70d01452fa24ecc01508e743baa40913238edc8c0353b144ada6d3e70718c982",
+   "bytes": 57857,
+   "schema": "classical_xgrid/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": null
+  },
+  {
+   "path": "data/knots/9_3/SL2/cs/knot.json",
+   "sha256": "6fcea94ba19171f3071eb4f2e2f9a170b03d112f0bbb6fa32bcf32920b669e81",
+   "bytes": 2224,
+   "schema": "knot/1",
+   "status": "ours",
+   "label": "[exact] names, triangulation and polynomials; [num] volume and Chern-Simons invariant (digits as given)",
+   "order": null
+  },
+  {
+   "path": "data/knots/9_3/SL2/cs/nz.json",
+   "sha256": "b83d9672b4ea1aacd5bc2c082e6169d1b4ae84ccd58a1bfe230747d5dd0e3ccd",
+   "bytes": 15134,
+   "schema": "nz/1",
+   "status": "ours",
+   "label": "[num] shapes to 65 digits (Newton at 80 digits); Neumann sums R(z;p,q) with an integer flattening, i(Vol + i CS) modulo pi^2/6",
+   "order": null
+  },
+  {
+   "path": "data/knots/9_3/SL2/cs/recurrence.json",
+   "sha256": "36f2b89194d467831234f66b6a5e35bc51bbcb9b0f3d414d061adfb2689e5bdf",
+   "bytes": 509090,
+   "schema": "recurrence/1",
+   "status": "guessed",
+   "label": "[exact] verified on J_1..J_40; mod-p on fresh colours",
+   "order": 9
+  },
+  {
+   "path": "data/knots/9_3/SL2/cs/series_nonabelian_x1.json",
+   "sha256": "9afbe0b624a909e1747ff986ae3ce4a26482fc86c1e1b6c3290303219bb4526f",
+   "bytes": 8806,
+   "schema": "series_nonabelian_x1/2",
+   "status": "ours",
+   "label": "[num]",
+   "order": 8
+  },
+  {
+   "path": "data/knots/9_3/SL2/cs/series_trivial_x1.json",
+   "sha256": "64a91952b463a6b7a342ef73b20c8ebdc2149c9bd96d0a54953f77b0b7108e90",
+   "bytes": 56095,
+   "schema": "series_trivial_x1/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": 150
+  },
+  {
+   "path": "data/knots/9_3/SL2/dual/fk.json",
+   "sha256": "1142d5237b6c86ae3ee086b3e2374bc5fde30921826f220f91e6b06db5371371",
+   "bytes": 194164,
+   "schema": "fk/1",
+   "status": "ours",
+   "label": "[exact] truncated q-series",
+   "order": null
+  },
+  {
+   "path": "data/knots/9_3/SL2/dual/index.json",
+   "sha256": "5b73a938c7bf6aad103cf5fdecd9420bf00279ab5ddc3fc07d0bff0bece353e0",
+   "bytes": 12762,
+   "schema": "index/1",
+   "status": "ours",
+   "label": "[exact] to the stated order",
+   "order": 10
+  },
+  {
+   "path": "data/knots/P-2_3_11/SL2/cs/classical.json",
+   "sha256": "d3268498cecfcfc2749d4d50ccc35e7cc2f1b0a54098eb816c789759f20b1416",
+   "bytes": 5004,
+   "schema": "classical/1",
+   "status": "partial",
+   "label": "[exact] polynomials; [num] decimal values (digits as given)",
+   "order": null
+  },
+  {
+   "path": "data/knots/P-2_3_11/SL2/cs/classical_xgrid.json",
+   "sha256": "5b1d63b8bc928f4ebb2568a25cd069b25a6cbf22a0832e5c3ab295a565f8a4fd",
+   "bytes": 82367,
+   "schema": "classical_xgrid/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": null
+  },
+  {
+   "path": "data/knots/P-2_3_11/SL2/cs/knot.json",
+   "sha256": "5b294d9d1165f8dbc16c9d663aa061f21f1f3aa2bcf146ca4bfbdd1455d25639",
+   "bytes": 1918,
+   "schema": "knot/1",
+   "status": "ours",
+   "label": "[exact] names, triangulation and polynomials; [num] volume and Chern-Simons invariant (digits as given)",
+   "order": null
+  },
+  {
+   "path": "data/knots/P-2_3_11/SL2/cs/nz.json",
+   "sha256": "aa32fba23a056a43bf4f306e5889bfc70468a9dbf23902cc638ce5e2a042652c",
+   "bytes": 13229,
+   "schema": "nz/1",
+   "status": "ours",
+   "label": "[num] shapes to 65 digits (Newton at 80 digits); Neumann sums R(z;p,q) with an integer flattening, i(Vol + i CS) modulo pi^2/6",
+   "order": null
+  },
+  {
+   "path": "data/knots/P-2_3_11/SL2/cs/recurrence.json",
+   "sha256": "3b0dfe23313f0185221db49e6a8f49ef4b3b1cc51b867ffc4535520a6028b811",
+   "bytes": 2557783,
+   "schema": "recurrence/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": 12
+  },
+  {
+   "path": "data/knots/P-2_3_11/SL2/cs/series_nonabelian_x1.json",
+   "sha256": "d8ef48d6d229e2ffa71236e36d761029c15e342336c99fb288df18a699f705c2",
+   "bytes": 11106,
+   "schema": "series_nonabelian_x1/2",
+   "status": "ours",
+   "label": "[num]",
+   "order": 8
+  },
+  {
+   "path": "data/knots/P-2_3_11/SL2/cs/series_nonabelian_x11-10.json",
+   "sha256": "69a6ea7ef741fc388e19c96d04814caf101283bcdbc92ed887d3cbeede024e35",
+   "bytes": 16914,
+   "schema": "series_nonabelian_int_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 6
+  },
+  {
+   "path": "data/knots/P-2_3_11/SL2/cs/series_nonabelian_x21-20.json",
+   "sha256": "febbbdee00a2b5ff95a420ab3d3c2a61507f2e2694b2d5c325076c573ae1fae3",
+   "bytes": 16928,
+   "schema": "series_nonabelian_int_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 6
+  },
+  {
+   "path": "data/knots/P-2_3_11/SL2/cs/series_nonabelian_x6-5.json",
+   "sha256": "18cb47706bb7a2b33ef26a217c62ebc1ae906d57ec73cb860e62553a9fd7cbc3",
+   "bytes": 16901,
+   "schema": "series_nonabelian_int_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 6
+  },
+  {
+   "path": "data/knots/P-2_3_11/SL2/cs/series_trivial_x1.json",
+   "sha256": "2e1262362c09e4b3dc273afd3ba5b321be4aff8ea5b601c2e381ad7930eb2a44",
+   "bytes": 58283,
+   "schema": "series_trivial_x1/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": 150
+  },
+  {
+   "path": "data/knots/P-2_3_11/SL2/dual/fk.json",
+   "sha256": "b0a705b05ee18d318ef2049c8a6b78f62c5ee39bcb6d4b3b34eadb0a2f1bbf56",
+   "bytes": 3804,
+   "schema": "fk/1",
+   "status": "ours",
+   "label": "[exact] truncated q-series",
+   "order": null
+  },
+  {
+   "path": "data/knots/P-2_3_11/SL2/dual/index.json",
+   "sha256": "5cd5938f9d71d6979ffae2b0049fb36b08c4d52b34c8f111971c023192f83b50",
+   "bytes": 10810,
+   "schema": "index/1",
+   "status": "ours",
+   "label": "[exact] to the stated order",
+   "order": 10
+  },
+  {
+   "path": "data/knots/P-2_3_7/SL2/cs/blocks_x.json",
+   "sha256": "b145b2c434f1b39aa6071e4de51c46dc8a1e437ec8ea13b1050d31a1d0d62174",
+   "bytes": 35925,
+   "schema": "blocks_x/1",
+   "status": "ours",
+   "label": "[exact] series; [num] validation",
+   "order": null
+  },
+  {
+   "path": "data/knots/P-2_3_7/SL2/cs/blocks_x1.json",
+   "sha256": "151ffa9f7643e0d3849d67ef3c9cc6bf1645158108df546a666ca6003c92f542",
+   "bytes": 15036,
+   "schema": "blocks_x1/1",
+   "status": "ours",
+   "label": "[exact] series; [num] validation",
+   "order": null
+  },
+  {
+   "path": "data/knots/P-2_3_7/SL2/cs/classical.json",
+   "sha256": "f2a3d4f97bdab449a62ff37632359c7aeacf0197b03945d9c0a662d0c2eeba75",
+   "bytes": 6641,
+   "schema": "classical/1",
+   "status": "partial",
+   "label": "[num] 16 digits",
+   "order": null
+  },
+  {
+   "path": "data/knots/P-2_3_7/SL2/cs/classical_xgrid.json",
+   "sha256": "75cfdd30d82214792a873986d766c924760f30af4666d1b942d71086ae657819",
+   "bytes": 31485,
+   "schema": "classical_xgrid/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": null
+  },
+  {
+   "path": "data/knots/P-2_3_7/SL2/cs/colored_jones.json",
+   "sha256": "f0da1ee2514abc29437094e9ab4ca96067e4992050e73a9b71ef935f9c75c20e",
+   "bytes": 626309,
+   "schema": "colored_jones/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/P-2_3_7/SL2/cs/habiro.json",
+   "sha256": "382eb214317a3aced0c4e65a667cd4c7631ae98356b37b895cec3172063cab55",
+   "bytes": 909898,
+   "schema": "habiro/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/P-2_3_7/SL2/cs/inverted_habiro.json",
+   "sha256": "48541907e6875716016341b5e1e16e99cc3885606fd15e7ab65bef6deaebfcc0",
+   "bytes": 49952,
+   "schema": "inverted_habiro/1",
+   "status": "ours (history)",
+   "label": "[exact] as stored (q-power: coefficient)",
+   "order": null
+  },
+  {
+   "path": "data/knots/P-2_3_7/SL2/cs/inverted_habiro_x1.json",
+   "sha256": "1db8803c08b890a7b2475c641de01eb6e64709e17c7a7778d0b9371c17e27e23",
+   "bytes": 1122,
+   "schema": "inverted_habiro_x1/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": null
+  },
+  {
+   "path": "data/knots/P-2_3_7/SL2/cs/knot.json",
+   "sha256": "9e8788bbc6ad0e99c545d94bb3ee5e0bb5c2a0e5815a4a47cad3e8188dcca586",
+   "bytes": 2526,
+   "schema": "knot/1",
+   "status": "ours",
+   "label": "[exact] names, triangulation and polynomials; [num] volume and Chern-Simons invariant (digits as given)",
+   "order": null
+  },
+  {
+   "path": "data/knots/P-2_3_7/SL2/cs/nz.json",
+   "sha256": "d97fcce84841bb8d8bbf9074f84fea7089f9a92727d255a9e51401d829550763",
+   "bytes": 4654,
+   "schema": "nz/1",
+   "status": "ours",
+   "label": "[num] shapes to 65 digits (Newton at 80 digits); Neumann sums R(z;p,q) with an integer flattening, i(Vol + i CS) modulo pi^2/6",
+   "order": null
+  },
+  {
+   "path": "data/knots/P-2_3_7/SL2/cs/qdiff_module_extended.json",
+   "sha256": "442c89997dcb2e796b1e2abaf314a8d921efccfd3b32e363ca2e8813d5109f09",
+   "bytes": 9854,
+   "schema": "qdiff_module/1",
+   "status": "ours",
+   "label": "[exact] from the pantry recurrence and the reduced N; x-direction checked on the colored Jones tables; m-direction: see status_m",
+   "order": null
+  },
+  {
+   "path": "data/knots/P-2_3_7/SL2/cs/qdiff_module_reduced.json",
+   "sha256": "807834db6d3beaf7d04c1b722e0c904306428e8dd2dae85f04b72bcfbc067658",
+   "bytes": 11121,
+   "schema": "qdiff_module/1",
+   "status": "ours",
+   "label": "[exact] guessed by exact linear algebra on block series at numeric (w, Mh), validated on held-out series; flatness, classical limit, saddle exponents checked; radial/Stokes parts conjectural",
+   "order": null
+  },
+  {
+   "path": "data/knots/P-2_3_7/SL2/cs/recurrence.json",
+   "sha256": "bb93adbaeb343af13fd2f88eb45e0799a90339209a5b6f308d9e0247ca6dd993",
+   "bytes": 7289,
+   "schema": "recurrence/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": 6
+  },
+  {
+   "path": "data/knots/P-2_3_7/SL2/cs/series.json",
+   "sha256": "cda5d89211a1bb17a2c9e2ed3e21d15051eb4210347da5ed28eb00d552aaa99e",
+   "bytes": 7646,
+   "schema": "series/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/P-2_3_7/SL2/cs/series_nonabelian_x1.json",
+   "sha256": "ee0ee7c5f83e465e262d04784b19a3dd2a465cee652bfebb444a6be027b14393",
+   "bytes": 42343,
+   "schema": "series_nonabelian_x1/1",
+   "status": "ours (history)",
+   "label": "[num] 60 digits",
+   "order": null
+  },
+  {
+   "path": "data/knots/P-2_3_7/SL2/cs/series_nonabelian_x11-10.json",
+   "sha256": "172c4d1e7bd2c0a43bcfa1dc76f450eacc2cb5bc319296f795e565b9977bce5a",
+   "bytes": 19332,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/P-2_3_7/SL2/cs/series_nonabelian_x21-20.json",
+   "sha256": "370701831c11bb96f2e64dc0ed273a2ba2ee55421cfb5f9dc22b2d7265e10cce",
+   "bytes": 76679,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/P-2_3_7/SL2/cs/series_nonabelian_x6-5.json",
+   "sha256": "ee57009a7c0e01903494a97f783ad9995d780559ff45f8a3392d808cebe88fc4",
+   "bytes": 76539,
+   "schema": "series_nonabelian_xpoint/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": 60
+  },
+  {
+   "path": "data/knots/P-2_3_7/SL2/cs/series_trivial_x1.json",
+   "sha256": "4ed224b6407d37c21339c88f1f497a9affb3e39a1158e05f5f96f2007ee8b5f0",
+   "bytes": 56682,
+   "schema": "series_trivial_x1/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": 150
+  },
+  {
+   "path": "data/knots/P-2_3_7/SL2/cs/series_trivial_xgrid.json",
+   "sha256": "b48ccaed2b570abbffcca3d06f5ba753e991ad76820c448ffae6d9c1f67cc053",
+   "bytes": 886842,
+   "schema": "series_trivial_xgrid/1",
+   "status": "ours (history)",
+   "label": "[num] >= 140 digits (340-digit cross-check chk12.json)",
+   "order": null
+  },
+  {
+   "path": "data/knots/P-2_3_7/SL2/cs/stokes_x.json",
+   "sha256": "721c8cced2ee4424c0d6f01a6eac139609bf7b5b0142f77a54873f698ed1283d",
+   "bytes": 610432,
+   "schema": "stokes_x/1",
+   "status": "conjectural (radial formula); non-abelian upper sweep only",
+   "label": "conjectural (radial formula)",
+   "order": {
+    "S_plus": 60,
+    "S_minus": 60
+   }
+  },
+  {
+   "path": "data/knots/P-2_3_7/SL2/cs/stokes_x1.json",
+   "sha256": "c5282099a72ec1a5baa1fda0d0b205ad0bc8b1a1694ddaaf05feb68f95548ebc",
+   "bytes": 73544,
+   "schema": "stokes_x1/2",
+   "status": "conjectural (radial formula); non-abelian upper sweep only",
+   "label": "conjectural (radial formula)",
+   "order": {
+    "S_plus": 60,
+    "S_minus": 60
+   }
+  },
+  {
+   "path": "data/knots/P-2_3_7/SL2/dual/fk.json",
+   "sha256": "004b9a62ec1abc683fcbc2f7c711dd88420b73330d8587ec6ae29347d05ab41d",
+   "bytes": 20094,
+   "schema": "fk/1",
+   "status": "ours",
+   "label": "[exact] truncated q-series",
+   "order": null
+  },
+  {
+   "path": "data/knots/P-2_3_7/SL2/dual/index.json",
+   "sha256": "2ad635caaaf3085f01fcaa662be8bb4efc6e7a09fd80319793f8ee77fde5a6a0",
+   "bytes": 8857,
+   "schema": "index/1",
+   "status": "ours",
+   "label": "[exact] to the stated order",
+   "order": 10
+  },
+  {
+   "path": "data/knots/P-2_3_9/SL2/cs/classical.json",
+   "sha256": "04f6ae2e362b2bad6efa395e69de7a19c150f161cd90cdd5343cdc0fddd1673d",
+   "bytes": 3569,
+   "schema": "classical/1",
+   "status": "partial",
+   "label": "[exact] polynomials; [num] decimal values (digits as given)",
+   "order": null
+  },
+  {
+   "path": "data/knots/P-2_3_9/SL2/cs/classical_xgrid.json",
+   "sha256": "f99f2d381175aa0472c379f94cff9a36190d044db406d5cdd44e1bf353b3e28c",
+   "bytes": 51062,
+   "schema": "classical_xgrid/1",
+   "status": "ours",
+   "label": "[num]",
+   "order": null
+  },
+  {
+   "path": "data/knots/P-2_3_9/SL2/cs/knot.json",
+   "sha256": "f821ff0d6d50ace69ae6f5c12939a4f90923f82233c3f6f608268396175918df",
+   "bytes": 1912,
+   "schema": "knot/1",
+   "status": "ours",
+   "label": "[exact] names, triangulation and polynomials; [num] volume and Chern-Simons invariant (digits as given)",
+   "order": null
+  },
+  {
+   "path": "data/knots/P-2_3_9/SL2/cs/nz.json",
+   "sha256": "515ce55607b42dd973e1f8524f5551cbfb4717d2164352d09639f51283430706",
+   "bytes": 8900,
+   "schema": "nz/1",
+   "status": "ours",
+   "label": "[num] shapes to 65 digits (Newton at 80 digits); Neumann sums R(z;p,q) with an integer flattening, i(Vol + i CS) modulo pi^2/6",
+   "order": null
+  },
+  {
+   "path": "data/knots/P-2_3_9/SL2/cs/recurrence.json",
+   "sha256": "06d94f82c55301a5566e54dc921d02ddb663650ac05478c2baf5ac81d2cc96b0",
+   "bytes": 298012,
+   "schema": "recurrence/1",
+   "status": "known",
+   "label": "[exact]",
+   "order": 9
+  },
+  {
+   "path": "data/knots/P-2_3_9/SL2/cs/series_nonabelian_x1.json",
+   "sha256": "cd6dfaba7198ee9a90b6328515f97f3181a83b66221ccd203f534fe204085af0",
+   "bytes": 8050,
+   "schema": "series_nonabelian_x1/2",
+   "status": "ours",
+   "label": "[num]",
+   "order": 8
+  },
+  {
+   "path": "data/knots/P-2_3_9/SL2/cs/series_trivial_x1.json",
+   "sha256": "38392f63cba0bf3fed688e50b58fa689fca8c6e4df9eff57d1a18e1270200a9d",
+   "bytes": 57671,
+   "schema": "series_trivial_x1/1",
+   "status": "ours",
+   "label": "[exact]",
+   "order": 150
+  },
+  {
+   "path": "data/knots/P-2_3_9/SL2/dual/fk.json",
+   "sha256": "4d332293e92fc6f0727e380491cd65c7748f5dfcb62d250f48b020d27492dff1",
+   "bytes": 5840,
+   "schema": "fk/1",
+   "status": "ours",
+   "label": "[exact] truncated q-series",
+   "order": null
+  },
+  {
+   "path": "data/knots/P-2_3_9/SL2/dual/index.json",
+   "sha256": "cc88ab94e76c930cbd67eba1579188e077acbaac1b0ea4d2caeaa20c1acc2a8e",
+   "bytes": 10571,
+   "schema": "index/1",
+   "status": "ours",
+   "label": "[exact] to the stated order",
+   "order": 10
+  }
+ ]
+}

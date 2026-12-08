@@ -1,0 +1,183 @@
+{
+ "schema": "classical/1",
+ "knot": "10_1",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "known",
+ "label": "known",
+ "source": "knot definition file (see per-item sources)",
+ "items": {
+  "alexander_z": {
+   "value": "1 + (-4)*z^2",
+   "source": "computed",
+   "status": "known"
+  },
+  "alexander_t": {
+   "value": "(-4)*t + (9) + (-4)*t^-1",
+   "source": "twistcheck with n = -p (symmetric normalisation)",
+   "status": "known"
+  }
+ },
+ "riley_from_formula": "u**8 + u**7 + 7*u**6 + 6*u**5 + 15*u**4 + 10*u**3 + 10*u**2 + 4*u + 1",
+ "a1": {
+  "chirality": {
+   "convention": "Masbaum K_-4",
+   "snappy_reference_manifold": "10_1",
+   "diagram": "spherogram Link('10_1')",
+   "jones_diagram_t": {
+    "-8": 1.0,
+    "-7": -1.0,
+    "-6": 1.0,
+    "-5": -2.0,
+    "-4": 2.0,
+    "-3": -2.0,
+    "-2": 2.0,
+    "-1": -2.0,
+    "0": 2.0,
+    "1": -1.0,
+    "2": 1.0
+   },
+   "J2_ours_q": {
+    "-8": 1,
+    "-7": -1,
+    "-6": 1,
+    "-5": -2,
+    "-4": 2,
+    "-3": -2,
+    "-2": 2,
+    "-1": -2,
+    "0": 2,
+    "1": -1,
+    "2": 1
+   },
+   "amphichiral": false,
+   "ours_equals_diagram": true,
+   "diagram_equals_reference": true,
+   "cs_reference": 0.24222231931836283,
+   "cs_pantry_triangulation": 0.24222231931836283,
+   "ours_equals_snappy_reference": true,
+   "pantry_triangulation_equals_snappy_reference": true,
+   "pantry_triangulation_equals_ours": true,
+   "rule": "same knot <=> J_2(q) = V(t = q), V from the Kauffman bracket with A = t^(-1/4)"
+  },
+  "nz_reduced_dimension": {
+   "tetrahedra": 6,
+   "min_rank_B": 3,
+   "quad": [
+    2,
+    0,
+    0,
+    1,
+    1,
+    2
+   ]
+  },
+  "n_galois_sectors_snappy": 8,
+  "a_polynomial_classical_limit": {
+   "chirality": "SnapPy 10_1",
+   "content": "1",
+   "factors": [
+    {
+     "factor": "L^8*x^8 - 4*L^7*x^10 + 7*L^7*x^9 + 5*L^7*x^8 + L^7*x - L^7 + 6*L^6*x^12 - 21*L^6*x^11 + 3*L^6*x^10 + 25*L^6*x^9 + 15*L^6*x^8 + 5*L^6*x^3 + L^6*x^2 - 9*L^6*x + 3*L^6 - 4*L^5*x^14 + 21*L^5*x^13 - 24*L^5*x^12 - 25*L^5*x^11 + 8*L^5*x^10 + 45*L^5*x^9 + 35*L^5*x^8 + 15*L^5*x^5 + 4*L^5*x^4 - 15*L^5*x^3 - 16*L^5*x^2 + 15*L^5*x - 3*L^5 + L^4*x^16 - 7*L^4*x^15 + 19*L^4*x^14 - 15*L^4*x^13 - 9*L^4*x^12 - 13*L^4*x^11 - 11*L^4*x^10 + 35*L^4*x^9 + 70*L^4*x^8 + 35*L^4*x^7 - 11*L^4*x^6 - 13*L^4*x^5 - 9*L^4*x^4 - 15*L^4*x^3 + 19*L^4*x^2 - 7*L^4*x + L^4 - 3*L^3*x^16 + 15*L^3*x^15 - 16*L^3*x^14 - 15*L^3*x^13 + 4*L^3*x^12 + 15*L^3*x^11 + 35*L^3*x^8 + 45*L^3*x^7 + 8*L^3*x^6 - 25*L^3*x^5 - 24*L^3*x^4 + 21*L^3*x^3 - 4*L^3*x^2 + 3*L^2*x^16 - 9*L^2*x^15 + L^2*x^14 + 5*L^2*x^13 + 15*L^2*x^8 + 25*L^2*x^7 + 3*L^2*x^6 - 21*L^2*x^5 + 6*L^2*x^4 - L*x^16 + L*x^15 + 5*L*x^8 + 7*L*x^7 - 4*L*x^6 + x^8",
+     "mult": 1,
+     "L_degree": 8,
+     "x_degree": 16
+    },
+    {
+     "factor": "x + 1",
+     "mult": 7,
+     "L_degree": 0,
+     "x_degree": 1
+    },
+    {
+     "factor": "x - 1",
+     "mult": 8,
+     "L_degree": 0,
+     "x_degree": 1
+    }
+   ],
+   "L_degree_total": 8,
+   "convention": "A_cl(x, L) = sum_j A_j(x, q = 1) L^j of the pantry recurrence (SnapPy chirality); x = q^n"
+  },
+  "sectors_x1": [
+   {
+    "label": "s1",
+    "kind": "non-abelian",
+    "V_1": "(-24.520485739751888710975337701020319173943604359922814261208095892 + 3.5261959907353757174499755657142716330635327679338191278063213642j)",
+    "map_vs_neumann": "conjN + (33) pi^2/6",
+    "multiplicity": 1,
+    "status": "done",
+    "digits": 60
+   },
+   {
+    "label": "s2",
+    "kind": "non-abelian",
+    "V_1": "(-11.71742124272403373198145835013918150822827343404155680462385374 + 3.0930853108202919331653540292195724796689368553135650628024227217j)",
+    "map_vs_neumann": "N + (-3) pi^2/6",
+    "multiplicity": 1,
+    "status": "done",
+    "digits": 60
+   },
+   {
+    "label": "s3",
+    "kind": "non-abelian",
+    "V_1": "(-3.50819473387366320776046233777006336534398163471388652896545872 + 2.2880285002115490794895537613185650092424362991171547493277775709j)",
+    "map_vs_neumann": "conjN + (-3) pi^2/6",
+    "multiplicity": 1,
+    "status": "done",
+    "digits": 60
+   },
+   {
+    "label": "s4",
+    "kind": "non-abelian",
+    "V_1": "(0.26768411199215117537929438942495950626106179971509508914401084659 + 0.92135651461789520471593683288488651772120803053585105787758690699j)",
+    "map_vs_neumann": "conjN + (3) pi^2/6",
+    "multiplicity": 1,
+    "status": "done",
+    "digits": 60
+   },
+   {
+    "label": "s5",
+    "kind": "non-abelian",
+    "V_1": "(0.26768411199215117537929438942495950626106179971509508914401084659 - 0.92135651461789520471593683288488651772120803053585105787758690699j)",
+    "map_vs_neumann": "N + (3) pi^2/6",
+    "multiplicity": 1,
+    "status": "done",
+    "digits": 60
+   },
+   {
+    "label": "s6",
+    "kind": "non-abelian",
+    "V_1": "(-3.50819473387366320776046233777006336534398163471388652896545872 - 2.2880285002115490794895537613185650092424362991171547493277775709j)",
+    "map_vs_neumann": "N + (-3) pi^2/6",
+    "multiplicity": 1,
+    "status": "done",
+    "digits": 60
+   },
+   {
+    "label": "s7",
+    "kind": "non-abelian",
+    "V_1": "(-11.71742124272403373198145835013918150822827343404155680462385374 - 3.0930853108202919331653540292195724796689368553135650628024227217j)",
+    "map_vs_neumann": "conjN + (-3) pi^2/6",
+    "multiplicity": 1,
+    "status": "done",
+    "digits": 60
+   },
+   {
+    "label": "s8",
+    "kind": "non-abelian",
+    "V_1": "(-24.520485739751888710975337701020319173943604359922814261208095892 - 3.5261959907353757174499755657142716330635327679338191278063213642j)",
+    "map_vs_neumann": "N + (33) pi^2/6",
+    "multiplicity": 1,
+    "status": "done",
+    "digits": 60
+   }
+  ],
+  "branch_rule": "V_sigma = critical value of the cyclotomic potential of the Habiro sum (computed in the equivalent Lovejoy-Osburn I form K^I_(1,p)), integer-lifted (V = W - 2 pi i n.t), V_{sigma_0} = 0",
+  "status": "done"
+ }
+}

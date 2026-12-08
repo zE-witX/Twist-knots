@@ -1,0 +1,76 @@
+{
+ "schema": "knot/1",
+ "knot": "8_3",
+ "group": {
+  "family": "SL",
+  "N": 2
+ },
+ "side": "cs",
+ "refs": [],
+ "status": "ours",
+ "label": "[exact] names, triangulation and polynomials; [num] volume and Chern-Simons invariant (digits as given)",
+ "source": "SnapPy 3.3.2 identify(), ManifoldHP; spherogram tangles",
+ "names": {
+  "identify": [
+   "s726(0,0)",
+   "8_3(0,0)",
+   "K6_34(0,0)",
+   "K8a18(0,0)"
+  ],
+  "family": "double_twist",
+  "twist_p": null,
+  "two_bridge": [
+   17,
+   4
+  ],
+  "continued_fraction": [
+   4,
+   4
+  ],
+  "pretzel_n": null
+ },
+ "triangulation": {
+  "isosig": "gLLMQbdeefffdwmapqs_BaaB",
+  "N": 6,
+  "solution_type": "all tetrahedra positively oriented",
+  "search": {
+   "attempts": 60,
+   "tetrahedra_seen": [
+    6
+   ],
+   "distinct_isosigs": 4,
+   "positively_oriented": 4
+  }
+ },
+ "triangulation_2": {
+  "isosig": "gLLMQbdeefffdwmapqs_baaB",
+  "N": 6,
+  "solution_type": "all tetrahedra positively oriented"
+ },
+ "cusps": 1,
+ "volume": {
+  "value": "5.238684100798440155486473106366160923422533603912256567018583811",
+  "label": "[num] ManifoldHP"
+ },
+ "chern_simons": {
+  "value": "-1.3806166044164165896352512623058129847475536258821077344 E-64",
+  "label": "[num] ManifoldHP (SnapPy normalisation)"
+ },
+ "complex_volume_snappy": "5.238684100798440155486473106366160923422533603912256567019 - 2.72522794303306224052482053136428170326141719424892420532 E-63*I",
+ "riley_polynomial": {
+  "value": "u**8 - 9*u**7 + 31*u**6 - 50*u**5 + 39*u**4 - 22*u**3 + 18*u**2 - 4*u + 1",
+  "convention": "W_11 for rho(x)=[[1,1],[0,1]], rho(y)=[[1,0],[-u,1]], b(alpha,beta)",
+  "label": "[exact]"
+ },
+ "level": {
+  "N": 1,
+  "classes": {
+   "y**8 + 9*y**7 + 31*y**6 + 50*y**5 + 39*y**4 + 22*y**3 + 18*y**2 + 4*y + 1": 1
+  },
+  "status": "conjecture C8",
+  "method": "longitude eigenvalue on the Riley factors [exact]; SnapPy Ptolemy variety, N = 2, Sage engine [exact]; A(x = 1, L) of the recurrence classical limit [exact count]",
+  "orbit_labels": "Riley factors in y (rho(a) = [[1,1],[0,1]], rho(b) = [[1,0],[-y,1]], W_11)",
+  "label": "classes [exact]; N is the prediction of conjecture C8, observed independently only where check C15 says so",
+  "source": "computed"
+ }
+}
